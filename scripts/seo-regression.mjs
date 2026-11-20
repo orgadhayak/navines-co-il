@@ -43,9 +43,13 @@ function includes(source, value, label) {
 }
 
 const mcpService = segment(siteData, "custom-ai-plugins-mcp-workspaces");
+const invoiceArticleBody = blogPage.slice(blogPage.indexOf("function InvoiceScanningArticleBody()"), blogPage.indexOf("function EcommerceStoreArticleBody()"));
+includes(invoiceArticleBody, 'href="/products/talktodata-accounting"', "Invoice guide links to the read-only accounting product");
 const pluginPage = await read("src/app/(he)/plugins/page.tsx");
 const pluginData = await read("src/data/talktodata.ts");
 const accountingPromo = await read("src/components/AccountingPromo.tsx");
+includes(accountingPromo, 'href="/blog/ai-invoice-scanning-and-filtering"', "Accounting product links to the document-scanning guide");
+includes(accountingPromo, "הוא אינו כלי להעלאת PDF", "Accounting product must distinguish record reading from OCR");
 const accountingPage = await read("src/app/(he)/products/talktodata-accounting/page.tsx");
 includes(pluginData, "plugin_asdk_app_6ae633e920a881919099b780ea44fa25", "Public invoice plugin destination");
 includes(pluginData, "  accountingPlugin,", "Invoice plugin in the shared catalog");
@@ -138,7 +142,7 @@ for (const term of ["metaTitle:", "metaDescription:", "relatedSlugs:", "האם �
 }
 includes(homePage, "/blog/build-your-own-business-workspace", "Homepage owned workspace article link");
 includes(invoicePost, 'metaTitle: "סינון חשבוניות עם AI: סריקה, חילוץ ואימות"', "Invoice metadata");
-includes(invoicePost, 'updatedAt: "2026-10-24"', "Invoice article updated date");
+includes(invoicePost, 'updatedAt: "2026-11-20"', "Invoice article updated date");
 includes(blogPage, "נתונים מדומים להמחשה בלבד", "Synthetic invoice example disclosure");
 includes(blogPage, "אינו מעיד שיש בו OCR", "Read-only connector is not an OCR promise");
 includes(blogPage, 'secondaryLabel={isInvoiceScanningPost ? "אפיון תהליך למסמכים"', "Invoice service handoff");

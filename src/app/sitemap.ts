@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   staticLastModified.set("/services", new Date("2026-10-28"));
   staticLastModified.set("/products", new Date("2026-11-13"));
   staticLastModified.set("/plugins", new Date("2026-11-13"));
-  staticLastModified.set("/products/talktodata-accounting", new Date("2026-11-13"));
+  staticLastModified.set("/products/talktodata-accounting", new Date("2026-11-20"));
   const coursePages = courseTracks.map((course) => `/courses/${course.slug}`);
   const solutionPagePaths = solutionPages.map((solution) => `/solutions/${solution.slug}`);
   const solutionLastModified = new Map(solutionPages.filter((solution) => solution.updatedAt).map((solution) => [`/solutions/${solution.slug}`, new Date(solution.updatedAt!)]));
