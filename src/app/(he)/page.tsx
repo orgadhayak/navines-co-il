@@ -349,9 +349,10 @@ export default function HomePage() {
               <p className="mt-3 max-w-3xl text-lg leading-8 text-zinc-300">{navinesNoiseProduct.description}</p>
             </div>
             <div className="flex flex-wrap gap-3 lg:max-w-56 lg:flex-col">
-              <Link className="btn-primary" href="/products/navines-noise">לפרטי התוסף</Link>
+              <Link className="btn-primary" href="/products/navines-noise">לפלאג ולתוסף Noise</Link>
+              <a className="btn-secondary" href="https://chatgpt.com/plugins/plugin_asdk_app_6adad1c405e4819199342555c9688f6e">פתיחה ב־ChatGPT</a>
               <a className="btn-secondary" href="https://chromewebstore.google.com/detail/navines-noise/nlhpkfadkikhcaplbjeaehkiajhpiigi" rel="noopener noreferrer" target="_blank">להתקנה בחנות</a>
-              <Link className="editorial-link inline-flex items-center" href="/blog/navines-noise-website-intelligence-extension">למאמר המלא</Link>
+              <Link className="editorial-link inline-flex items-center" href="/blog/noise-google-bing-yandex-chatgpt">למדריך גוגל, בינג ויאנדקס</Link>
             </div>
           </div>
         </section>

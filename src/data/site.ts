@@ -1998,7 +1998,7 @@ export type Product = {
 
 export const products: Product[] = [
   { slug: "navines-seo-lab", name: "NAVINES SEO Lab", hebrewName: "מחקר, כלים ומערכות לצמיחה אורגנית", status: "פעיל", description: "סביבת SEO שבנינו כדי להפוך אותות חיפוש, מציאות טכנית ונתוני אתר לפעולות שאפשר להבין ולבדוק. היא כוללת כלים חינמיים, מסלולי למידה לפי תפקיד, מחקר מתועד ומתודולוגיה שמציגה גם את המגבלות.", audience: "בעלי עסקים, אנשי שיווק, מפתחים, מפעילי איקומרס וסוכנויות שרוצים לבדוק SEO בצורה מסודרת ולא להסתמך על ציון מסתורי", solves: "מרכז בדיקות טכניות, למידה ומחקר במקום אחד ומסייע לעבור מניחושים לרשימת פעולות מבוססת ראיות", url: "https://seo.navines.com/he/", cta: "לפתיחת SEO Lab בעברית" },
-  { slug: "navines-noise", name: "NAVINES NOISE", hebrewName: "מודיעין אתר מקומי ישירות בדפדפן", status: "פעיל", description: "תוסף של NAVINES SEO Lab לבדיקת העמוד הפעיל לפי SEO, תוכן, ביצועים, אמון ונגישות. הוא מציג פעולות לפי סדר עדיפות ומכין תקציר תיקון לשימוש מבוקר עם AI. בגרסה 1.0.0 הסריקה מתחילה רק בלחיצה והדוח האחרון נשמר מקומית בדפדפן.", audience: "בעלי אתרים, אנשי שיווק, מקדמי אתרים, מפתחים וסוכנויות שרוצים לעבור במהירות מממצא טכני לרשימת פעולות שאפשר לבדוק", solves: "מרכז אותות מפוזרים לדוח אחד עם ראיות, סדרי עדיפויות ומגבלות ברורות, בלי להציג את הציון כהבטחת דירוג או כהסמכה", url: "/products/navines-noise", cta: "לפרטי NAVINES NOISE", externalUrl: "https://chromewebstore.google.com/detail/navines-noise/nlhpkfadkikhcaplbjeaehkiajhpiigi", externalCta: "להתקנה מ־Chrome Web Store" },
+  { slug: "navines-noise", name: "NAVINES NOISE", hebrewName: "נתוני חיפוש בצ׳ט ובדיקת עמודים בדפדפן", status: "פעיל", description: "Noise מבית TalkToData מחבר את Google Search Console, Bing ו־Yandex ל־ChatGPT: דוחות חיפוש, בחירת נכס ופעולות ניהול נתמכות. תוסף כרום נפרד משלים את העבודה בבדיקת העמוד הפעיל.", audience: "בעלי אתרים וחנויות, אנשי SEO, מפתחים וצוותי תוכן", solves: "מחברים ראיות ממנועי החיפוש לבדיקה ממוקדת של העמוד ולצעד הבא", url: "/products/navines-noise", cta: "לפרטי Noise", externalUrl: "https://chromewebstore.google.com/detail/navines-noise/nlhpkfadkikhcaplbjeaehkiajhpiigi", externalCta: "להתקנת התוסף לכרום" },
   { slug: "navines-browser-assistant-extension", name: "NAVINES Browser Assistant", hebrewName: "עוזר הדפדפן של NAVINES AGI Console", status: "בטא", description: "תוסף של NAVINES AGI Console שמאפשר לשוחח לצד עמוד Chrome שאישרתם, לקרוא אותו ולחקור קישורים נתמכים באותו אתר. הגשת טופס סופית נשארת בידי המשתמש. התוסף פורסם בחנות, אך השימוש כרגע הוא תצוגה פרטית מוגבלת ודורש חשבון NAVINES וסביבת עבודה מאושרת.", audience: "לקוחות בעלי גישה מאושרת ל־NAVINES AGI Console שרוצים לעבוד עם עמודי דפדפן לצד שיחה", solves: "מחבר את ההקשר של העמוד לשיחה עם המשתמש, תוך שמירה על אישור מפורש ושליטה בפעולות הסופיות", url: "https://chromewebstore.google.com/detail/navines-browser-assistant/ldpdohcliffdcfmjhfjmangkipopdabo", cta: "לעמוד התוסף בחנות", externalUrl: "https://console.agi.navines.com/", externalCta: "לאתר NAVINES AGI Console" },
   { slug: "Navines-site-assistant", name: "Navines Site Assistant", hebrewName: "העוזר החכם של נביא נס", status: "פעיל", description: "צ׳ט AI קטן וברור לאתרים, שעונה בעברית על שאלות, מסביר שירותים, מכוון לעמודים רלוונטיים ומציע וואטסאפ כשצריך שיחה אנושית.", audience: "בעלי אתרים שרוצים לעזור לגולשים להבין מהר מה העסק מציע בלי לקרוא עשרות עמודים", solves: "מפחית שאלות חוזרות, מקצר חיפוש באתר ומוביל את הגולש לפנייה ברורה יותר", url: "/services/ai-chat-for-websites", cta: "לבניית צ׳ט AI לאתר" },
   { slug: "talk-to-data", name: "TalkToData Analytics", hebrewName: "שיחה עם נתוני האתר בגוגל אנליטיקס", status: "פעיל", description: "פלאגין האנליטיקה של נביא נס ישראל בע״מ זמין בתוך ChatGPT. הוא מחזיר לפי דרישה נתוני GA4 מאושרים דרך חמישה כלי קריאה בלבד עבור תנועה, מקורות רכישה, עמודים, מכשירים וסיכום שבעה ימים. הוא אינו משנה את נכס האנליטיקה או את האתר.", audience: "בעלי אתרים, מנהלי שיווק, אנשי SEO, מפתחים וסוכנויות שרוצים לחקור נתוני אתר בשיחה בעברית, באנגלית או בשפת העבודה שלהם", solves: "מקצר את הדרך מנתוני תנועה והמרות לשאלת המשך, תובנה ותדריך עבודה שאפשר להעביר לאדם או לסוכן קוד עם מקור, טווח זמן ומגבלות", url: "/services/chatgpt-business-data", cta: "לפרטי TalkToData", externalUrl: "https://chatgpt.com/plugins/plugin_asdk_app_6aba9bf4f37481919183ffb9cedfdf7b", externalCta: "להתקנת הפלאג ב־ChatGPT" },
@@ -2180,6 +2180,56 @@ export const hebrewTools: HebrewTool[] = [
 ];
 
 export const blogPosts: BlogPost[] = [
+{
+  "slug": "noise-google-bing-yandex-chatgpt",
+  "title": "Noise: לחבר גוגל, בינג ויאנדקס ל־ChatGPT ולעבוד עם נתוני החיפוש",
+  "metaTitle": "Noise ל־ChatGPT: גוגל, בינג ויאנדקס בשיחה אחת",
+  "metaDescription": "מדריך בעברית ל־Noise מבית TalkToData: חיבור Google Search Console, Bing ו־Yandex, בחירת נכס, דוחות ופעולות נתמכות, בשילוב תוסף כרום ו־Codex.",
+  "category": "פלאגינים וקידום אורגני",
+  "tags": [
+    "Noise",
+    "TalkToData",
+    "ChatGPT",
+    "Google Search Console",
+    "Bing Webmaster",
+    "Yandex Webmaster",
+    "קידום אורגני",
+    "גוגל סרץ קונסול",
+    "בינג",
+    "יאנדקס",
+    "WordPress",
+    "Wix",
+    "Codex"
+  ],
+  "date": "21 בנובמבר 2026",
+  "publishedAt": "2026-11-21",
+  "readingTime": "7 דקות",
+  "excerpt": "מחברים את חשבונות החיפוש המורשים, בוחרים את האתר וממשיכים בשיחה בעברית או באנגלית. כך עובדים עם דוחות, פעולות ניהול נתמכות והתוסף לכרום, בלי לבלבל בין נתוני מקור להמלצות.",
+  "serviceIntro": "Noise הוא פלאג של TalkToData לנתוני חיפוש ולפעולות נתמכות ב־Google Search Console, Microsoft Bing Webmaster ו־Yandex Webmaster. במדריך תמצאו מסלול התחלה, דוגמאות לבקשות והבדלים בין הפלאג, הדשבורד ותוסף NAVINES NOISE לכרום.",
+  "relatedSlugs": [
+    "navines-noise-website-intelligence-extension",
+    "google-search-console-chatgpt-autonomous-seo-agent",
+    "talk-to-business-data-chatgpt"
+  ],
+  "faqs": [
+    {
+      "question": "האם חייבים לחבר את שלושת מנועי החיפוש?",
+      "answer": "לא. אפשר להתחיל עם גוגל, בינג או יאנדקס בלבד, ובהמשך לחבר ספקים נוספים. בוחרים נכס מורשה נפרד לכל ספק בדשבורד Noise."
+    },
+    {
+      "question": "אפשר להשתמש ב־Noise באתר WordPress או Wix?",
+      "answer": "כן, אם יש לכם נכס מורשה אצל ספק החיפוש. הפלאג קורא את נתוני החיפוש ומבצע פעולות ספק נתמכות; הוא אינו מקבל מכך הרשאת עריכה ל־WordPress, Wix או למערכת האתר."
+    },
+    {
+      "question": "מה ההבדל בין הפלאג לתוסף לכרום?",
+      "answer": "הפלאג מחבר חשבונות חיפוש לשיחה דרך שרתי TalkToData. תוסף כרום בודק מקומית עמוד שבחרתם. ההתקנות נפרדות ואין העברת דוחות אוטומטית ביניהם."
+    },
+    {
+      "question": "מה המחיר ומתי מתחיל הניסיון?",
+      "answer": "20 דולר לחודש או 50 דולר לשלושה חודשים. 3 ימי הניסיון לחשבונות זכאים מתחילים אחרי קישור הפלאג ושמירת הנכס המורשה הראשון. החלפת נכס אינה מאפסת את הניסיון."
+    }
+  ]
+},
   {
     slug: "talktodata-analytics-chatgpt-plugin",
     title: "TalkToData Analytics זמין עכשיו כפלאגין ב־ChatGPT",

@@ -263,8 +263,8 @@ includes(homePage, 'href="https://chatgpt.com/plugins/plugin_asdk_app_6aba9bf4f3
 includes(blogPage, 'isTalkToDataAnalyticsPost ? <TalkToDataAnalyticsArticleBody />', "TalkToData Analytics dedicated article body");
 includes(seoSource, "canonical: url", "Self canonical support");
 includes(seoSource, "index: true", "Indexable metadata");
-includes(noiseProductPage, 'const productUrl = "https://seo.navines.com/he/";', "Hebrew NAVINES NOISE product destination");
-includes(blogPage, 'href="https://seo.navines.com/he/" rel="noopener noreferrer" target="_blank">לעמוד NAVINES NOISE</a>', "Hebrew NAVINES NOISE article destination");
+includes(noiseProductPage, 'const productUrl = "https://seo.navines.com/he/noise/";', "Hebrew NAVINES NOISE product destination");
+includes(blogPage, 'href="https://seo.navines.com/he/noise/" rel="noopener noreferrer" target="_blank">לעמוד NAVINES NOISE</a>', "Hebrew NAVINES NOISE article destination");
 
 const sourceFiles = (await listFiles(join(root, "src"))).filter((path) => /\.(?:js|jsx|ts|tsx|md|json)$/i.test(path));
 const sourceText = (await Promise.all(sourceFiles.map((path) => readFile(path, "utf8")))).join("\n");

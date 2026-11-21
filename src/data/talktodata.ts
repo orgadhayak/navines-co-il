@@ -10,6 +10,16 @@ export const accountingPlugin = {
 } as const;
 
 export const featuredTalkToData = [
+{
+  "name": "Noise: נתוני החיפוש בשיחה אחת",
+  "source": "Google Search Console · Bing Webmaster · Yandex Webmaster",
+  "description": "חברו את חשבונות החיפוש, בחרו נכס בדשבורד וחקרו שאילתות, עמודים, אינדוקס ומפות אתר בעברית או באנגלית. אפשר להתחיל עם ספק אחד ולהוסיף אחרים בהמשך.",
+  "audience": "לבעלי אתרים וחנויות, אנשי SEO, מפתחים, צוותי תוכן וסטודנטים עם הרשאה לנכס.",
+  "example": "מה השתנה בביצועי האתר, ומה כדאי לבדוק לפני שמשנים תוכן או קוד?",
+  "caveat": "קריאה ופעולות ניהול נתמכות לפי הספק וההרשאות; אין עריכת קוד האתר או הבטחת אינדוקס. דוחות חסרים אינם אפס.",
+  "href": "https://chatgpt.com/plugins/plugin_asdk_app_6adad1c405e4819199342555c9688f6e",
+  "connectionHref": "https://talktodata.navines.com/noise/dashboard"
+},
   accountingPlugin,
   {
     name: "תובנות האתר בגוגל אנליטיקס",

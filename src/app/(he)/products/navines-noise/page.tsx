@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { NoiseSearchOverview, noisePluginUrl } from "@/components/NoiseSearch";
 import { CTA } from "@/components/CTA";
 import { JsonLd } from "@/components/JsonLd";
 import { Section } from "@/components/Section";
@@ -7,7 +8,7 @@ import { site } from "@/data/site";
 import { breadcrumbSchema, createMetadata } from "@/lib/seo";
 
 const chromeStoreUrl = "https://chromewebstore.google.com/detail/navines-noise/nlhpkfadkikhcaplbjeaehkiajhpiigi";
-const productUrl = "https://seo.navines.com/he/";
+const productUrl = "https://seo.navines.com/he/noise/";
 
 const scanAreas = [
   ["SEO", "כותרת ותיאור, קנוניקל, robots, שפת מסמך, נתונים מובנים ואותות טכניים נוספים שנמצאים בעמוד המרונדר."],
@@ -25,15 +26,15 @@ const workflow = [
 ];
 
 const faqs = [
-  { question: "האם NAVINES NOISE שולח את תוכן העמוד לשרת?", answer: "בגרסה 1.0.0 הסריקה פועלת מקומית לאחר לחיצה. הדוח האחרון נשמר מקומית בדפדפן, והסריקה אינה נשלחת לנביא נס או לצד שלישי." },
+  { question: "האם תוסף NAVINES NOISE לכרום שולח את תוכן העמוד לשרת?", answer: "בגרסה 1.0.0 של התוסף לכרום הסריקה פועלת מקומית לאחר לחיצה. הדוח האחרון נשמר מקומית בדפדפן, והסריקה אינה נשלחת לנביא נס או לצד שלישי. הפלאג ל־ChatGPT הוא שירות נפרד שמעביר את נתוני החיפוש המבוקשים דרך TalkToData אל הצ׳ט, לפי מדיניות הפרטיות שלו." },
   { question: "האם הציון הוא ציון של גוגל?", answer: "לא. זהו מדד פנימי וכיווני שנועד לסדר ממצאים. הוא אינו מבטיח דירוג, תנועה, המרות או אינדוקס." },
-  { question: "האם הכלי מחליף Search Console או בדיקת נגישות מקצועית?", answer: "לא. הוא אינו כולל נתוני Search Console, אנליטיקה, קישורים נכנסים, לוגים, נתוני שדה מלאים או בדיקת נגישות, אבטחה וציות מלאה." },
+  { question: "האם התוסף לכרום מחליף Search Console או בדיקת נגישות מקצועית?", answer: "לא. התוסף לכרום אינו כולל נתוני Search Console, אנליטיקה, קישורים נכנסים, לוגים, נתוני שדה מלאים או בדיקת נגישות, אבטחה וציות מלאה. לחיבור חשבונות גוגל, בינג ויאנדקס לשיחה משתמשים בנפרד בפלאג Noise של TalkToData." },
   { question: "אפשר לבנות תוסף כזה עבור מערכת עסקית אחרת?", answer: "כן. נביא נס ישראל בע״מ בונה תוספים מותאמים לפי תהליך, הרשאות ויכולות API. התאמה לדפדפנים נוספים נבדקת לפי מגבלות הפרויקט והדפדפן." },
 ];
 
 export const metadata = createMetadata({
-  title: "NAVINES NOISE: תוסף לבדיקת SEO, ביצועים ואמון",
-  description: "תוסף לדפדפן שסורק את העמוד הפעיל לפי SEO, תוכן, ביצועים, אמון ונגישות ומארגן פעולות לפי סדר עדיפות.",
+  title: "Noise: גוגל, בינג ויאנדקס ב־ChatGPT וכלי SEO לכרום",
+  description: "Noise מבית TalkToData מחבר נתוני Google Search Console, Bing ו־Yandex לצ׳ט. הכירו את הפלאג, הדשבורד ותוסף כרום נפרד לבדיקת עמודים.",
   path: "/products/navines-noise",
 });
 
@@ -70,12 +71,13 @@ export default function NavinesNoisePage() {
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-center">
           <div>
             <p className="max-w-4xl text-xl leading-9 text-zinc-300">
-              תוסף לדפדפן שמנתח את העמוד הפעיל, מרכז אותות של SEO, תוכן, ביצועים, אמון ונגישות ומחזיר רשימת פעולות שאפשר להבין, לתעד ולבדוק.
+              נתוני החיפוש שלכם בשיחה, ובדיקת העמוד בדפדפן. פלאג Noise מבית TalkToData מחבר את Google Search Console, Bing ו־Yandex ל־ChatGPT. תוסף NAVINES NOISE לכרום משלים אותו בבדיקה של העמוד שבחרתם.
             </p>
             <p className="mt-4 max-w-4xl text-lg leading-8 text-zinc-400">
               במקום לעבור בין בדיקות מפוזרות, מקבלים תמונת מצב אחת עם ראיות, חומרה, מגבלות ותקציר תיקון לשימוש מבוקר עם AI או עם צוות הפיתוח.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
+              <a className="btn-primary" href={noisePluginUrl}>פתיחת הפלאג ב־ChatGPT</a>
               <a className="btn-primary" href={chromeStoreUrl} rel="noopener noreferrer" target="_blank">להתקנה מ־Chrome Web Store</a>
               <a className="btn-secondary" href={productUrl} rel="noopener noreferrer" target="_blank">לעמוד NAVINES NOISE</a>
               <Link className="editorial-link inline-flex items-center" href="/blog/navines-noise-website-intelligence-extension">לקריאת המאמר</Link>
@@ -87,7 +89,9 @@ export default function NavinesNoisePage() {
         </div>
       </Section>
 
-      <Section eyebrow="מה נבדק" title="חמישה תחומים, דוח אחד ברור">
+      <NoiseSearchOverview />
+
+      <Section eyebrow="התוסף הנפרד לכרום" title="חמישה תחומים, דוח אחד ברור">
         <div className="divide-y" style={{ borderColor: "var(--border)" }}>
           {scanAreas.map(([title, text], index) => (
             <article className="grid gap-3 py-6 md:grid-cols-[3rem_10rem_minmax(0,1fr)] md:items-start" key={title}>
