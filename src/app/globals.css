@@ -11,18 +11,18 @@
   --text: #101010;
   --text-muted: #4e4e4e;
   --text-soft: #626262;
-  --primary: #006b80;
-  --primary-hover: #004b5a;
+  --primary: #17613a;
+  --primary-hover: #10462a;
   --primary-contrast: #ffffff;
-  --accent: #e9f8fb;
+  --accent: #eef7f0;
   --border: #dedede;
   --border-strong: #989898;
-  --focus: #006b80;
-  --hero-accent: #41ecff;
-  --signal: #486900;
+  --focus: #17613a;
+  --hero-accent: #57e389;
+  --signal: #17613a;
   --action-bg: #101010;
   --action-text: #ffffff;
-  --action-hover: #41ecff;
+  --action-hover: #57e389;
   --action-hover-text: #000000;
   --danger: #b91c1c;
   --logo-filter: invert(1);
@@ -34,20 +34,20 @@ html.theme-dark {
   color-scheme: dark;
   --bg: #000000;
   --bg-alt: #080808;
-  --surface: #050505;
-  --surface-soft: #121212;
-  --text: #ffffff;
+  --surface: #0a0a0a;
+  --surface-soft: #111111;
+  --text: #ededed;
   --text-muted: #c9c9c9;
   --text-soft: #a5a5a5;
-  --primary: #41ecff;
-  --primary-hover: #a1f6ff;
+  --primary: #57e389;
+  --primary-hover: #acf1c4;
   --primary-contrast: #000000;
-  --accent: #071d21;
-  --border: #2b2b2b;
+  --accent: #102019;
+  --border: #262626;
   --border-strong: #737373;
-  --focus: #41ecff;
-  --signal: #c4ff46;
-  --action-bg: #ffffff;
+  --focus: #57e389;
+  --signal: #88d17a;
+  --action-bg: #ededed;
   --action-text: #000000;
   --danger: #fca5a5;
   --logo-filter: none;
@@ -1117,7 +1117,7 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
 
 .btn-on-dark:hover {
   border-color: var(--hero-accent);
-  background: rgba(65, 236, 255, 0.08);
+  background: rgb(87 227 137 / 8%);
 }
 
 .capability-columns {
@@ -1589,7 +1589,7 @@ main:not(.games-page) .dashboard-row {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(110deg, transparent 20%, rgba(65, 236, 255, 0.18) 48%, transparent 75%);
+  background: linear-gradient(110deg, transparent 20%, rgb(87 227 137 / 18%) 48%, transparent 75%);
   transform: translateX(-110%);
 }
 

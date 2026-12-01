@@ -19,8 +19,8 @@ export const metadata = createMetadata({
 const capabilityGroups = [
   {
     title: "תוכנה ומערכות עסקיות",
-    text: "מערכות פנימיות, פורטלים, אתרים ואפליקציות שנבנים סביב תהליך עסקי מוגדר, לא סביב תבנית.",
-    links: [["פיתוח אתרים ומערכות", "/services/web-development"], ["פיתוח אפליקציות", "/services/mobile-app-development"], ["מדריך לבניית אפליקציה לעסק", "/blog/mobile-app-service-guide"], ["פיתוח תוספים לדפדפנים", "/services/browser-extension-development"]],
+    text: "מערכות פרטיות לצוותי פיתוח, פורטלים ואפליקציות לעבודה בשטח. במעבדה אנחנו בודקים גם מוצרים שמחברים תוכנה למצלמות ולחיישנים.",
+    links: [["פיתוח אתרים ומערכות", "/services/web-development"], ["מעבדת רובוטיקה וראייה ממוחשבת", "/services/robotics-edge-ai-lab"], ["פיתוח אפליקציות", "/services/mobile-app-development"], ["מדריך לבניית אפליקציה לעסק", "/blog/mobile-app-service-guide"], ["פיתוח תוספים לדפדפנים", "/services/browser-extension-development"]],
   },
   {
     title: "AI, נתונים ואוטומציה",
