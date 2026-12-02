@@ -2,7 +2,7 @@ import { AccountingPromo } from "@/components/AccountingPromo";
 import { HomeExperience } from "@/components/HomeExperience";
 import Image from "next/image";
 import Link from "next/link";
-import { featuredTalkToData } from "@/data/talktodata";
+import { featuredTalkToData, publicTalkToData } from "@/data/talktodata";
 import { JsonLd } from "@/components/JsonLd";
 import { LanguageStrip } from "@/components/LanguageStrip";
 import { Section } from "@/components/Section";
@@ -91,7 +91,7 @@ export default function HomePage() {
               אנחנו מתכננים ומפתחים מערכות, אתרים, אוטומציות וכלי נתונים שמחברים בין צורך עסקי, חוויית משתמש וטכנולוגיה יציבה.
             </p>
             <div className="home-hero-actions">
-              <a className="btn-primary" href={site.whatsappHref} rel="noopener noreferrer" target="_blank">ספרו לנו מה צריך לבנות</a>
+              <a className="btn-primary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, הגעתי מעמוד הבית של נביא נס. אשמח לייעוץ ראשוני לגבי: ")}`} rel="noopener noreferrer" target="_blank">ייעוץ ראשוני חינם בוואטסאפ</a>
               <Link className="btn-on-dark" href="/services">לכל השירותים</Link>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function HomePage() {
             </div>
           ))}
         </div>
-        <Link className="btn-primary mt-6 inline-flex" href="/plugins">לדבר עם הנתונים: כל האפשרויות</Link>
+        <Link className="btn-primary mt-6 inline-flex" href="/plugins">לכל {publicTalkToData.length} הפלאגים: מחשבוניות ואקסל ועד רכב ופרסום</Link>
       </Section>
 
       <Section id="home-capabilities" eyebrow="היכולות שלנו" title="טכנולוגיה שמתחילה בצורך העסקי">

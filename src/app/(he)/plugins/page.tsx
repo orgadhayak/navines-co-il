@@ -2,13 +2,13 @@ import { AccountingPromo } from "@/components/AccountingPromo";
 import Link from "next/link";
 import { CTA } from "@/components/CTA";
 import { Section } from "@/components/Section";
-import { featuredTalkToData } from "@/data/talktodata";
+import { publicTalkToData } from "@/data/talktodata";
 import { site } from "@/data/site";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
   title: "לדבר עם הנתונים: פלאגינים לנתוני העסק",
-  description: "פלאגינים של נביא נס ישראל בע״מ לחשבוניות, אנליטיקה, חנויות, קטלוגים, איביי ובינג. הכירו את השימושים, ההרשאות ואפשרויות החיבור הפרטי.",
+  description: "איזה פלאג מתאים לעסק שלכם? פתרונות לחשבוניות, קוויקבוקס, אקסל, דואר, פרסום, חנויות ורכב. פתחו חיבור קיים או בקשו ייעוץ ראשוני חינם לחיבור פרטי.",
   path: "/plugins",
 });
 
@@ -22,7 +22,7 @@ export default function PluginsPage() {
           נביא נס ישראל בע״מ בונה מוצרים שמכניסים את נתוני העסק לשיחה שימושית. הפלאגינים הציבוריים שלנו עוזרים להבין מה קורה בתוכנת החשבוניות, באתר, בחנות, בקטלוג ובחיפוש, כל אחד מתוך המקור המאושר שלו. בעולם הם פועלים תחת השם TalkToData. כשצריך תהליך אחר, אנחנו מאפיינים ובונים גם חיבור או סביבת עבודה מותאמים.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
-          <a className="btn-primary" href={requestHref} rel="noopener noreferrer" target="_blank">ספרו לנו מה תרצו לחבר</a>
+          <a className="btn-primary" href={requestHref} rel="noopener noreferrer" target="_blank">ייעוץ ראשוני חינם לבחירת חיבור</a>
           <a className="btn-secondary" href="https://talktodata.navines.com/connections" rel="noopener noreferrer" target="_blank">לכל החיבורים הבינלאומיים</a>
         </div>
       </Section>
@@ -34,9 +34,9 @@ export default function PluginsPage() {
           בחרו את המערכת שמחזיקה את התשובה. כל פלאגין נפתח בנפרד בצ׳אט ג׳י פי טי, דורש חשבון והרשאה מתאימים, ומחזיר רק נתונים ופעולות שהחיבור תומך בהם. אלה הפלאגינים הציבוריים הזמינים כעת; משפחת החיבורים הרחבה כוללת גם מסלולים אחרים.
         </p>
         <div className="mt-8 divide-y border-y" style={{ borderColor: "var(--border)" }}>
-          {featuredTalkToData.map((item, index) => (
+          {publicTalkToData.map((item, index) => (
             <article className="grid gap-4 py-7 md:grid-cols-[3rem_minmax(0,1fr)_minmax(0,2fr)] md:gap-7" key={item.name} style={{ borderColor: "var(--border)" }}>
-              <span className="editorial-index">0{index + 1}</span>
+              <span className="editorial-index">{String(index + 1).padStart(2, "0")}</span>
               <div>
                 <p className="text-sm font-semibold text-glowred">פלאגין ציבורי · {item.source}</p>
                 <h3 className="mt-2 text-xl font-semibold" style={{ color: "var(--text)" }}>{item.name}</h3>

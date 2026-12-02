@@ -3,20 +3,20 @@ import { site } from "@/data/site";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
-  title: "יצירת קשר",
-  description: "דברו עם נביא נס ישראל בע\"מ בוואטסאפ, מייל או טלפון לגבי אתר, חנות, מערכת, אוטומציה או שיפור תשתית דיגיטלית.",
+  title: "יצירת קשר וייעוץ ראשוני חינם לפרויקט תוכנה",
+  description: "יש לכם רעיון למערכת, אתר שצריך לשפר או תהליך ידני בעסק? בשיחת ייעוץ ראשונית ללא עלות עם נביא נס נבדוק מה כדאי לעשות קודם. פנו בוואטסאפ, במייל או בטלפון.",
   path: "/contact",
 });
 
 const contactActions = [
   {
-    label: "שלחו וואטסאפ",
-    href: site.whatsappHref,
+    label: "בקשו ייעוץ בוואטסאפ",
+    href: `${site.whatsappHref}?text=${encodeURIComponent("שלום, הגעתי מעמוד יצירת הקשר ואשמח לייעוץ ראשוני. מה שנרצה לשפר בעסק: ")}`,
     className: "btn-primary",
   },
   {
     label: "שלחו מייל",
-    href: site.emailHref,
+    href: `${site.emailHref}?subject=${encodeURIComponent("בקשה לייעוץ ראשוני דרך אתר נביא נס")}`,
     className: "btn-secondary",
   },
   {
@@ -28,12 +28,12 @@ const contactActions = [
 
 export default function ContactPage() {
   return (
-    <Section eyebrow="יצירת קשר" title="שלחו הודעה קצרה ונכוון אתכם" titleAs="h1" className="lg:py-14">
+    <Section eyebrow="יצירת קשר" title="ייעוץ ראשוני חינם לפרויקט שלכם" titleAs="h1" className="lg:py-14">
       <div className="max-w-5xl border-y py-8" style={{ borderColor: "var(--border)" }}>
         <div>
           <div>
             <p className="max-w-2xl text-xl leading-9 text-zinc-200">
-              לא צריך להכין מסמך ארוך. כתבו לנו בוואטסאפ מה יש לכם היום ומה הייתם רוצים לשפר: אתר, חנות, מערכת, אוטומציה, מהירות או אבטחה. שיחת ההיכרות חינם וחברית, אנחנו מפתח תקווה, מחכים לשמוע מכם וגם אפשר להיפגש אם זה מה שנכון לפרויקט.
+              איזה תהליך בעסק הייתם רוצים לקצר? ספרו לנו איך הוא עובד היום ומה הייתם רוצים שיקרה במקום. בשיחת היכרות ללא עלות נבדוק יחד אם נכון לשפר כלי קיים, לחבר בין מערכות או לפתח משהו חדש. גם רעיון שעוד לא הפך לאפיון מספיק לשיחה.
             </p>
 
             <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -45,6 +45,8 @@ export default function ContactPage() {
                 );
               })}
             </div>
+
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">למשל: ״אנחנו מעתיקים הזמנות מהחנות למערכת המלאי בכל בוקר״. אין צורך לצרף סיסמאות, חשבוניות או פרטי לקוחות. השיחה הראשונית חינם; פיתוח או בדיקה מעמיקה מתומחרים בנפרד, רק אם מחליטים להתקדם.</p>
 
             <div className="mt-10 grid gap-8 border-t pt-7 text-base text-zinc-300 sm:grid-cols-2" style={{ borderColor: "var(--border)" }}>
               <div>
