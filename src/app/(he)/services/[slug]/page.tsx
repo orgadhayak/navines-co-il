@@ -346,6 +346,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </article>
           ) : null}
           {isPaymentDiscrepancyReviewService ? (
+            <article className="border-y py-6" style={{ borderColor: "var(--border)" }}>
+              <h2 className="text-2xl font-semibold">מתחילים מתיאור קצר, לא מפרטי חשבון</h2>
+              <p className="mt-3 leading-8">למשל: ״הספק אישר החזר אבל הוא לא מופיע בדוח״. ספרו לנו מי הגוף ומה התקופה הכללית. לאחר בירור ההתאמה נסביר איזה חומר צריך ובאיזה ערוץ להעביר אותו.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a className="btn-primary" href={contactWhatsappHref}>בקשו בדיקה ללא תשלום</a>
+                <a className="btn-secondary" href={contactEmailHref}>פנייה ראשונית במייל</a>
+              </div>
+              <p className="mt-5 text-sm leading-7">אפשר גם להתחיל לבד: <a className="editorial-link" href="https://www.boi.org.il/information/bank-paymnts/financial-education/campaigns/account_deposite/" target="_blank" rel="noopener noreferrer">בנק ישראל מסביר איך לאתר חשבונות ללא תנועה בחינם</a>, ו<a className="editorial-link" href="https://itur.mof.gov.il/main" target="_blank" rel="noopener noreferrer">הר הכסף הוא שירות ממשלתי לאיתור חסכונות</a>. השירות שלנו נפרד מהכלים הממשלתיים. איתור אינו אישור למשיכה או הבטחה לסכום.</p>
+            </article>
+          ) : null}
+          {isPaymentDiscrepancyReviewService ? (
             <article className="border-r-4 border-sky-500 bg-sky-50/70 p-5 text-right dark:bg-sky-950/20">
               <h2 className="text-2xl font-semibold text-slate-950 dark:text-white">בדיקה מבוססת הרשאה ומסמכים, בלי הבטחת החזר</h2>
               <p className="mt-3 text-lg leading-8 text-slate-700 dark:text-zinc-300">

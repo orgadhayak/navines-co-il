@@ -2757,6 +2757,7 @@ function PaymentDiscrepancyReviewArticleBody() {
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
       <h2>פער הוא סימן לבדיקה, לא הבטחה להחזר</h2>
+      <p>רוצים עזרה עם הבדיקה? <Link href="/services/payment-discrepancy-review">שירות איתור כספים ובדיקת החזרים</Link> מתחיל ללא תשלום, עם עמלה במקרה של הצלחה לפי הסכם מראש. אנו משווים מול המסמכים המקוריים בבדיקה אנושית. מודל שמסמן חיוב כחריג אינו יכול לקבוע שמגיע החזר.</p>
       <p>
         חיוב כפול, זיכוי שלא מופיע, עמלה לא מובנת או סכום שלא תואם לחשבונית יכולים להצדיק בירור. הם אינם מוכיחים לבדם שמגיע החזר. הדרך הטובה להתחיל היא לבודד את העובדות: מה קרה, מתי, מול מי, איזה סכום מופיע בכל מקור, ואילו מסמכים תומכים בכך.
       </p>

@@ -237,7 +237,7 @@ export default function HomePage() {
               <p className="mt-3 text-lg leading-8 text-zinc-300">{financialReviewService.summary}</p>
             </div>
             <div className="mt-5 flex shrink-0 flex-wrap gap-3 lg:mt-0">
-              <Link className="btn-secondary" href={`/services/${financialReviewService.slug}`}>לבדיקה מסודרת</Link>
+              <Link className="btn-primary" href={`/services/${financialReviewService.slug}`}>בדיקת כספים ללא תשלום</Link>
               <Link className="editorial-link inline-flex items-center" href="/blog/how-to-review-payments-and-refunds">למדריך המעשי</Link>
             </div>
           </div>
