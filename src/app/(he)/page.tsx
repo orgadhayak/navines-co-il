@@ -115,6 +115,18 @@ export default function HomePage() {
       </nav>
 
       <LanguageStrip current="he" title="נביא נס ישראל בע״מ בעולם" />
+      <section className="border-y py-12" aria-labelledby="omnichannel-title" style={{ borderColor: "var(--border)" }}>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-semibold" style={{ color: "var(--primary)" }}>שירות לקוחות ומכירות עם AI</p>
+          <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">כל ערוצי העסק. ידע משותף. מקום אחד לניהול.</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8">מערכת שמחברת וואטסאפ, אינסטגרם, פייסבוק מסנג׳ר והאתר כדי לעזור ללקוחות לבחור, לקבל תשובות ולעבור לנציג כשצריך. כמו המערכת שבנינו לבאמפרס, בהתאמה למידע, לערוצים ולצוות שלכם.</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link className="btn-primary" href="/services/omnichannel-ai-customer-service">לתכנון מערכת השירות שלכם</Link>
+            <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לייעוץ ראשוני חינם על מערכת שירות ומכירות רב ערוצית. האתר והערוצים שלנו: ")}`}>ייעוץ ראשוני חינם</a>
+            <Link className="editorial-link self-center" href="/blog/omnichannel-ai-service-sales-guide">למדריך ולדוגמת באמפרס</Link>
+          </div>
+        </div>
+      </section>
 
       <AccountingPromo />
 

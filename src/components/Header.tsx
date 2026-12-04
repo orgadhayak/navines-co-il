@@ -25,6 +25,7 @@ const serviceGroups = [
       ["סוכן SEO אוטונומי ו־Search Console", "/services/autonomous-seo-agent-search-console-chatgpt"],
       ["חיבור נתונים ל-ChatGPT", "/services/chatgpt-business-data"],
       ["צ׳ט AI לאתרים", "/services/ai-chat-for-websites"],
+      ["שירות ומכירות בכל הערוצים", "/services/omnichannel-ai-customer-service"],
       ["מחקר החלטות וניסויים לאתרים", "/services/website-decision-research-experiments"],
       ["בניית אתרים ומערכות", "/services/web-development"],
       ["פלטפורמת מותג גלובלית", "/services/global-brand-b2b-platform"],

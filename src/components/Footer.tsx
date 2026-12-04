@@ -16,6 +16,7 @@ const footerGroups: FooterGroup[] = [
     title: "שירותים מרכזיים",
     items: [
       { label: "בינה מלאכותית ואוטומציה", href: "/services/ai-automation" },
+      { label: "שירות ומכירות בכל הערוצים", href: "/services/omnichannel-ai-customer-service" },
       { label: "מחקר החלטות וניסויים לאתרים", href: "/services/website-decision-research-experiments" },
       { label: "חשבונית אונליין ומערכות ל־ChatGPT", href: "/services/business-systems-chatgpt-integration" },
       { label: "פיתוח Connector ו־API מותאם", href: "/services/api-integrations" },

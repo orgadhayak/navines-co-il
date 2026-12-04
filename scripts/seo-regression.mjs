@@ -340,3 +340,9 @@ for (const text of ["קידום חנויות וירטואליות מתחיל מ�
   assert.ok(blogPage.includes(text), `Missing search intent guidance: ${text}`);
 }
 console.log("Focused SEO regression checks passed.");
+const omnichannel = segment(siteData, "omnichannel-ai-customer-service");
+for (const field of ["metaTitle:", "metaDescription:", "contact:", "faqs:", "באמפרס", "הרשאות"]) includes(omnichannel, field, "Omnichannel service content");
+includes(blogPage, 'post.slug === "omnichannel-ai-service-sales-guide"', "Dedicated omnichannel article");
+includes(homePage, "/services/omnichannel-ai-customer-service", "Homepage service discovery");
+includes(await read("src/components/Header.tsx"), "/services/omnichannel-ai-customer-service", "Desktop service navigation");
+includes(await read("src/components/Footer.tsx"), "/services/omnichannel-ai-customer-service", "Footer service discovery");
