@@ -85,7 +85,7 @@ for (const section of ["insights/music-distribution-for-artists", "insights/robl
 }
 for (const [slug, body] of [["technical-seo-hebrew", "TechnicalSeoArticleBody"], ["shopify-israel", "ShopifyIsraelArticleBody"], ["api-save-hours", "ApiPlanningArticleBody"]]) {
   const content = segment(siteData, slug);
-  for (const field of ["metaTitle:", "metaDescription:", "relatedSlugs:", "faqs:", 'updatedAt: "2026-11-10"']) includes(content, field, `${slug} search intent`);
+  for (const field of ["metaTitle:", "metaDescription:", "relatedSlugs:", "faqs:", `updatedAt: "${slug === "technical-seo-hebrew" ? "2026-12-04" : "2026-11-10"}"`]) includes(content, field, `${slug} search intent`);
   includes(blogPage, `if (post.slug === "${slug}") return <${body} />`, `${slug} dedicated content`);
 }
 includes(blogPage, "שליחה כפולה או חזרה אחרי timeout", "API failure handling guidance");
@@ -334,4 +334,9 @@ if (process.env.SEO_TEST_BASE_URL) {
   });
 }
 
+assert.ok(blogPage.includes('if (post.slug === "marketing-seo-service-guide") return <MarketingPlanningArticleBody />;'), "Marketing guide must not fall back to generic article text");
+assert.ok(blogPage.includes('"marketing-seo-service-guide": { href: "/services/seo-digital-marketing"'), "Marketing guide needs a relevant service handoff");
+for (const text of ["קידום חנויות וירטואליות מתחיל מהמוצרים", "מודדים פנייה מתאימה, לא רק לחיצה", "מה לבדוק בוורדפרס לפני שמתקינים עוד תוסף SEO"]) {
+  assert.ok(blogPage.includes(text), `Missing search intent guidance: ${text}`);
+}
 console.log("Focused SEO regression checks passed.");
