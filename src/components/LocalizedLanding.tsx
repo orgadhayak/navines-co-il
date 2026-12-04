@@ -10,6 +10,8 @@ import { localizedAffiliateProgramContent } from "@/content/localized/affiliate-
 import { localizedFinancialReviewContent } from "@/content/localized/payment-discrepancy-review";
 import { localizedMusicContent } from "@/content/localized/music-distribution";
 import { localizedRobloxContent } from "@/content/localized/roblox-brand-experiences";
+import { omnichannelCopy } from "@/content/localized/omnichannel";
+import { omnichannelPath } from "@/i18n/locales";
 import { localizedAffiliateArticlePaths, localizedAffiliateServicePaths, localizedFinancialReviewArticlePaths, localizedFinancialReviewServicePaths, localizedMusicArticlePaths, localizedMusicServicePaths, localizedRobloxArticlePaths, localizedRobloxServicePaths, localizedSafetyToolsArticlePaths } from "@/i18n/locales";
 import type { LocalizedLandingContent } from "@/content/localized/types";
 
@@ -30,6 +32,7 @@ export function LocalizedLanding({ content }: { content: LocalizedLandingContent
   const financialReview = localizedFinancialReviewContent[content.locale];
   const musicDistribution = localizedMusicContent[content.locale];
   const robloxExperience = localizedRobloxContent[content.locale];
+  const omnichannel = omnichannelCopy[content.locale];
   const pageUrl = `${site.url}/${content.locale}`;
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -77,6 +80,15 @@ export function LocalizedLanding({ content }: { content: LocalizedLandingContent
             </div>
           </aside>
         </section>
+
+        <LocalizedSection id="omnichannel" title={omnichannel.service.title}>
+          <p className="max-w-3xl text-lg leading-8" style={{ color: "var(--text-muted)" }}>{omnichannel.service.intro}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link className="btn-primary" href={omnichannelPath(content.locale)}>{omnichannel.serviceLink}</Link>
+            <Link className="btn-secondary" href={omnichannelPath(content.locale, true)}>{omnichannel.guide}</Link>
+            <a className="editorial-link self-center" href={whatsappHref(omnichannel.message)} target="_blank" rel="noopener noreferrer">{omnichannel.cta}</a>
+          </div>
+        </LocalizedSection>
 
         {toolsCopy ? (
           <LocalizedSection id="tools" eyebrow={toolsCopy.eyebrow} title={toolsCopy.previewTitle}>

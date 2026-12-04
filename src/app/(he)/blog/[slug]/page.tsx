@@ -8,6 +8,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { blogPosts, site } from "@/data/site";
 import { formatBlogDate } from "@/lib/dates";
 import { affiliateArticleAlternates, financialReviewArticleAlternates, musicArticleAlternates, robloxArticleAlternates, safetyToolsArticleAlternates } from "@/i18n/locales";
+import { omnichannelArticleAlternates } from "@/i18n/locales";
+import { OmnichannelLanguages } from "@/components/OmnichannelLanguages";
 import { breadcrumbSchema, createMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -24,6 +26,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     path: `/blog/${post.slug}`,
     type: "article",
   });
+  if (post.slug === "omnichannel-ai-service-sales-guide") {
+    return { ...metadata, alternates: { ...metadata.alternates, languages: omnichannelArticleAlternates } };
+  }
   if (post.slug === "affiliate-program-for-existing-website") {
     return { ...metadata, alternates: { ...metadata.alternates, languages: affiliateArticleAlternates } };
   }
@@ -3698,6 +3703,7 @@ function MarketingPlanningArticleBody() {
 function DefaultArticleBody({ post }: { post: (typeof blogPosts)[number] }) {
   if (post.slug === "omnichannel-ai-service-sales-guide") return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
+      <OmnichannelLanguages locale="he" article />
       <h2>הלקוח רואה עסק אחד, גם כשהצוות עובד בכמה תיבות</h2>
       <p>שאלה על מוצר באינסטגרם, בירור משלוח בוואטסאפ והתלבטות בצ׳ט באתר לא צריכים לקבל שלוש גרסאות של אותה מדיניות. מערכת רב ערוצית מחברת ערוצים למקורות ידע ולתהליך טיפול משותף. ב<Link href="/services/omnichannel-ai-customer-service">שירות המערכות הרב ערוציות שלנו</Link> מתחילים מהשאלות והתהליכים של העסק, ולא מהבטחה שבוט יודע הכול.</p>
       <h2>דוגמת באמפרס: מה חיברנו ומה נשאר פרטי</h2>

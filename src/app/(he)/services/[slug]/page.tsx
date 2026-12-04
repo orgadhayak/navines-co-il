@@ -6,6 +6,8 @@ import { Section } from "@/components/Section";
 import { services, site } from "@/data/site";
 import { affiliateServiceAlternates, financialReviewServiceAlternates, musicServiceAlternates, robloxServiceAlternates } from "@/i18n/locales";
 import { breadcrumbSchema, createMetadata } from "@/lib/seo";
+import { omnichannelServiceAlternates } from "@/i18n/locales";
+import { OmnichannelLanguages } from "@/components/OmnichannelLanguages";
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
@@ -20,6 +22,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: service.metaDescription || service.summary,
     path: `/services/${service.slug}`,
   });
+  if (service.slug === "omnichannel-ai-customer-service") {
+    return { ...metadata, alternates: { ...metadata.alternates, languages: omnichannelServiceAlternates } };
+  }
   if (service.slug === "affiliate-program-platform") {
     return { ...metadata, alternates: { ...metadata.alternates, languages: affiliateServiceAlternates } };
   }
@@ -146,6 +151,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <>
       <JsonLd data={faqSchema} />
       <JsonLd data={serviceSchema} />
+      {service.slug === "omnichannel-ai-customer-service" && <OmnichannelLanguages locale="he" />}
       <JsonLd data={breadcrumbSchema([{ name: "בית", href: "/" }, { name: "שירותים", href: "/services" }, { name: service.title, href: `/services/${service.slug}` }])} />
       <Section eyebrow={service.eyebrow} title={service.heroTitle || service.title} titleAs="h1">
         <p className="max-w-4xl text-lg leading-8 text-zinc-300">{service.summary}</p>

@@ -346,3 +346,11 @@ includes(blogPage, 'post.slug === "omnichannel-ai-service-sales-guide"', "Dedica
 includes(homePage, "/services/omnichannel-ai-customer-service", "Homepage service discovery");
 includes(await read("src/components/Header.tsx"), "/services/omnichannel-ai-customer-service", "Desktop service navigation");
 includes(await read("src/components/Footer.tsx"), "/services/omnichannel-ai-customer-service", "Footer service discovery");
+const omnichannelTranslations = await read("src/content/localized/omnichannel.ts");
+for (const locale of ["de", "jp", "ar", "hi", "fr", "zh"]) {
+  includes(omnichannelTranslations, `  ${locale}: {`, `Omnichannel translation ${locale}`);
+}
+includes(servicePage, "languages: omnichannelServiceAlternates", "Hebrew service reciprocal languages");
+includes(blogPage, "languages: omnichannelArticleAlternates", "Hebrew article reciprocal languages");
+includes(sitemapSource, "...omnichannelPages", "Localized omnichannel sitemap entries");
+includes(await read("src/components/LocalizedLanding.tsx"), "omnichannelPath(content.locale, true)", "Localized article discovery");

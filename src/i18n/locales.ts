@@ -25,6 +25,18 @@ export const siteLocales: Record<LocaleSlug, LocaleMeta> = {
 
 export const publicLocales: PublicLocale[] = ["de", "jp", "ar", "hi", "fr", "zh"];
 
+export function omnichannelPath(locale: LocaleSlug, article = false) {
+  if (locale === "he") return article ? "/blog/omnichannel-ai-service-sales-guide" : "/services/omnichannel-ai-customer-service";
+  return `/${locale}/${article ? "insights/omnichannel-ai-service-sales-guide" : "services/omnichannel-ai-customer-service"}`;
+}
+
+export const omnichannelServiceAlternates = Object.fromEntries(
+  (["he", ...publicLocales] as LocaleSlug[]).map((locale) => [siteLocales[locale].lang, `https://www.navines.co.il${omnichannelPath(locale)}`]),
+);
+export const omnichannelArticleAlternates = Object.fromEntries(
+  (["he", ...publicLocales] as LocaleSlug[]).map((locale) => [siteLocales[locale].lang, `https://www.navines.co.il${omnichannelPath(locale, true)}`]),
+);
+
 export const toolsAlternates = {
   "he-IL": "https://www.navines.co.il/tools",
   ...Object.fromEntries(publicLocales.map((locale) => [siteLocales[locale].lang, `https://www.navines.co.il/${locale}/tools`])),
