@@ -86,9 +86,9 @@ export default function HomePage() {
           <div className="home-hero-copy">
             <p className="home-hero-kicker"><bdi dir="ltr">NAVINES</bdi> · בית תוכנה ישראלי לעסקים וארגונים</p>
             <h1>נביא נס ישראל בע״מ</h1>
-            <p className="home-hero-offer">תוכנה, בינה מלאכותית ותשתיות דיגיטליות שבנויות לעבודה אמיתית.</p>
+            <p className="home-hero-offer">בונים מערכת שמתאימה לעסק שלכם, לא עסק שמתאים את עצמו למערכת.</p>
             <p className="home-hero-summary">
-              אנחנו מתכננים ומפתחים מערכות, אתרים, אוטומציות וכלי נתונים שמחברים בין צורך עסקי, חוויית משתמש וטכנולוגיה יציבה.
+              אנחנו מתכננים ומפתחים מערכות, אתרים, אוטומציות וכלי נתונים סביב הדרך שבה אתם עובדים. המטרה: נכס עסקי שאפשר לנהל, לשפר ולהרחיב עם השנים, עם גישה לידע ולנתונים שלכם לפי הרשאות שאתם קובעים.
             </p>
             <div className="home-hero-actions">
               <a className="btn-primary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, הגעתי מעמוד הבית של נביא נס. אשמח לייעוץ ראשוני לגבי: ")}`} rel="noopener noreferrer" target="_blank">ייעוץ ראשוני חינם בוואטסאפ</a>
@@ -115,11 +115,23 @@ export default function HomePage() {
       </nav>
 
       <LanguageStrip current="he" title="נביא נס ישראל בע״מ בעולם" />
+      <section className="border-y py-12" aria-labelledby="ownership-title" style={{ borderColor: "var(--border)" }}>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-semibold" style={{ color: "var(--primary)" }}>עצמאות דיגיטלית לעסק</p>
+          <h2 id="ownership-title" className="mt-3 max-w-4xl text-3xl font-semibold">לא חייבים להתאים את העסק לתוכנה. אפשר לבנות תוכנה סביב העסק.</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8">תוכנות מדף יכולות להיות פתרון מצוין להתחלה. כשדמי שימוש, מגבלות או מידע מפוזר מתחילים לעכב אתכם, נבחן אם נכון לפתח סביבת עבודה משלכם: תהליכים, הרשאות ונתונים שמאורגנים לצוות שלכם ויכולים להתפתח איתו. בעלות על קוד, מסירת גישה ואחסון נתונים מוגדרים במפורש בהסכם; שירותי אירוח, ערוצי הודעות ומודלי AI עשויים עדיין להיות כרוכים בתנאים ובעלויות חיצוניות.</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link className="btn-primary" href="/services/web-development">לבניית מערכת לעסק שלכם</Link>
+            <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לבדוק בניית מערכת עסקית בבעלות ובשליטה שמתאימות לנו. כיום אנחנו עובדים עם: ")}`} target="_blank" rel="noopener noreferrer">בדיקת התאמה ללא תשלום</a>
+          </div>
+        </div>
+      </section>
       <section className="border-y py-12" aria-labelledby="omnichannel-title" style={{ borderColor: "var(--border)" }}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold" style={{ color: "var(--primary)" }}>שירות לקוחות ומכירות עם AI</p>
           <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">כל ערוצי העסק. ידע משותף. מקום אחד לניהול.</h2>
           <p className="mt-4 max-w-3xl text-lg leading-8">מערכת שמחברת וואטסאפ, אינסטגרם, פייסבוק מסנג׳ר והאתר כדי לעזור ללקוחות לבחור, לקבל תשובות ולעבור לנציג כשצריך. כמו המערכת שבנינו לבאמפרס, בהתאמה למידע, לערוצים ולצוות שלכם.</p>
+          <p className="mt-3 max-w-3xl leading-7">במקום להישאר עם תסריט צ׳ט אחיד שמגביל אתכם, נבנה יחד סביבת שירות ומכירה שמבוססת על הידע המאושר שלכם. מגדירים מי שולט בתוכן, מי רשאי לראות נתוני לקוחות ואיך המערכת מתרחבת כשהעסק גדל.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link className="btn-primary" href="/services/omnichannel-ai-customer-service">לתכנון מערכת השירות שלכם</Link>
             <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לייעוץ ראשוני חינם על מערכת שירות ומכירות רב ערוצית. האתר והערוצים שלנו: ")}`}>ייעוץ ראשוני חינם</a>

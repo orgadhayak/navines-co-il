@@ -21,6 +21,7 @@ export function AccountingPromo({ full = false }: { full?: boolean }) {
             <Heading id="accounting-title" className="accounting-heading">דברו עם תוכנת החשבוניות שלכם</Heading>
             <p className="accounting-lead">המסמך שאתם מחפשים. הלקוח שעל הקו. התמונה של החודש. עכשיו אפשר להתחיל בשאלה, במקום לעבור בין דוחות.</p>
             <p className="accounting-copy">מחברים תוכנה נתמכת דרך TalkToData, פותחים את הפלאג ב־ChatGPT ושואלים בעברית על המידע הקיים. החיבור הרגיל מיועד לקריאה בלבד, גם לעובדים ולאנשי שירות מורשים. תוכנת החשבוניות נשארת מקור האמת.</p>
+            <p className="accounting-copy">כשהחיבור לתוכנה קיימת כבר אינו מספיק, אפשר לאפיין סביבת עבודה מותאמת סביב הנתונים והתהליכים שלכם. לא חייבים להחליף מיד מערכת שעובדת; בודקים מה נכון להשאיר, מה לבנות, ואיך להגדיר בעלות וגישה למידע בהסכם.</p>
             <div className="accounting-actions">
               <a className="btn-primary" href={accountingPlugin.href} target="_blank" rel="noopener noreferrer">לפתיחת פלאג החשבוניות</a>
               <a className="btn-secondary" href={accountingPlugin.connectionHref} target="_blank" rel="noopener noreferrer">לחיבור התוכנה שלכם</a>
