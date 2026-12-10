@@ -1621,7 +1621,7 @@ export const services: Service[] = [
     title: "פיתוח אפליקציות לעסקים",
     metaTitle: "פיתוח אפליקציות לעסקים: אפיון, API והשקה",
     metaDescription: "בניית אפליקציה סלולרית לעסק מאפיון ועד השקה: חוויית משתמש, חיבור למערכות, הרשאות ובדיקות. מתחילים בבדיקת הצורך ובתכנון גרסה ראשונה.",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-10",
     heroTitle: "פיתוח אפליקציות לעסקים, מאפיון ועד השקה",
     eyebrow: "אפליקציות מובייל",
     summary: "בניית אפליקציה סלולרית לעסק צריכה להתחיל מצורך אמיתי, לא מהרצון להיות בחנות האפליקציות. אפליקציה טובה צריכה לקצר תהליך, להקל על לקוחות או עובדים, לשלוח התראות כשצריך ולהתחבר ל API ולמערכות העסק כדי שהמידע יזרום למקום הנכון.",
@@ -1657,6 +1657,7 @@ export const services: Service[] = [
     ],
     relatedArticles: [
       { title: "בניית אפליקציה סלולרית לעסק", href: "/blog/mobile-app-service-guide", text: "מדריך שמסביר מתי צריך אפליקציה, מתי אתר מובייל מספיק, ואיך עוברים מרעיון למוצר שעובד." },
+      { title: "תכנון API לאפליקציה", href: "/blog/mobile-app-api-planning", text: "בחרו פעולה שהמשתמש צריך לבצע וקבלו רשימת בדיקות לחיבור לאתר הקיים." },
       { title: "למה חיבורי מערכות יכולים לחסוך לעסק שעות", href: "/blog/api-save-hours", text: "הרחבה על API, חיבורי מערכות והעברת מידע בין אפליקציה, אתר ומערכת ניהול." },
       { title: "חיבורי API ואינטגרציות", href: "/services/api-integrations", text: "עמוד השירות שמסביר איך מחברים אפליקציה למערכות קיימות." },
     ],
@@ -2264,6 +2265,19 @@ export const hebrewTools: HebrewTool[] = [
 ];
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "mobile-app-api-planning",
+    title: "פיתוח API לאפליקציה: איך מחברים אותה לאתר קיים?",
+    metaTitle: "פיתוח API לאפליקציה ולחיבור לאתר קיים | כלי אפיון",
+    metaDescription: "יש לכם אתר ואתם מתכננים אפליקציה? בדקו מתי אפשר להשתמש בממשק קיים, תכננו הרשאות וקבלו רשימת בדיקות לפי הפעולה באפליקציה, ללא הרשמה.",
+    category: "פיתוח אפליקציות",
+    tags: ["פיתוח API", "אפליקציות לעסקים", "חיבור לאתר קיים"],
+    date: "10 בדצמבר 2026",
+    publishedAt: "2026-12-10",
+    readingTime: "4 דקות",
+    excerpt: "לקוח הזמין באתר ורוצה לעקוב אחרי המשלוח באפליקציה. האם צריך לפתח ממשק חדש? מתחילים בפעולה אחת ובודקים מה האתר כבר מאפשר. כלי האפיון יכין לכם רשימת בדיקות לשיחה עם צוות הפיתוח.",
+    relatedSlugs: ["mobile-app-service-guide", "api-save-hours", "ecommerce-service-guide"],
+  },
   { slug: "omnichannel-ai-service-sales-guide", title: "וואטסאפ, אינסטגרם והאתר: איך בונים מערכת אחת לשירות ולמכירות", metaTitle: "שירות לקוחות ומכירות עם AI בכל ערוצי העסק", metaDescription: "מדריך לבניית מערכת AI שמרכזת שיחות מהאתר ומהרשתות: ידע מאושר, העברה לנציג, חיבורים ומדידה. עם דוגמה מפרויקט באמפרס של נביא נס ישראל.", category: "שירות לקוחות ואוטומציה", tags: ["שירות לקוחות AI", "וואטסאפ", "אינסטגרם", "מסנג׳ר", "איקומרס"], date: "4 בדצמבר 2026", publishedAt: "2026-12-04", updatedAt: "2026-12-04", readingTime: "6 דקות", excerpt: "לא עוד תשובה אחרת בכל ערוץ: איך מארגנים ידע, מנהלים שיחות ומעבירים לאדם את המקרים שצריכים שיקול דעת. מבט על מערכת שבנינו לבאמפרס ועל מה שצריך לבדוק בעסק שלכם.", relatedSlugs: ["ai-chat-for-business-website", "ecommerce-service-guide", "business-automation-start"] },
 {
   "slug": "noise-google-bing-yandex-chatgpt",
@@ -2842,7 +2856,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["סינון חשבוניות עם AI", "סריקת חשבוניות ב AI", "סורק חשבוניות AI", "עיבוד חשבוניות אוטומטי", "חילוץ נתונים"],
     date: "12 ביולי 2026",
     publishedAt: "2026-07-12",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-12-10",
     readingTime: "10 דקות",
     excerpt: "סינון חשבוניות עם AI עוזר לסרוק מסמכים, לחלץ ספק, תאריך, סכום, מע״מ ומספר חשבונית, לזהות חריגות ולהעביר רק נתונים מאומתים לתהליך עבודה מסודר.",
     serviceIntro: "המדריך מסביר איך סינון חשבוניות עם AI משלב סריקה, חילוץ, מיון, אימות וקליטה, ואיך מחברים את התוצאה למערכת חשבוניות או ERP עם בקרת אנוש והרשאות.",
@@ -2877,7 +2891,7 @@ export const blogPosts: BlogPost[] = [
   ] },
   { slug: "ai-automation-service-guide", title: "בינה מלאכותית ואוטומציה לעסקים, הסבר קצר וברור", category: "סקירת שירותים", tags: ["בינה מלאכותית", "אוטומציה", "וואטסאפ"], date: "18 בפברואר 2026", publishedAt: "2026-02-18", readingTime: "4 דקות", excerpt: "אוטומציה טובה עוזרת לעסק לענות מהר יותר, לסדר פניות, לחסוך עבודה ידנית ולתת לצוות יותר שליטה בלי להפוך את השירות לקר ומנותק.", englishTitle: "AI Automation for Business", englishExcerpt: "Smart automation helps a business answer faster, organize messages, reduce manual work and keep the team in control.", serviceIntro: "בשירות הזה אנחנו מתחילים מהתהליך העסקי: איפה פניות נתקעות, איפה הצוות חוזר על אותה פעולה ואיפה וואטסאפ, אתר ומערכת ניהול יכולים לעבוד יחד. משם בונים פתרון פשוט, מדיד וידידותי.", englishServiceIntro: "We start with the business process, then connect WhatsApp, website forms, tasks and customer data into a practical automation flow." },
   { slug: "web-systems-service-guide", title: "בניית אתרים ומערכות, מה העסק באמת מקבל", category: "סקירת שירותים", tags: ["אתרים", "מערכות", "תשתית"], date: "20 בפברואר 2026", publishedAt: "2026-02-20", readingTime: "4 דקות", excerpt: "אתר טוב הוא לא רק עיצוב יפה. הוא צריך להסביר, לייצר אמון, להביא פניות, להיטען מהר ולהתחבר לכלים שהעסק משתמש בהם.", englishTitle: "Web Development and Business Systems", englishExcerpt: "A good website is not only design. It should explain, build trust, generate inquiries, load fast and connect to the tools the business already uses.", serviceIntro: "אנחנו בונים אתרים, מערכות פנימיות, פורטלים ודשבורדים עם מחשבה על מה העסק צריך לעשות ביום יום. אנחנו גאים במיוחד במערכות שבנינו כי הן לא נשארות יפות על המסך, הן עוזרות לאנשים לעבוד טוב יותר.", englishServiceIntro: "We build websites, internal systems, portals and dashboards that support the daily work of the business, not just the visual layer." },
-  { slug: "ecommerce-service-guide", title: "מהי חנות איקומרס ואיך מתכננים את ההזמנה הראשונה?", metaTitle: "חנות איקומרס: מה זה, מה צריך להקמה ואיך בודקים הזמנה", metaDescription: "מדריך להקמת חנות איקומרס: בחירת פלטפורמה, עלויות הקמה ותחזוקה, סליקה, מלאי, בדיקות רכישה במובייל וקידום אורגני לפני שמביאים תנועה.", category: "איקומרס", tags: ["חנות איקומרס", "בניית חנות איקומרס", "חנות אונליין", "אתר מכירות", "שופיפיי", "ווקומרס"], date: "22 בפברואר 2026", publishedAt: "2026-02-22", updatedAt: "2026-12-03", readingTime: "9 דקות", excerpt: "איקומרס הוא מסחר באינטרנט. בחנות משלכם הלקוח בוחר מוצר, רואה את מחיר המשלוח ומשלם באתר. מה צריך לקרות בצד שלכם כדי שהמוצר הנכון יגיע אליו?", englishTitle: "eCommerce Store Guide", englishExcerpt: "An online store should connect products, payments, shipping, inventory, mobile UX, SEO and business systems.", serviceIntro: "המדריך מסביר מהי חנות איקומרס, למי היא מתאימה, מה ההבדל בין אתר רגיל לחנות, איך לבחור בין Shopify ל WooCommerce ומה צריך להכין לפני שמתחילים.", englishServiceIntro: "This guide explains what an eCommerce store is, when to use Shopify or WooCommerce, and what to prepare before building.", relatedSlugs: ["shopify-israel", "web-systems-service-guide", "mobile-app-service-guide"] },
+  { slug: "ecommerce-service-guide", title: "מהי חנות איקומרס ואיך מתכננים את ההזמנה הראשונה?", metaTitle: "בניית חנות איקומרס: עלויות, בחירת פלטפורמה ובדיקות", metaDescription: "מהי חנות איקומרס ואיך בונים אחת? השוו בין שופיפיי לווקומרס, חשבו עלות להזמנה בעזרת דוגמה ובדקו את המלאי, הסליקה והמשלוח לפני ההשקה.", category: "איקומרס", tags: ["חנות איקומרס", "בניית חנות איקומרס", "חנות אונליין", "אתר מכירות", "שופיפיי", "ווקומרס"], date: "22 בפברואר 2026", publishedAt: "2026-02-22", updatedAt: "2026-12-10", readingTime: "9 דקות", excerpt: "איקומרס הוא מסחר באינטרנט. בחנות משלכם הלקוח בוחר מוצר, רואה את מחיר המשלוח ומשלם באתר. מה צריך לקרות בצד שלכם כדי שהמוצר הנכון יגיע אליו?", englishTitle: "eCommerce Store Guide", englishExcerpt: "An online store should connect products, payments, shipping, inventory, mobile UX, SEO and business systems.", serviceIntro: "המדריך מסביר מהי חנות איקומרס, למי היא מתאימה, מה ההבדל בין אתר רגיל לחנות, איך לבחור בין Shopify ל WooCommerce ומה צריך להכין לפני שמתחילים.", englishServiceIntro: "This guide explains what an eCommerce store is, when to use Shopify or WooCommerce, and what to prepare before building.", relatedSlugs: ["shopify-israel", "web-systems-service-guide", "mobile-app-service-guide"] },
   { slug: "optimization-service-guide", title: "שיפור מהירות ואופטימיזציה, למה זה משפיע על פניות", category: "סקירת שירותים", tags: ["מהירות", "אופטימיזציה", "מובייל"], date: "24 בפברואר 2026", publishedAt: "2026-02-24", readingTime: "4 דקות", excerpt: "אם האתר נטען לאט, לקוחות עוזבים לפני שהם מבינים מה אתם מציעים. שיפור ביצועים מחזק אמון, חוויית משתמש וקידום אורגני.", englishTitle: "Performance Optimization", englishExcerpt: "If a website loads slowly, visitors leave before they understand the offer. Better performance improves trust, user experience and organic search.", serviceIntro: "אנחנו בודקים איפה האתר נתקע: תמונות, קוד, שרת, מובייל, קאש, קלאודפלייר או תוספים. אחר כך מתקנים לפי סדר עדיפויות עסקי, לא לפי רשימת מושגים מפחידה.", englishServiceIntro: "We inspect images, code, server response, mobile experience, cache, Cloudflare and plugins, then fix the bottlenecks by business priority." },
   { slug: "security-recovery-service-guide", title: "אבטחה ושחזור אתרים, כשצריך להחזיר שקט לעסק", category: "סקירת שירותים", tags: ["אבטחה", "שחזור", "תקלות"], date: "26 בפברואר 2026", publishedAt: "2026-02-26", readingTime: "4 דקות", excerpt: "אתר שנפרץ, נפל או מציג שגיאות פוגע באמון ובפניות. טיפול נכון מחזיר את האתר לפעולה ומקטין את הסיכון שהבעיה תחזור.", englishTitle: "Security and Website Recovery", englishExcerpt: "A hacked or broken website hurts trust and inquiries. Proper recovery brings the site back and reduces the chance of repeat issues.", serviceIntro: "אנחנו מטפלים בניקוי נוזקות, שחזור, תקלות וורדפרס, תעודות אבטחה, דומיין וגיבויים. המטרה היא להחזיר את העסק לפעילות רגועה וברורה.", englishServiceIntro: "We handle malware cleanup, recovery, WordPress issues, certificates, domain problems and backups, with a focus on getting the business stable again." },
   { slug: "marketing-seo-service-guide", title: "קידום אורגני ושיווק דיגיטלי: איך בוחרים תוכנית שמביאה פניות מתאימות", metaTitle: "קידום אורגני ושיווק דיגיטלי: תכנון ומדידת פניות", metaDescription: "איך בוחרים בין SEO, פרסום ודף נחיתה? מדריך לחנויות ולנותני שירותים: תעדוף עמודים, השוואת הצעות ומדידת פניות מתאימות, בלי הבטחות דירוג.", updatedAt: "2026-12-04", category: "סקירת שירותים", tags: ["קידום אורגני", "שיווק", "פניות"], date: "28 בפברואר 2026", publishedAt: "2026-02-28", readingTime: "7 דקות", excerpt: "שיווק טוב מתחיל באתר ברור, מהיר ומדיד. כשמבינים מה הלקוח מחפש ומה גורם לו לפנות, אפשר לשפר תוכן וקמפיינים בצורה חכמה.", englishTitle: "SEO and Digital Marketing", englishExcerpt: "Good marketing starts with a clear, fast and measurable website. When you understand what customers search for, you can improve content and campaigns.", serviceIntro: "אנחנו משלבים קידום אורגני, דפי נחיתה, מדידה, תוכן, מוניטין וקמפיינים עם חשיבה עסקית פשוטה: מה מביא פנייה אמיתית ומה רק נראה יפה בדוח.", englishServiceIntro: "We connect organic search, landing pages, tracking, content, reputation and campaigns to a simple business question: what brings real inquiries." },
@@ -2891,7 +2905,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["בניית אפליקציה סלולרית לעסק", "פיתוח אפליקציה סלולרית", "יצירת אפליקציה סלולרית", "אפליקציה לעסק", "iOS", "Android", "API"],
     date: "4 במרץ 2026",
     publishedAt: "2026-03-04",
-    updatedAt: "2026-09-22",
+    updatedAt: "2026-12-10",
     readingTime: "11 דקות",
     excerpt: "בניית אפליקציה סלולרית לעסק מתחילה באפיון הצורך, המשתמשים והמערכות שאליהן צריך להתחבר. המדריך מסביר איך לבחור פתרון, לפתח גרסה ראשונה, לבדוק, להשיק ולתחזק.",
     englishTitle: "Mobile App Development for Business",

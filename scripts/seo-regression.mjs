@@ -142,13 +142,17 @@ for (const term of ["metaTitle:", "metaDescription:", "relatedSlugs:", "האם �
 }
 includes(homePage, "/blog/build-your-own-business-workspace", "Homepage owned workspace article link");
 includes(invoicePost, 'metaTitle: "סינון חשבוניות עם AI: סריקה, חילוץ ואימות"', "Invoice metadata");
-includes(invoicePost, 'updatedAt: "2026-11-20"', "Invoice article updated date");
+includes(invoicePost, 'updatedAt: "2026-12-10"', "Invoice article updated date");
 includes(blogPage, "נתונים מדומים להמחשה בלבד", "Synthetic invoice example disclosure");
 includes(blogPage, "אינו מעיד שיש בו OCR", "Read-only connector is not an OCR promise");
 includes(blogPage, 'secondaryLabel={isInvoiceScanningPost ? "אפיון תהליך למסמכים"', "Invoice service handoff");
 includes(invoicePost, "אפשר לחבר את הנתונים ל־Morning, SUMIT, ריווחית או Priority?", "Invoice integration FAQ");
 includes(mobileAppPost, 'metaTitle: "בניית אפליקציה סלולרית לעסק: מדריך מעשי"', "Mobile app research intent and GSC topic metadata");
-includes(mobileAppPost, 'updatedAt: "2026-09-22"', "Mobile app article updated date");
+includes(mobileAppPost, 'updatedAt: "2026-12-10"', "Mobile app article updated date");
+includes(segment(siteData, "mobile-app-api-planning"), 'publishedAt: "2026-12-10"', "Mobile API guide published");
+includes(blogPage, '<MobileApiPlanner whatsappHref={site.whatsappHref}', "Mobile API guide includes the planning tool");
+includes(blogPage, 'href="/blog/mobile-app-api-planning"', "Mobile app guide links to the API planner");
+includes(segment(siteData, "mobile-app-development"), 'href: "/blog/mobile-app-api-planning"', "Mobile app service links to the API planner");
 includes(mobileAppPost, "כמה עולה בניית אפליקציה סלולרית לעסק?", "Mobile app cost FAQ");
 includes(mobileAppPost, "איך מתחילים יצירת אפליקציה סלולרית לעסק?", "Mobile app creation FAQ");
 includes(aiChatService, 'metaTitle: "צ׳ט AI לאתר שמכיר את העסק ומוביל לוואטסאפ"', "AI chat metadata");

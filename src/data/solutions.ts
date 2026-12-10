@@ -315,7 +315,7 @@ export const solutionPages: SolutionPage[] = [
   },
   {
     slug: "freelancers",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-10",
     navLabel: "פרילנסרים",
     title: "CRM, אוטומציה ופתרונות AI לפרילנסרים",
     metaTitle: "CRM לפרילנסרים: ניהול לקוחות בהתאמה אישית",

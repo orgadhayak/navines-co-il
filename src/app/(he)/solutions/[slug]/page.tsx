@@ -238,6 +238,11 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
 }
 
 function FreelancerCrmSection() {
+  const template = [
+    "לקוח,מקור הפנייה,שירות,שלב,פעולה הבאה,תאריך מעקב,מצב תשלום",
+    "לקוח לדוגמה א,המלצה,עיצוב,הצעה נשלחה,לבדוק אם יש שאלות,,טרם חויב",
+    "לקוח לדוגמה ב,אתר,ייעוץ,עבודה נמסרה,לוודא קבלת חשבונית,,ממתין לתשלום",
+  ].join("\r\n");
   const items = [
     "לידים שמגיעים ממקורות שונים",
     "לקוחות ופרטי קשר",
@@ -257,8 +262,11 @@ function FreelancerCrmSection() {
             CRM לפרילנסרים לא חייב להיות מערכת כבדה. אפשר לבנות סביבת ניהול לקוחות לפרילנסרים שמרכזת את המידע שכבר מגיע מהאתר, מהמייל ומוואטסאפ, ומוסיפה אוטומציה לפרילנסרים רק במקומות שבהם היא באמת חוסכת עבודה.
           </p>
           <p className="mt-4 max-w-3xl text-base leading-7 text-zinc-400">
-            כשהמידע מסודר, אפשר להוסיף ניתוח מידע לפרילנסרים: להבין מי מחכה לתשובה, אילו הצעות פתוחות ומה דורש טיפול השבוע.
+            התחילו עם שתי שורות לדוגמה בגיליון. החליפו אותן בפניות שלכם, קבעו פעולה ותאריך מעקב לכל לקוח ומיינו לפי התאריך הקרוב. אם אתם עדיין מעתיקים פניות ידנית מדי יום, אפשר לחבר את הטופס באתר למערכת.
           </p>
+          <a className="editorial-link mt-4 inline-block" download="navines-freelance-crm.csv" href={`data:text/csv;charset=utf-8,${encodeURIComponent("\uFEFF" + template)}`}>
+            הורדת תבנית מעקב לקוחות בחינם (CSV)
+          </a>
         </div>
         <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2">
           {items.map((item) => (
