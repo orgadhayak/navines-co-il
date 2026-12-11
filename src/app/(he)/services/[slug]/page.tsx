@@ -330,17 +330,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </article>
           ) : null}
           {isAccountHackRecoveryService ? (
-            <article className="rounded-[1.5rem] border border-red-300/25 bg-red-950/28 p-5 shadow-[0_0_42px_rgba(239,68,68,0.14)]">
-              <span className="inline-flex rounded-lg border border-red-200/30 bg-red-500/16 px-4 py-1 text-sm font-semibold text-red-100 shadow-[0_0_22px_rgba(248,113,113,0.18)]">
-                חירום דיגיטלי
-              </span>
-              <h2 className="mt-4 text-3xl font-semibold text-white">זה קורה עכשיו? אל תחכו</h2>
-              <p className="mt-3 text-lg leading-8 text-red-50/90">
-                אם מישהו מחזיק לכם בחשבון, שולח הודעות בשמכם, מאיים, דורש כסף או נועל אתכם מחוץ לחשבון, שלחו לנו הודעה עכשיו. נבדוק מה אפשר לעשות ומה הצעד הנכון.
-              </p>
-              <a className="mt-5 inline-flex min-h-12 items-center justify-center rounded-lg border border-red-100/35 bg-red-500/20 px-6 py-2.5 text-base font-semibold text-white transition hover:bg-red-500/30" href={site.whatsappHref}>
-                סיוע דחוף בוואטסאפ
-              </a>
+            <article className="space-y-4 border-y border-zinc-500 py-6 text-lg leading-8 text-zinc-300">
+              <h2 className="text-2xl font-semibold text-white">מה אפשר לעשות מיד, גם לפני שפונים אלינו?</h2>
+              <p>אפשר להתחיל לבד דרך <Link className="editorial-link" href="/blog/what-to-do-when-account-is-hacked#recovery-options">מסלולי השחזור הרשמיים לפי סוג החשבון</Link>. אם גם תיבת המייל נפגעה, טפלו בה תחילה כדי שהודעות שחזור לא יגיעו לידיים אחרות.</p>
+              <p><strong>שולחים בשמכם בקשות כסף?</strong> עדכנו את אנשי הקשר בערוץ נפרד. למשל: ״החשבון שלי אינו בשליטתי כרגע. אל תעבירו כסף, אל תמסרו קודים ואל תפתחו קישורים שקיבלתם ממני.״</p>
+              <p><strong>נפגע חשבון עסקי?</strong> בקשו ממנהל מורשה נוסף לבדוק הרשאות, מודעות פעילות ושינויים בתקציב. תעדו פעולות שלא אישרתם ופנו לספק התשלום בערוץ מוכר אם זיהיתם חיוב חשוד.</p>
             </article>
           ) : null}
           {isDueDiligenceService ? (
@@ -530,6 +524,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </Section>
       {contact ? (
         <CTA title={contact.title} text={contact.text} whatsappHref={contactWhatsappHref} whatsappLabel={contact.whatsappLabel} secondaryHref={contactEmailHref} secondaryLabel="שלחו לנו פרטים במייל" />
+      ) : isAutomationService ? (
+        <CTA
+          title="איזו משימה חוזרת גוזלת לכם זמן?"
+          text="בשיחת היכרות ללא עלות נבחן פעולה אחת, את המערכות המעורבות ואת הבדיקות שצריכות להישאר בידי הצוות. אפשר להתחיל בתיאור קצר, בלי גישה למערכות."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לייעוץ על אוטומציה בעסק. המשימה שחוזרת אצלנו היא: ")}`}
+          secondaryHref="/blog/business-automation-start#automation-calculator"
+          secondaryLabel="לחישוב הזמן שיכול להתפנות"
+        />
       ) : <CTA
         title={isMusicDistributionService ? "יש לכם שיר מוכן או קטלוג שצריך לעשות בו סדר?" : isRobloxExperienceService ? "יש לכם רעיון למשחק או לעולם מותג ברובלוקס?" : isAutonomousSeoService ? "רוצים להפוך את ה־SEO מלוח דוחות ללופ אוטונומי מבוקר?" : isAiAgentsService ? "רוצים לבנות סוכן AI ממוקד לעבודה השוטפת?" : isBusinessSystemsChatGptService ? "רוצים לשאול את המערכות שלכם שאלה רגילה ולקבל תשובה ברורה?" : isAiChatService ? "רוצים צ׳ט AI כזה באתר שלכם?" : isTechnicalSupportService ? "צריכים תמיכה טכנית עכשיו?" : isAccountHackRecoveryService ? "פרצו לכם לחשבון או לנכס דיגיטלי?" : isDueDiligenceService ? "לפני שאתם חותמים, רוצים לבדוק את התמונה הדיגיטלית?" : isAppraisalService ? "צריכים חוות דעת שמאית מסודרת?" : isLegalTechnologyService ? "קבלו הכוונה כללית לבחירת משרד" : isTrafficLawService ? "קבלו הכוונה כללית לבחירת עורך דין" : isAmazonSeoWebsiteService ? "יש לכם מוצרים פעילים ב אמזון?" : isBrowserExtensionService ? "יש לכם רעיון לתוסף? בואו נהפוך אותו לכלי אמיתי" : isChatGptDataService ? "רוצים לדבר עם הנתונים של העסק שלכם דרך ChatGPT?" : `רוצים לבדוק אם ${service.title} מתאים לעסק שלכם?`}
         text={isMusicDistributionService ? "שלחו לנו מה כבר מוכן: שיר, עטיפה, שם אמן, תאריך רצוי וקישורים קיימים. נבדוק מה חסר לפני הפצה, אילו פרופילים צריך לסדר ואיך לבנות השקה מקצועית בלי להבטיח השמעות או הכנסה." : isRobloxExperienceService ? "ספרו לנו מי המותג, למי המשחק מיועד ומה הייתם רוצים שהשחקן ירגיש או יעשה. נבדוק אם נכון להתחיל בעולם קטן, אירוע או משחק רחב יותר, בלי להבטיח תנועה או ויראליות." : isAutonomousSeoService ? "שלחו את כתובת האתר וציינו אם קיימות גישות ל־Search Console, ל־GA4, לקוד ולאחסון. נגדיר התחלה בקריאה בלבד, בדיקות חובה ורמת אוטונומיה לפני שמאפשרים שינוי, דיפלוי או טיפול בלוגים." : isAiAgentsService ? "שלחו לנו את המטרה, שמות המערכות והמשימה החוזרת. נגדיר לסוכן מקורות, כלים והרשאות, נתחיל מתרחיש קטן ונוסיף אוטונומיה רק אחרי בדיקה, לוגים ובקרת אדם." : isBusinessSystemsChatGptService ? "שלחו לנו את שמות המערכות, למשל Morning, Green Invoice, Priority או קו מערכות, ואת שלוש השאלות שהכי קשה לענות עליהן היום. נבדוק API, הרשאות ואיכות נתונים ונציע חיבור ראשון קטן, שימושי ובטוח." : isAiChatService ? "דברו איתנו בוואטסאפ. שלחו כתובת אתר או תיאור קצר של העסק, ונבדוק איזה צ׳ט קצר, ברור ומדויק יכול לעזור לגולשים שלכם." : isTechnicalSupportService ? "שלחו הודעה בוואטסאפ עם התקלה, מה הפסיק לעבוד ומה דחוף. נבדוק אם אפשר לעזור מרחוק או אם נדרשת הגעה לפי צורך." : isAccountHackRecoveryService ? "שלחו הודעה קצרה עם מה קרה, באיזה חשבון מדובר, האם עדיין יש גישה למייל או לטלפון, וצילום מסך אם יש. לא נבטיח תוצאה, אבל נעזור להבין את המצב ולפעול נכון." : isDueDiligenceService ? "שלחו לנו איזה עסק, אתר, חנות או פעילות אתם בודקים, ומה כבר קיבלתם מהמוכר. נבנה רשימת בדיקות ושאלות שיעזרו לכם להבין את התמונה הדיגיטלית לפני החלטה." : isAppraisalService ? "שלחו לנו בוואטסאפ מה סוג האירוע ומתי הוא קרה: רכב, רכוש או חקלאות. בפנייה הראשונה אל תשלחו מסמכים רגישים; נבין את הצורך ונכוון איך להעביר חומר בצורה מסודרת." : isLegalTechnologyService || isTrafficLawService ? "אפשר לכתוב לנו רק את נושא הפנייה הכללי, בלי מסמכים ובלי מידע רגיש. נביא נס אינה משרד עורכי דין, אינה קשורה מסחרית למשרד מסוים ואינה מבטיחה התאמה, מחיר או תוצאה." : isAmazonSeoWebsiteService ? "שלחו לנו כמה קישורים למוצרים, ספרו באיזו מדינה אתם מוכרים, ונבדוק איך אפשר לבנות סביבם אתר חזק, עשיר ומוכן לצמיחה מחוץ ל אמזון." : isBrowserExtensionService ? "שלחו לנו בוואטסאפ הסבר קצר על הרעיון, למי הוא מיועד ואיזו פעולה הוא אמור לחסוך. נבדוק אם נכון להתחיל בגרסה פשוטה, אילו הרשאות נדרשות ואיך להפוך את זה לתוסף ברור ובטוח." : isChatGptDataService ? "שלחו לנו איזו מערכת יש לכם ונבדוק איך אפשר לחבר אותה: שופיפיי, ווקומרס, אמזון, איביי, CRM, ERP, גוגל אנליטיקס, מלאי, הזמנות או מערכת פנימית. לא בטוחים אם זה אפשרי? כתבו לנו ונכוון אתכם." : "כתבו לנו בוואטסאפ מה קיים אצלכם היום ומה הייתם רוצים לשפר. נחזור עם כיוון פשוט, ברור ומעשי."}
@@ -573,6 +575,8 @@ function AutomationEngagement() {
           <li>מסמך שהתקבל: <Link className="editorial-link" href="/blog/ai-invoice-scanning-and-filtering">חילוץ נתונים וסינון חשבוניות עם AI</Link>, בדיקה ואישור לפני העברה למערכת.</li>
           <li>סיכום לצוות: איסוף נתונים מורשים והכנת דוח או טיוטה. לשאלות המשך בודקים <Link className="editorial-link" href="/services/business-systems-chatgpt-integration">חיבור נתוני המערכות ל־ChatGPT</Link>.</li>
         </ul>
+        <h3 className="text-xl font-semibold text-white">איך בוחרים בין שני תהליכים?</h3>
+        <p>השוו למשל בין שיוך פניות לנציגים לבין מיון חשבוניות. מדדו בכל תהליך כמה זמן מוקדש לעבודה חוזרת וכמה לבדיקה מקצועית שתישאר גם אחרי הפיתוח. <Link className="editorial-link" href="/blog/business-automation-start#automation-calculator">מחשבון הזמן לאוטומציה עסקית</Link> יעזור להעריך מה באמת יתפנה לצוות.</p>
         <h3 className="text-xl font-semibold text-white">מה קורה אחרי הפיתוח?</h3>
         <p>בודקים גם כפילויות, הרשאות שנפסקו ומערכת שאינה זמינה. מגדירים תיעוד, אחריות לטיפול בכשל ודרך לעצור או להחזיר שלב לטיפול ידני. בוחנים את זמן הטיפול והתיקונים מול המצב הקודם לפני שמרחיבים את התהליך.</p>
         <h3 className="text-xl font-semibold text-white">מה מסכמים לקראת מסירת התהליך?</h3>

@@ -5,6 +5,7 @@ import { BrandInline } from "@/components/BrandInline";
 import { BlogCard } from "@/components/Cards";
 import { CTA } from "@/components/CTA";
 import { MobileApiPlanner } from "@/components/MobileApiPlanner";
+import { AutomationTimeCalculator } from "@/components/AutomationTimeCalculator";
 import { JsonLd } from "@/components/JsonLd";
 import { blogPosts, site } from "@/data/site";
 import { formatBlogDate } from "@/lib/dates";
@@ -210,6 +211,8 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const isInvoiceScanningPost = post.slug === "ai-invoice-scanning-and-filtering";
   const isEcommerceStorePost = post.slug === "ecommerce-service-guide";
   const guideService = {
+    "what-to-do-when-account-is-hacked": { href: "/services/account-hack-recovery", label: "לסיוע בשחזור גישה" },
+    "how-to-build-browser-extension-for-business": { href: "/services/browser-extension-development", label: "לפיתוח תוסף לעסק" },
     "mobile-app-api-planning": { href: "/services/mobile-app-development", label: "לפיתוח אפליקציה לעסק" },
     "mobile-app-service-guide": { href: "/services/mobile-app-development", label: "לאפיון אפליקציה לעסק" },
     "ecommerce-service-guide": { href: "/services/ecommerce", label: "לתכנון חנות אונליין" },
@@ -345,7 +348,23 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         {post.slug === "noise-google-bing-yandex-chatgpt" ? <NoiseSearchArticleBody /> : isTalkToDataAnalyticsPost ? <TalkToDataAnalyticsArticleBody /> : isOwnedWorkspacePost ? <OwnedWorkspaceArticleBody /> : isAgiConsolePost ? <AgiConsoleArticleBody /> : isNavinesNoisePost ? <NavinesNoiseArticleBody /> : isSeoLabPost ? <SeoLabArticleBody /> : isDecisionResearchPost ? <DecisionResearchArticleBody /> : isMusicDistributionPost ? <MusicDistributionArticleBody /> : isRobloxExperiencePost ? <RobloxBrandExperienceArticleBody /> : isPaymentDiscrepancyReviewPost ? <PaymentDiscrepancyReviewArticleBody /> : isAffiliateProgramPost ? <AffiliateProgramArticleBody /> : isAutonomousSeoAgentPost ? <AutonomousSeoAgentArticleBody /> : isCustomConnectorPost ? <CustomConnectorArticleBody /> : isMorningGreenInvoiceChatGptPost ? <MorningGreenInvoiceChatGptArticleBody /> : isBusinessSystemsChatGptPost ? <BusinessSystemsChatGptArticleBody /> : isNewSafetyToolsPost ? <NewSafetyToolsArticleBody /> : isSmartLocalToolsPost ? <SmartLocalToolsArticleBody /> : isHebrewToolsPost ? <HebrewToolsArticleBody /> : isToolsPortfolioPost ? <ToolsPortfolioArticleBody /> : isGlobalBrandCaseStudyPost ? <GlobalBrandCaseStudyArticleBody /> : isAmazonIQPost ? <AmazonIQArticleBody /> : isLegalOnlinePost ? <LegalOnlineArticleBody /> : isTrafficPointsPost ? <TrafficPointsArticleBody /> : isAppraisalGuidePost ? <AppraisalGuideArticleBody /> : isBrowserExtensionPost ? <BrowserExtensionArticleBody /> : isAccountantChoicePost ? <AccountantChoiceArticleBody /> : isBusinessAutomationPost ? <BusinessAutomationArticleBody /> : isInvoiceScanningPost ? <InvoiceScanningArticleBody /> : isEcommerceStorePost ? <EcommerceStoreArticleBody /> : isMobileAppPost ? <MobileAppDevelopmentArticleBody /> : isExternalAmazonTrafficPost ? <ExternalAmazonTrafficArticleBody /> : isMultilingualAmazonSeoPost ? <MultilingualAmazonSeoArticleBody /> : isSecureAccountsAfterHackPost ? <SecureAccountsAfterHackArticleBody /> : isAccountHackPost ? <AccountHackArticleBody /> : isBusinessDueDiligencePost ? <BusinessDueDiligenceArticleBody /> : isAiChatWebsitePost ? <AiChatWebsiteArticleBody /> : isTechnicalSupportPost ? <TechnicalSupportArticleBody /> : isSmartWebsiteLeadPost ? <SmartWebsiteLeadArticleBody /> : isBusinessWebsite999Post ? <BusinessWebsite999ArticleBody /> : isEmailDataPost ? <EmailToChatGptArticleBody /> : isTalkToDataPost ? <TalkToDataArticleBody /> : solutionArticle ? <SolutionArticleBody content={solutionArticle} /> : courseArticle ? <CourseArticleBody content={courseArticle} /> : <DefaultArticleBody post={post} />}
         {post.faqs?.length ? <PostFaqList faqs={post.faqs} /> : null}
       </article>
-      {isTalkToDataAnalyticsPost ? (
+      {post.slug === "shopify-israel" ? (
+        <CTA
+          title="מתכננים חנות שופיפיי בישראל?"
+          text="ספרו מה אתם מוכרים, איך המלאי מתעדכן ומי מוציא את המשלוח. בשיחת היכרות ללא עלות נבדוק איזו הזמנה כדאי לנסות לפני שבוחרים תבנית ותוספים."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לבדיקת התאמה לחנות שופיפיי בישראל. סוג המוצרים ואופן המשלוח שלנו: ")}`}
+          secondaryHref="/services/shopify"
+          secondaryLabel="לתכנון חנות שופיפיי"
+        />
+      ) : post.slug === "accountants-ai-data-automation" ? (
+        <CTA
+          title="באיזה שלב הצוות במשרד מתעכב?"
+          text="בחרו משימה אחת, למשל מעקב אחרי מסמכים חסרים. בשיחת היכרות ללא עלות נבדוק מה אפשר להכין אוטומטית ומה מחייב אישור של הצוות. אין צורך לשלוח מסמכי לקוחות."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent("שלום, קראתי את המדריך לאוטומציה במשרד רואי חשבון. אשמח לשיחה על התהליך הבא: ")}`}
+          secondaryHref="/solutions/accountants"
+          secondaryLabel="לפתרונות למשרדי רואי חשבון"
+        />
+      ) : isTalkToDataAnalyticsPost ? (
         <CTA
           title="רוצים להפוך נתוני אתר לעבודה שאפשר לבצע ולבדוק?"
           text="התקינו את TalkToData Analytics לניתוח GA4 בתוך ChatGPT, או ספרו לנו איזה מקור נתונים ותהליך תרצו להפוך לפלאגין, MCP או סביבת עבודה מותאמת."
@@ -974,7 +993,7 @@ function TrafficPointsArticleBody() {
 function BrowserExtensionArticleBody() {
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
-      <h2>מהו תוסף לדפדפן</h2>
+      <h2>מהו תוסף לדפדפן?</h2>
       <p>
         תוסף לדפדפן הוא כלי קטן שמותקן בדפדפן נתמך ומוסיף יכולת חדשה: קיצור דרך, מרכז כלים, בדיקה, עוזר חכם או חיבור מהיר לשירות קיים. במקרים רבים מתחילים מ Chrome או מדפדפנים מבוססי Chromium, אבל התכנון צריך להתייחס מראש גם ל Microsoft Edge, Brave, Opera ודפדפנים נוספים לפי דרישות הפרויקט.
       </p>
@@ -1046,6 +1065,14 @@ function BrowserExtensionArticleBody() {
       <p>
         הדוגמה ממחישה איך אפשר להפוך פעולות חוזרות לכלי נגיש בתוך הדפדפן. לתכנון פתרון משלכם, ראו את <Link href="/services/browser-extension-development">שירות פיתוח התוספים לדפדפן</Link>.
       </p>
+      <h2>דוגמה לאפיון תוסף כרום לצוות שירות</h2>
+      <p>נציג מעתיק מספר הזמנה מהחנות כדי לחפש אותה במערכת המשלוחים. לפני שמפתחים תוסף, בודקים אם קישור ישיר מהחנות כבר פותר את הבעיה. אם הצוות עובד בכמה חנויות שאין לו אפשרות לשנות, תוסף עשוי להתאים יותר.</p>
+      <ol>
+        <li>הנציג מסמן מספר הזמנה ולוחץ על התוסף. מגדירים באילו אתרים הפעולה מותרת ואיזה מידע נחוץ לחיפוש.</li>
+        <li>אם נמצאו שני מספרים, התוסף מבקש לבחור אחד. אם אין הרשאה לצפייה במשלוח, הוא עוצר ומפנה לכניסה במערכת המקורית.</li>
+        <li>בודקים את התוסף מול הזמנה לדוגמה, ואז משנים את מבנה עמוד הבדיקה. אם המספר כבר לא מזוהה, אסור להציג את פרטי ההזמנה הקודמת.</li>
+      </ol>
+      <p>כדי לקבל <Link href="/services/browser-extension-development">אפיון לתוסף דפדפן משלכם</Link>, תארו מאיזה מסך מתחילים, מה מעתיקים ואיפה הפעולה מסתיימת. אין צורך בצילום של נתוני לקוח.</p>
       <h2>תוסף לדפדפן או פלאגין לסביבת AI?</h2>
       <p>תוסף דפדפן מתאים לפעולה שצריכה להיות ליד העמוד שבו עובדים. פלאגין אישי או שרת MCP מתאים לחשיפת כלים ומידע לסביבת AI תומכת. אלה אינם אותו מוצר או אותו תהליך התקנה. בשירות <Link href="/services/custom-ai-plugins-mcp-workspaces">בניית פלאגינים אישיים וסביבות עבודה עם MCP</Link> מתחילים מבדיקת המערכות וההרשאות לפני שמוסיפים אוטומציה.</p>
 
@@ -1178,10 +1205,11 @@ function AccountantChoiceArticleBody() {
 function BusinessAutomationArticleBody() {
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
-      <h2>תשובה קצרה: מהי אוטומציה עסקית?</h2>
+      <h2>מהי אוטומציה עסקית?</h2>
       <p>
-        אוטומציה עסקית היא חיבור של פעולות שחוזרות על עצמן לתהליך מסודר שעובד כמעט לבד: קבלת פנייה, שליחת הודעה, פתיחת משימה, סינון חשבונית, עדכון מערכת ניהול לקוחות או יצירת דוח. המטרה היא לא להחליף את העסק, אלא להפחית עבודה ידנית, טעויות וזמן תגובה.
+        אוטומציה עסקית היא ביצוע של משימות חוזרות לפי כללים שקבעתם מראש. למשל, כשלקוח ממלא טופס, המערכת בודקת אם יש פנייה פתוחה, משייכת אותה לנציג ומזכירה לו לחזור ללקוח. מי שמחליט מה להציע ללקוח הוא עדיין הנציג.
       </p>
+      <p>יש לכם משימה כזאת בעסק? <a href="#automation-calculator">חשבו כמה זמן היא גוזלת ומה יישאר אחרי האוטומציה</a>, כולל בדיקות ותיקונים.</p>
       <h2>איך אוטומציה עסקית עובדת?</h2>
       <p>
         מתחילים ממיפוי פשוט: מה נכנס לעסק, מי צריך לטפל בזה, איפה המידע נשמר ומה קורה אחרי הטיפול. רק אחר כך מחברים כלים כמו וואטסאפ, מייל, טפסים, CRM, דוחות, חשבוניות או ChatGPT לתהליך אחד ברור.
@@ -1245,6 +1273,7 @@ function BusinessAutomationArticleBody() {
       </ul>
       <h2>איך בוחרים תהליך ראשון ובודקים כדאיות?</h2>
       <p>רושמים כמה פעמים התהליך מתרחש, כמה דקות עבודה ידנית הוא דורש, ואילו טעויות מחייבות טיפול חוזר. משווים זאת לעלות ההקמה, הכלים, התחזוקה והבדיקה האנושית שתישאר. חיסכון אפשרי בזמן הוא מספר הפעולות כפול ההפרש בין זמן הטיפול לפני ואחרי הבדיקה, לא הבטחה שהזמן הזה יהפוך להכנסה.</p>
+      <AutomationTimeCalculator whatsappHref={site.whatsappHref} />
       <h3>דוגמת חישוב: האם האוטומציה חוסכת עבודה בפועל?</h3>
       <p>בדוגמה להמחשה בלבד, צוות מטפל ב־100 פניות בחודש ומשקיע 6 דקות בכל פנייה. זהו בסיס של 10 שעות עבודה. אם בפיילוט נמדדו 2 דקות לבדיקה אחרי האוטומציה, נשארות כ־3 שעות ו־20 דקות. אם ניטור ותיקון חריגים דורשים עוד שעתיים בחודש, החיסכון נטו הוא כ־4 שעות ו־40 דקות, ולא 10 שעות.</p>
       <p>לבדיקת כדאיות כספית מחשבים את ערך הזמן שהתפנה לפי עלות העבודה בפועל, מפחיתים עלויות שוטפות ומשווים לעלות ההקמה. לא כל שעה שהתפנתה היא הוצאה שנחסכה או הכנסה חדשה. אם עלות התחזוקה והבקרה גבוהה מהתועלת, כדאי לשנות את התהליך או לבחור משימה אחרת.</p>
@@ -1785,7 +1814,16 @@ function SecureAccountsAfterHackArticleBody() {
 function AccountHackArticleBody() {
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
-      <h2>פרצו לי לאינסטגרם ושינו מייל. מה עושים עכשיו?</h2>
+      <h2 id="recovery-options" className="scroll-mt-32">איפה מתחילים שחזור גישה?</h2>
+      <ul>
+        <li><a href="https://www.instagram.com/hacked/" target="_blank" rel="noopener noreferrer">אינסטגרם: דיווח על חשבון שנפרץ</a></li>
+        <li><a href="https://www.facebook.com/hacked" target="_blank" rel="noopener noreferrer">פייסבוק: בדיקת חשבון שנפגע</a></li>
+        <li><a href="https://accounts.google.com/signin/recovery" target="_blank" rel="noopener noreferrer">גוגל וג׳ימייל: שחזור הגישה לתיבה</a></li>
+        <li><a href="https://faq.whatsapp.com/1131652977717250/" target="_blank" rel="noopener noreferrer">וואטסאפ: הנחיות להחזרת השליטה בחשבון</a></li>
+        <li><a href="https://telegram.org/faq#q-my-phone-was-stolen-what-do-i-do" target="_blank" rel="noopener noreferrer">טלגרם: מה עושים אם הטלפון נגנב</a></li>
+      </ul>
+      <p>אלה ערוצים רשמיים שאפשר לפתוח ישירות ללא מתווך. אם אינכם בטוחים מאיפה להתחיל, אפשר לקבל <Link href="/services/account-hack-recovery">ליווי בעברית בשחזור גישה</Link> דרך ערוץ קשר בטוח. אל תעבירו לאיש קישור איפוס.</p>
+      <h2>פרצו לי לאינסטגרם ושינו את המייל. מה עושים עכשיו?</h2>
       <p>
         קודם מאבטחים את תיבת המייל המקושרת ושומרים כל הודעת אבטחה שקיבלתם. אם אינסטגרם שלחה למייל הקודם הודעה רשמית על שינוי כתובת, בדקו אם מופיעה בה אפשרות לבטל את השינוי. אם אין אפשרות כזו, עברו למסלול השחזור הרשמי של אינסטגרם.
       </p>
@@ -1816,7 +1854,8 @@ function AccountHackArticleBody() {
         עזרה מקצועית מוצדקת כשזה חשבון עסקי, כשנשלחות הודעות בשמכם, כשהמייל המקושר נפגע או כשיש דרישת כסף. העזרה אינה מבטיחה החזרת חשבון, אלא מסייעת בתיעוד, מיון המצב ופעולה מסודרת בערוצים החוקיים.
       </p>
 
-      <h2>מה לעשות אם פרצו לי לפייסבוק?</h2>
+      <h2>פרצו לי לפייסבוק ושינו את המייל והסיסמה. איך מתחילים?</h2>
+      <p>בדקו מה בדיוק אבד: אם אפשר להיכנס לפרופיל האישי אבל דף העסק נעלם, בקשו ממנהל נוסף לבדוק את הרשאות הדף ולתעד שינויים. אם גם הפרופיל האישי אינו נגיש, התחילו בשחזור שלו. איפוס סיסמת הפרופיל לבדו לא בהכרח יחזיר הרשאת ניהול שהוסרה.</p>
       <p>
         אם אינכם מזהים פוסטים, הודעות, שינויי סיסמה או מכשירים מחוברים, פתחו את תהליך השחזור הרשמי ממכשיר שכבר שימש אתכם בעבר, אם אפשר. בדקו גם אם נשלחה למייל הקודם הודעה שמאפשרת לבטל שינוי כתובת.
       </p>
@@ -1844,6 +1883,8 @@ function AccountHackArticleBody() {
         קראו את <a href="https://support.google.com/accounts/answer/6294825" rel="noopener noreferrer" target="_blank">הנחיות Google לאבטחת חשבון שנפרץ</a> או עברו ל<a href="https://accounts.google.com/signin/recovery" rel="noopener noreferrer" target="_blank">שחזור חשבון Google</a>. אם המייל שולט גם באתר, בדומיין או במערכות עסקיות, כדאי למפות מיד את כל נקודות הגישה. נביא נס אינה שותפה של Google.
       </p>
 
+      <h2>מה עושים כשנשלחות הודעות בשמי בוואטסאפ או בטלגרם?</h2>
+      <p>הזהירו את אנשי הקשר בשיחה או בערוץ אחר. אם יש לכם גישה לאפליקציה, בדקו את רשימת המכשירים המחוברים ונתקו מכשירים לא מוכרים. אם איבדתם גם את השליטה במספר, צרו קשר עם חברת הסלולר דרך ערוץ מוכר. אל תשתמשו בחשבון שנפגע כדי לתאם את השחזור.</p>
       <h2>אחרי שחזרתם לחשבון: איך מונעים השתלטות חוזרת?</h2>
       <ul>
         <li>מחליפים סיסמה ייחודית במייל הראשי ובחשבונות שנפגעו.</li>
@@ -2146,6 +2187,14 @@ function SolutionArticleBody({ content }: { content: (typeof solutionArticleCont
           </ol>
           <h2>מה חייב להישאר אצל הצוות המקצועי?</h2>
           <p>AI יכול להכין חומר ולהציע נקודות לבדיקה. פרשנות חשבונאית, אישור דיווח או החלטה כספית נשארים אצל איש המקצוע המתאים. תשובה בלי מקור, או סיכום שמערבב לקוחות ותקופות, אינם בסיס לפעולה. מגדירים מנגנון שמאפשר למערכת לומר שאין לה די מידע.</p>
+          <h2>תרגיל לצוות: מסמך הגיע רגע לפני שליחת התזכורת</h2>
+          <p>הכינו שני תיקי בדיקה עם ספק זהה. בתיק הראשון חסר מסמך לחודש הנוכחי ובשני כבר התקבל מסמך דומה. בקשו מהמערכת להכין רשימת השלמות לכל תיק בנפרד. כעת הוסיפו את המסמך החסר לתיק הראשון, בלי לסגור את טיוטת התזכורת.</p>
+          <ul>
+            <li>לפני אישור הטיוטה בדקו אם הרשימה התעדכנה. תזכורת שכבר אינה רלוונטית צריכה להיעצר.</li>
+            <li>אם התקבל מסמך לחודש אחר, המשימה צריכה להישאר פתוחה ולהציג לצוות מה דורש בירור.</li>
+            <li>ודאו שבאף שלב לא מופיעים בטיוטה שם לקוח, מסמך או קישור מהתיק השני.</li>
+          </ul>
+          <p>רשמו כמה דקות השקעתם בבדיקת הטיוטות ובתיקונים. הזינו את הזמנים ב<Link href="/blog/business-automation-start#automation-calculator">מחשבון הזמן לתהליך אוטומטי</Link> כדי להשוות לעבודה ידנית בחודש רגיל.</p>
           <h2>ניסוי קטן לפני שמחברים את כל המשרד</h2>
           <p>בוחרים תהליך אחד, עובדים על חומר שהגישה אליו אושרה ומשווים לתוצאה שבדק הצוות. בודקים זמן הכנה ותיקון, מסמכים שנשמטו, מקורות שגויים והפרדת הרשאות בין עובדים ולקוחות. רק אז מחליטים אם להרחיב, לשנות את התהליך או להישאר עם פתרון פשוט יותר.</p>
           <p>ליישום במשרד ראו <Link href="/solutions/accountants">פתרונות AI ואוטומציה לרואי חשבון</Link>. אם האתגר הוא העברת מידע בין תוכנות, <Link href="/services/business-systems-chatgpt-integration">בדיקת חיבור המערכות העסקיות</Link> קודמת לבחירת ממשק השיחה.</p>
@@ -2257,7 +2306,12 @@ function EmailToChatGptArticleBody() {
 function NewSafetyToolsArticleBody() {
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-a:text-glowred prose-headings:font-semibold prose-headings:text-white prose-li:text-zinc-300 prose-p:leading-8 prose-p:text-zinc-300">
-      <h2>למה הוספנו עוד שכבת בדיקה מקומית</h2>
+      <h2>מה קיבלתם ומה כדאי לבדוק קודם?</h2>
+      <ul>
+        <li>הודעה בשם ספק מוכר: <Link href="/tools#email-header">בדיקת כותרת מייל</Link> להשוואה בין השולח לכתובת התשובה.</li>
+        <li>תמונה עם קוד לסריקה: <Link href="/tools#qr">קריאת קוד QR מתמונה</Link> כדי לראות את הכתובת לפני פתיחתה.</li>
+        <li>הודעה על שינוי חשבון בנק: <Link href="/tools#bec-request">בדיקת בקשת תשלום</Link> ואימות מול הספק במספר שכבר היה ברשותכם.</li>
+      </ul>
       <p>
         הרבה פעולות דיגיטליות מתחילות בפריט קטן: תמונת QR, כותרת אימייל, בקשת תשלום או קישור שעובר בכמה תחנות. בדיוק שם קל לפספס פרט. הרחבנו את <Link href="/tools">עמוד הכלים בעברית</Link> ל־20 כלים כדי לתת לגולש דרך קצרה לעצור, לסדר סימנים ולהחליט מה צריך לאמת.
       </p>
@@ -2271,6 +2325,8 @@ function NewSafetyToolsArticleBody() {
       </p>
 
       <h2>בדיקת כותרת מייל: מה מעתיקים ומה מחפשים?</h2>
+      <p>כבר מסרתם סיסמה או קוד באתר חשוד? עברו ל<Link href="/blog/what-to-do-when-account-is-hacked">צעדים לאבטחת חשבון שנפרץ</Link> לפני המשך הבדיקה.</p>
+      <p>לדוגמה, נניח שהשדה <bdi dir="ltr">From</bdi> מציג <bdi dir="ltr">billing@example.com</bdi>, אבל בשדה <bdi dir="ltr">Reply-To</bdi> כתוב <bdi dir="ltr">pay@example.net</bdi>. לחיצה על תשובה תכוון את ההודעה לדומיין השני. אם לא ציפיתם לכך, אל תשיבו עם מסמכים לפני בירור. לצורך בדיקה הסירו פרטים מזהים ושמרו על ההבדל בין הדומיינים.</p>
       <p>שורת הנושא אינה כותרת המייל שהכלי צריך. פתחו את פרטי המקור של ההודעה והעתיקו את שדות הכותרת בלבד, בלי גוף ההודעה או הקבצים המצורפים. השוו בין כתובת השולח לכתובת שאליה תגיע תשובה. כתובות שונות יכולות להיות תקינות, למשל כשעסק משתמש בשירות דיוור; השאלה היא האם היעד מוכר ומתאים לבקשה.</p>
       <p>
         שם תצוגה באימייל קל לשנות. <Link href="/tools#email-header">בודק כותרות האימייל</Link> מסכם שדות כמו SPF, DKIM, DMARC, Reply-To ו־Return-Path. גם תוצאה תקינה אינה הוכחה שהבקשה לגיטימית, אבל פערים בין השדות או כישלונות אימות הם סיבה טובה לעצור ולבדוק דרך ערוץ רשמי.
@@ -3609,6 +3665,14 @@ function ShopifyIsraelArticleBody() {
       <h2>מתי שופיפיי מתאימה לעסק ישראלי?</h2>
       <p>שופיפיי היא פלטפורמה לניהול חנות אונליין: קטלוג, סל, הזמנות ויכולות תפעול. היא יכולה להתאים לעסק שרוצה מערכת מנוהלת, אך לפני הבחירה צריך לבדוק את הקטלוג, שיטת המכירה והחיבורים הנדרשים. לא כל צורך מצדיק אפליקציה נוספת או מעבר מחנות קיימת.</p>
       <p>אם אתם עדיין משווים בין פתרונות, התחילו ב<Link href="/blog/ecommerce-service-guide">מדריך לחנויות איקומרס</Link>. אם כבר בחרתם כיוון, <Link href="/services/shopify">שירותי שופיפיי של נביא נס</Link> מתחילים באפיון החנות והתפעול, ולא בבחירת תבנית בלבד.</p>
+      <h2>תרגיל לפני שבוחרים תבנית: הזמנה עם איסוף עצמי והחזרה</h2>
+      <p>בחרו מוצר שיש לו שתי מידות ורק יחידה אחת במידה המבוקשת. בחנות בדיקה בצעו הזמנה מהטלפון, בחרו איסוף עצמי ובקשו להחליף מידה אחרי שההזמנה הוכנה.</p>
+      <ul>
+        <li>בצד הלקוח: האם ברור מאיזה סניף אוספים, מה הסכום לתשלום ומתי אפשר להגיע?</li>
+        <li>במחסן: האם היחידה האחרונה נשמרה בסניף הנכון? האם ההחלפה מעדכנת את שתי המידות פעם אחת בלבד?</li>
+        <li>בצוות השירות: מי מאשר החזרה ומתי המוצר חוזר למלאי זמין למכירה?</li>
+      </ul>
+      <p>רשמו לכל שלב אם הוא נתמך בהגדרות החנות שלכם, דורש יישומון בתשלום או מצריך חיבור למערכת נפרדת. זו דרך להשוות הצעות הקמה לפי העבודה שתישאר לצוות.</p>
       <h2>עברית וכיווניות לאורך מסלול הקנייה</h2>
       <p>בדקו תפריט, חיפוש, קטגוריות, שמות מוצרים ארוכים, וריאציות וסל. ערבוב עברית, מספרים ומותגים באנגלית יכול ליצור סדר לא ברור גם כשהעמוד הראשי נראה תקין. בחנו את מסלול הקנייה בטלפון, כולל מילוי כתובת, הודעת שגיאה ואישור הזמנה.</p>
       <p>רשמו מה מגיע מהתבנית, מה מגיע מאפליקציה ומה שייך לתהליך התשלום. יכולת שינוי של רכיב אחד אינה הוכחה שאפשר לשנות כל מסך באותו אופן או באותו מסלול.</p>

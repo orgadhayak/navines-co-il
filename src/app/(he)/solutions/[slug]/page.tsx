@@ -75,8 +75,8 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
               <BrandInline text={solution.summary} />
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a className="btn-primary" href={site.whatsappHref}>
-                דברו איתנו בוואטסאפ
+              <a className="btn-primary" href={isAccountantSolution ? `${site.whatsappHref}?text=${encodeURIComponent("שלום, נשמח לייעוץ על אוטומציה במשרד הנהלת חשבונות או רואי חשבון. התהליך שנרצה לבדוק הוא: ")}` : site.whatsappHref}>
+                {isAccountantSolution ? "ייעוץ חינם לאוטומציה במשרד" : "דברו איתנו בוואטסאפ"}
               </a>
               <Link className="btn-secondary" href="/services/chatgpt-business-data">
                 לדבר עם הנתונים
@@ -104,6 +104,8 @@ export default async function SolutionPage({ params }: { params: Promise<{ slug:
             <p>בשיחת האפיון מתארים את המערכות, מי עובד בכל תיק ואילו משימות מתעכבות. חיבור ל־Morning, ריווחית או מערכת אחרת נבחן לפי המוצר המדויק, הגרסה וההרשאות; עצם קיום API אצל הספק אינו אומר שקיים חיבור מוכן או שכל פעולה נתמכת. אין צורך לשלוח סיסמאות או מסמכי לקוח בשיחה הראשונה.</p>
             <p>לצורך שאלות על מידע שכבר נמצא בתוכנה, בודקים <Link className="editorial-link" href="/services/business-systems-chatgpt-integration">חיבור מורשה של מערכות המשרד ל־ChatGPT</Link>. קריאה וסיכום אינם אישור לרישום, תשלום או דיווח חשבונאי.</p>
             <h3 className="text-2xl font-semibold text-white">איך בוחנים אם הפתרון מתאים?</h3>
+            <p>בחרו משימה אחת, למשל הכנת רשימת מסמכים חסרים בסוף החודש. לשיחת האפיון מספיק להגיע עם שמות התוכנות, מספר התיקים המשוער ומי שמאשר כל פנייה. אל תשלחו תיקי לקוחות, חשבוניות או פרטי כניסה.</p>
+            <p>אפשר להתחיל ב<Link className="editorial-link" href="/blog/business-automation-start#automation-calculator">חישוב זמן העבודה במשרד</Link>. ספרו כמה רשימות מכינים בחודש ומה משך ההכנה והבקרה לכל תיק.</p>
             <p>מתחילים בתהליך מוגדר ובודקים זמן טיפול, מספר השלמות ותיקונים, הפרדת הרשאות ותיעוד של כל אישור. רק לאחר בדיקה מול הצוות מחליטים אם להרחיב לתיקים ולתהליכים נוספים. אין הבטחה לחיסכון קבוע או לדיוק מוחלט.</p>
             <Link className="editorial-link" href="/blog/accountants-ai-data-automation">דוגמה לתהליך עבודה מבוקר עם AI במשרד רואי חשבון</Link>
           </div>

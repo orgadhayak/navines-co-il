@@ -166,6 +166,15 @@ const contextualEdges = {
   "/blog/talk-to-business-data-chatgpt": ["/services/business-systems-chatgpt-integration", "/services/chatgpt-business-data"],
   "/blog/talktodata-analytics-chatgpt-plugin": ["/services/chatgpt-business-data", "/services/custom-ai-plugins-mcp-workspaces", "/blog/connect-any-software-chatgpt-custom-connector"],
 };
+const calculator = pages.get("/blog/business-automation-start")?.html.querySelector("#automation-calculator");
+const recovery = pages.get("/services/account-hack-recovery")?.html;
+check(recovery?.querySelector('main a[href^="mailto:"]') && recovery.querySelector('main a[href^="https://wa.me/"]'), "Missing safe alternative contact channel for recovery");
+check(pages.get("/blog/what-to-do-when-account-is-hacked")?.html.querySelector('main a[href="https://www.instagram.com/hacked/"]'), "Missing direct Instagram recovery route");
+check(calculator?.querySelectorAll("label input").length === 4, "Automation calculator needs four labeled inputs in HTML");
+check(calculator?.querySelector('a[href^="https://wa.me/"]'), "Missing automation consultation link");
+for (const path of ["/services/ai-automation", "/blog/accountants-ai-data-automation", "/solutions/accountants"]) {
+  contextualEdges[path].push("/blog/business-automation-start#automation-calculator");
+}
 for (const [path, targets] of Object.entries(contextualEdges)) {
   const links = pages.get(path)?.html.querySelectorAll("main a[href]") || [];
   for (const target of targets) check(links.some((link) => link.getAttribute("href") === target && clean(link.textContent)), `${path}: missing contextual link to ${target}`);

@@ -85,7 +85,8 @@ for (const section of ["insights/music-distribution-for-artists", "insights/robl
 }
 for (const [slug, body] of [["technical-seo-hebrew", "TechnicalSeoArticleBody"], ["shopify-israel", "ShopifyIsraelArticleBody"], ["api-save-hours", "ApiPlanningArticleBody"]]) {
   const content = segment(siteData, slug);
-  for (const field of ["metaTitle:", "metaDescription:", "relatedSlugs:", "faqs:", `updatedAt: "${slug === "technical-seo-hebrew" ? "2026-12-04" : "2026-11-10"}"`]) includes(content, field, `${slug} search intent`);
+  const updatedAt = { "technical-seo-hebrew": "2026-12-04", "shopify-israel": "2026-12-11", "api-save-hours": "2026-11-10" }[slug];
+  for (const field of ["metaTitle:", "metaDescription:", "relatedSlugs:", "faqs:", `updatedAt: "${updatedAt}"`]) includes(content, field, `${slug} search intent`);
   includes(blogPage, `if (post.slug === "${slug}") return <${body} />`, `${slug} dedicated content`);
 }
 includes(blogPage, "שליחה כפולה או חזרה אחרי timeout", "API failure handling guidance");
@@ -197,11 +198,11 @@ includes(aiSearchVisibilityService, "Claude-SearchBot", "Anthropic search crawle
 includes(aiSearchVisibilityService, "PerplexityBot", "Perplexity search crawler guidance");
 includes(aiSearchVisibilityService, "אינו מבטיח אינדוקס", "llms.txt limitation");
 includes(accountantsSolution, 'title: "AI בהנהלת חשבונות ואוטומציה למשרדי רואי חשבון"', "Accountants service-intent H1");
-includes(accountantsSolution, 'updatedAt: "2026-09-22"', "Accountants solution updated date");
+includes(accountantsSolution, 'updatedAt: "2026-12-11"', "Accountants solution updated date");
 includes(accountantsSolution, "AI להנהלת חשבונות", "Accountants solution query coverage");
 includes(accountantsSolution, "אפשר לחבר Morning, חשבונית ירוקה או מערכת הנהלת חשבונות אחרת?", "Accountants integration FAQ");
 includes(accountantsPost, 'metaTitle: "AI במשרד רואי חשבון: מדריך לתהליך עבודה מבוקר"', "Accountants article guide-intent metadata");
-includes(accountantsPost, 'updatedAt: "2026-09-22"', "Accountants article updated date");
+includes(accountantsPost, 'updatedAt: "2026-12-11"', "Accountants article updated date");
 includes(accountantsPost, "AI חשבונאי", "Accountants article search variant");
 includes(accountantsPost, "אפשר לחבר לחשבונית אונליין, Morning או Green Invoice?", "Accountants article integration FAQ");
 includes(autonomousSeoPost, "קידום אורגני אוטונומי", "Autonomous SEO article keyword");
