@@ -96,7 +96,8 @@ includes(await read("src/components/SiteDocument.tsx"), 'yandex: "1650634498dc3e
 const harediMarketingService = segment(siteData, "haredi-marketing");
 const organicMarketingService = segment(siteData, "seo-digital-marketing");
 for (const [content, label] of [[harediMarketingService, "Haredi marketing"], [organicMarketingService, "Organic marketing"]]) {
-  for (const term of ["metaTitle:", "metaDescription:", 'updatedAt: "2026-10-28"', "processSteps:", "contact:", "emailSubject:"]) includes(content, term, label);
+  const date = content === organicMarketingService ? "2026-12-11" : "2026-10-28";
+  for (const term of ["metaTitle:", "metaDescription:", `updatedAt: "${date}"`, "processSteps:", "contact:", "emailSubject:"]) includes(content, term, label);
 }
 for (const term of ["מוצר פיזי", "תוכנית שיווק", "אין בכך הצהרה על הסכם", "האם מבטיחים מכירות או מספר לידים?", "/services/seo-digital-marketing"]) includes(harediMarketingService, term, "Marketing scope and accurate claims");
 for (const term of ["Google Search Console", "Bing Webmaster Tools", "IndexNow", "אינדוקס אינו מבטיח דירוג", "/services/haredi-marketing"]) includes(organicMarketingService, term, "Organic search scope and discovery");
@@ -191,8 +192,8 @@ includes(autonomousSeoService, "Google Analytics", "Analytics service keyword");
 includes(autonomousSeoService, "שינוי בקוד", "Autonomous code change service copy");
 includes(autonomousSeoService, "דיפלוי", "Deployment service copy");
 includes(autonomousSeoService, "לוגים", "Server logs service copy");
-includes(aiSearchVisibilityService, 'metaTitle: "קידום במנועי AI: ChatGPT, Gemini ו־Perplexity"', "AI search visibility metadata");
-includes(aiSearchVisibilityService, 'updatedAt: "2026-09-02"', "AI search visibility modified date");
+includes(aiSearchVisibilityService, 'metaTitle: "שירותי GEO וקידום במנועי AI: ChatGPT וג׳מיני"', "AI search visibility metadata");
+includes(aiSearchVisibilityService, 'updatedAt: "2026-12-11"', "AI search visibility modified date");
 includes(aiSearchVisibilityService, "OAI-SearchBot", "OpenAI search crawler guidance");
 includes(aiSearchVisibilityService, "Claude-SearchBot", "Anthropic search crawler guidance");
 includes(aiSearchVisibilityService, "PerplexityBot", "Perplexity search crawler guidance");

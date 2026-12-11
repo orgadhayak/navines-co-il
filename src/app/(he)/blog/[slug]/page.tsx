@@ -348,7 +348,15 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         {post.slug === "noise-google-bing-yandex-chatgpt" ? <NoiseSearchArticleBody /> : isTalkToDataAnalyticsPost ? <TalkToDataAnalyticsArticleBody /> : isOwnedWorkspacePost ? <OwnedWorkspaceArticleBody /> : isAgiConsolePost ? <AgiConsoleArticleBody /> : isNavinesNoisePost ? <NavinesNoiseArticleBody /> : isSeoLabPost ? <SeoLabArticleBody /> : isDecisionResearchPost ? <DecisionResearchArticleBody /> : isMusicDistributionPost ? <MusicDistributionArticleBody /> : isRobloxExperiencePost ? <RobloxBrandExperienceArticleBody /> : isPaymentDiscrepancyReviewPost ? <PaymentDiscrepancyReviewArticleBody /> : isAffiliateProgramPost ? <AffiliateProgramArticleBody /> : isAutonomousSeoAgentPost ? <AutonomousSeoAgentArticleBody /> : isCustomConnectorPost ? <CustomConnectorArticleBody /> : isMorningGreenInvoiceChatGptPost ? <MorningGreenInvoiceChatGptArticleBody /> : isBusinessSystemsChatGptPost ? <BusinessSystemsChatGptArticleBody /> : isNewSafetyToolsPost ? <NewSafetyToolsArticleBody /> : isSmartLocalToolsPost ? <SmartLocalToolsArticleBody /> : isHebrewToolsPost ? <HebrewToolsArticleBody /> : isToolsPortfolioPost ? <ToolsPortfolioArticleBody /> : isGlobalBrandCaseStudyPost ? <GlobalBrandCaseStudyArticleBody /> : isAmazonIQPost ? <AmazonIQArticleBody /> : isLegalOnlinePost ? <LegalOnlineArticleBody /> : isTrafficPointsPost ? <TrafficPointsArticleBody /> : isAppraisalGuidePost ? <AppraisalGuideArticleBody /> : isBrowserExtensionPost ? <BrowserExtensionArticleBody /> : isAccountantChoicePost ? <AccountantChoiceArticleBody /> : isBusinessAutomationPost ? <BusinessAutomationArticleBody /> : isInvoiceScanningPost ? <InvoiceScanningArticleBody /> : isEcommerceStorePost ? <EcommerceStoreArticleBody /> : isMobileAppPost ? <MobileAppDevelopmentArticleBody /> : isExternalAmazonTrafficPost ? <ExternalAmazonTrafficArticleBody /> : isMultilingualAmazonSeoPost ? <MultilingualAmazonSeoArticleBody /> : isSecureAccountsAfterHackPost ? <SecureAccountsAfterHackArticleBody /> : isAccountHackPost ? <AccountHackArticleBody /> : isBusinessDueDiligencePost ? <BusinessDueDiligenceArticleBody /> : isAiChatWebsitePost ? <AiChatWebsiteArticleBody /> : isTechnicalSupportPost ? <TechnicalSupportArticleBody /> : isSmartWebsiteLeadPost ? <SmartWebsiteLeadArticleBody /> : isBusinessWebsite999Post ? <BusinessWebsite999ArticleBody /> : isEmailDataPost ? <EmailToChatGptArticleBody /> : isTalkToDataPost ? <TalkToDataArticleBody /> : solutionArticle ? <SolutionArticleBody content={solutionArticle} /> : courseArticle ? <CourseArticleBody content={courseArticle} /> : <DefaultArticleBody post={post} />}
         {post.faqs?.length ? <PostFaqList faqs={post.faqs} /> : null}
       </article>
-      {post.slug === "shopify-israel" ? (
+      {post.slug === "ecommerce-seo-checklist" ? (
+        <CTA
+          title="באיזו קטגוריה בחנות כדאי להתחיל?"
+          text="שלחו קישור ציבורי לקטגוריה ומוצר אחד שחשוב לכם למכור. בשיחת היכרות ללא עלות נבחן איפה כדאי להתחיל: בחיפוש, בעמוד המוצר או בדרך לקופה. אין צורך בגישה לחנות."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לייעוץ על קידום חנות קיימת. הקטגוריה והמוצר שחשובים לנו: ")}`}
+          secondaryHref="/services/seo-digital-marketing"
+          secondaryLabel="לקידום אורגני של החנות"
+        />
+      ) : post.slug === "shopify-israel" ? (
         <CTA
           title="מתכננים חנות שופיפיי בישראל?"
           text="ספרו מה אתם מוכרים, איך המלאי מתעדכן ומי מוציא את המשלוח. בשיחת היכרות ללא עלות נבדוק איזו הזמנה כדאי לנסות לפני שבוחרים תבנית ותוספים."
@@ -2384,7 +2392,15 @@ function SmartLocalToolsArticleBody() {
 
   return (
     <div className="prose prose-invert mt-10 max-w-none prose-a:text-glowred prose-headings:font-semibold prose-headings:text-white prose-li:text-zinc-300 prose-p:leading-8 prose-p:text-zinc-300">
-      <h2>למה כלי קטן יכול להיות שימושי יותר מעוד עמוד הסבר</h2>
+      <h2>איזה כלי מתאים לקישור שקיבלתם?</h2>
+      <ul>
+        <li><Link href="/tools#link">בדיקת קישור בודד</Link> כשיש כתובת גלויה ורוצים לזהות את שם האתר.</li>
+        <li><Link href="/tools#message-links">חילוץ קישורים מהודעה</Link> כשיש כמה כתובות בטקסט. הסירו קודם שמות, טלפונים ומספרי הזמנה.</li>
+        <li><Link href="/tools#qr">קריאת קוד QR מתמונה</Link> כשהכתובת מסתתרת בתוך תמונה.</li>
+      </ul>
+      <h3>איך קוראים כתובת שנראית מוכרת?</h3>
+      <p>בדוגמה הבדיונית <bdi dir="ltr">shop.example.com.delivery.example.net</bdi> מופיע השם <bdi dir="ltr">shop.example.com</bdi> בתחילת הכתובת, אבל הדומיין בדוגמה הוא <bdi dir="ltr">example.net</bdi>. גם סימן מנעול לא מוכיח שזה העסק שאליו התכוונתם להגיע.</p>
+      <p>אם ההודעה מבקשת תשלום או התחברות, היכנסו לאפליקציה המוכרת בעצמכם. אל תדביקו קישורי איפוס או התחברות אישיים בכלי בדיקה. אם כבר מסרתם קוד, עברו ל<Link href="/blog/what-to-do-when-account-is-hacked">מדריך לשחזור גישה לחשבון</Link>.</p>
       <p>
         כשגולש צריך להחליט אם לפתוח קישור, לנקות רשימת אימיילים או לבדוק קמפיין, הוא לא תמיד צריך מערכת גדולה. כלי קצר שנותן סימנים ברורים יכול לעזור לעצור, לסדר את המידע ולבחור את הצעד הבא. לכן הרחבנו את <Link href="/tools">עמוד הכלים בעברית</Link> ל־20 כלים מקומיים.
       </p>
@@ -3756,6 +3772,7 @@ function MarketingPlanningArticleBody() {
       <h2>קידום חנויות וירטואליות מתחיל מהמוצרים והקטגוריות</h2>
       <p>בחרו קטגוריה מסחרית אחת ובדקו אם היא עוזרת לקונה לבחור: סוגי מוצרים, הבדלים, זמינות, משלוח וקישורים לפריטים הנכונים. עמוד מוצר צריך מידע שמתאים למוצר המסוים, לא פסקה משוכפלת עם שם אחר. כשמוצר אזל, מחליטים לפי המלאי הצפוי והביקוש, ולא מוחקים אוטומטית עמוד שכבר מקבל תנועה.</p>
       <p>בדקו גם מסלול הזמנה בסביבת בדיקה. חיפוש מוצלח שמוביל לסל שלא עובד הוא בעיה אחרת מדירוג נמוך. <Link href="/blog/ecommerce-service-guide">מדריך חנויות האיקומרס</Link> מפרט את הבדיקות התפעוליות; <Link href="/blog/technical-seo-hebrew">המדריך הטכני</Link> מתמקד בסריקה, אינדוקס וקישורים.</p>
+      <p>בחנות פעילה אפשר להיעזר ב<Link href="/blog/ecommerce-seo-checklist">גיליון הבדיקה לקידום חנויות וירטואליות</Link> כדי לתעד מה קרה בין החיפוש להזמנה ולהחליט מה לתקן קודם.</p>
       <h2>אצל נותני שירותים, כל עמוד צריך לענות על החלטה אחת</h2>
       <p>מי שפונה לבדיקת תקלה אינו בהכרח מחפש מערכת חדשה. הסבירו מה כלול בשירות, מה צריך לבדוק לפני הצעה ומה אינו כלול. דוגמה לתהליך ושאלות הכנה עוזרות יותר מהבטחת עליונות. אין צורך ליצור עמוד לכל וריאציה של אותה מילת חיפוש.</p>
       <h2>מה ההבדל בין תוכן אורגני לפרסום נייטיב?</h2>
@@ -3777,7 +3794,49 @@ function MarketingPlanningArticleBody() {
   );
 }
 
+function EcommerceSeoArticleBody() {
+  const worksheet = [
+    "שלב,מה לבדוק,כתובת העמוד,תקופה,מדד לפני,שינוי אחד,אחראי,תאריך בדיקה חוזרת,מדד אחרי,החלטה",
+    ...[
+      "גילוי,קישור מהקטגוריה למוצר בלי שימוש בחיפוש",
+      "אינדוקס,הכתובת שבחר מנוע החיפוש",
+      "חשיפה,חשיפות לשאילתה רלוונטית בישראל",
+      "כניסה,קליקים לאותה שאילתה באותו מכשיר",
+      "בחירה,הוספות לסל מהמוצר הנבדק",
+      "קופה,הזמנות שהושלמו",
+      "תפעול,ביטולים בגלל חוסר מלאי או שגיאת מחיר",
+    ].map(row => row + ",".repeat(8)),
+  ].join("\r\n");
+  return (
+    <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
+      <h2>איזה סימן רואים בחנות שלכם?</h2>
+      <ul>
+        <li><a href="#discovery">המוצר לא מופיע בחיפוש</a></li>
+        <li><a href="#intent">יש חשיפות אבל כמעט אין קליקים</a></li>
+        <li><a href="#basket">נכנסים לעמוד ולא מוסיפים לסל</a></li>
+        <li><a href="#checkout">מתחילים הזמנה ולא משלימים אותה</a></li>
+      </ul>
+      <p><a download="navines-store-seo.csv" href={`data:text/csv;charset=utf-8,${encodeURIComponent("\uFEFF" + worksheet)}`}>להורדת גיליון בדיקה לחנות בחינם (CSV)</a>. מלאו שורה אחת לכל בדיקה. אין צורך בפרטי קונים או הזמנות.</p>
+      <h2 id="discovery" className="scroll-mt-32">המוצר לא מופיע בחיפוש</h2>
+      <p>נסו להגיע למוצר מעמוד הבית דרך התפריט והקטגוריה, בלי להשתמש בתיבת החיפוש. אם הדרך היחידה למצוא אותו היא להקליד מק״ט, הוסיפו קישור רגיל מהקטגוריה המתאימה. בדקו גם מוצר שמופיע רק אחרי מעבר לעמוד הבא.</p>
+      <p>בבדיקת כתובת בגוגל סרץ׳ קונסול ובבינג השוו בין כתובת המוצר שפתחתם לבין הכתובת שמנוע החיפוש מכיר. אם צבעים שונים מובילים לאותו עמוד ראשי, בררו קודם אם זו בחירה מכוונת. אל תשנו כתובות של קטלוג שלם לפי דוגמה אחת.</p>
+      <h2 id="intent" className="scroll-mt-32">יש חשיפות אבל מעט קליקים</h2>
+      <p>נניח שחנות תיקים מקבלת חשיפות לביטוי ״תיקי מחשב לנשים״. הקונה רוצה להשוות אפשרויות, אבל בתוצאות מופיע דגם בודד שאזל. בדקו אם עמוד הקטגוריה מציג דגמים זמינים, מידות ומסננים שימושיים. לעומת זאת, בחיפוש של דגם ומידה מסוימים עמוד המוצר עשוי להתאים יותר.</p>
+      <p>סננו את הדוח לפי ישראל, סוג מכשיר ושאילתה, ובדקו איזה עמוד מקבל את החשיפות. אם המיקום השתנה מאוד בין התקופות, לא כדאי לייחס את השינוי בקליקים לכותרת לבדה.</p>
+      <h2 id="basket" className="scroll-mt-32">נכנסים לעמוד ולא מוסיפים לסל</h2>
+      <p>בדוגמת התיק, האם מסך של 15 אינץ׳ באמת נכנס לתא? הציגו את המידות הפנימיות, תמונה של התא ומדיניות החלפה ליד בחירת הדגם. ודאו שהמחיר והמלאי של הצבע שנבחר תואמים למידע בעמוד, בנתוני המוצר המובנים ובקובץ המוצרים אם יש כזה.</p>
+      <h2 id="checkout" className="scroll-mt-32">מתחילים הזמנה ולא משלימים אותה</h2>
+      <p>הריצו הזמנת בדיקה בטלפון בסביבת ניסוי. מתי נחשפת עלות המשלוח? האם אפשר לחזור מהקופה בלי לאבד את הצבע שבחרתם? בדקו שהאירוע נרשם פעם אחת בלבד במערכת המדידה והשוו להזמנות שהושלמו בחנות. תקלה במדידה יכולה להיראות כמו נטישה.</p>
+      <h2>איך יודעים אם התיקון עזר?</h2>
+      <p>בחרו שינוי אחד ותעדו מתי עלה. השוו תקופות באורך זהה עם אותם ימי שבוע, ורשמו אם היה מבצע, חג או מחסור במלאי. למשל, אם עלו הכניסות אבל ההזמנות נשארו ללא שינוי, בדקו אילו חיפושים נוספו ומי מהם הגיע לקופה. מעט הזמנות לא מספיקות למסקנה נחרצת.</p>
+      <p>להמשך: <Link href="/blog/technical-seo-hebrew">בדיקת SEO טכני בעברית</Link>, <Link href="/services/ecommerce">שיפור חנות קיימת</Link> או <Link href="/services/seo-digital-marketing">תוכנית קידום אורגני</Link>.</p>
+      <p>מקורות להעמקה: <a href="https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure">הנחיות גוגל לניווט בחנות</a> ו<a href="https://developers.google.com/search/docs/appearance/structured-data/product">נתונים מובנים למוצרים</a>.</p>
+    </div>
+  );
+}
+
 function DefaultArticleBody({ post }: { post: (typeof blogPosts)[number] }) {
+  if (post.slug === "ecommerce-seo-checklist") return <EcommerceSeoArticleBody />;
   if (post.slug === "mobile-app-api-planning") return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
       <h2>האם האפליקציה יכולה לעבוד עם המידע שכבר באתר?</h2>

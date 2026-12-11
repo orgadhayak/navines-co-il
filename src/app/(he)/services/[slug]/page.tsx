@@ -463,6 +463,34 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </article>
           ) : null}
           {isMobileAppService ? <MobileAppEngagement /> : null}
+          {isAiSearchVisibilityService ? (
+            <article className="space-y-4 border-t py-6 text-lg leading-8 text-zinc-300" style={{ borderColor: "var(--border)" }}>
+              <h2 className="text-2xl font-semibold text-white">איך בוחרים ספק שירותי GEO ומה מבקשים לראות בדוח?</h2>
+              <p>בקשו לראות שאלה של לקוח, תשובה שנבדקה, מקור ותיקון שאפשר לבצע. למשל, מי שמחפש ״חנות שמציעה איסוף עצמי ביום שישי״ צריך לדעת מאיזה סניף ומתי. אם עמוד הסניף אומר דבר אחד והקופה אומרת דבר אחר, מתחילים בבירור מול העסק ובעדכון שני המקומות.</p>
+              <ol className="list-decimal space-y-2 ps-6">
+                <li><strong>לפני השינוי:</strong> מתעדים את השאלה, השפה, מועד הבדיקה, המערכת שנבדקה ומהיכן הגיע המידע, אם הוצג מקור.</li>
+                <li><strong>באתר:</strong> מאמתים את הפרטים ומתקנים את העמוד שהלקוח יכול לפעול ממנו. בודקים גם אם אפשר להגיע אליו מקישור ציבורי.</li>
+                <li><strong>אחרי השינוי:</strong> חוזרים על מדגם השאלות. מפרידים בין אזכור של העסק, קישור לאתר, ביקור מזוהה ופנייה שקיבל הצוות. תשובות יכולות להשתנות גם בלי שינוי באתר.</li>
+              </ol>
+              <p>כשאין מקור הפניה מזוהה, אפשר לשאול את הפונה איך הגיע ולתעד את התשובה בנפרד. לא מייחסים כל כניסה ישירה ל־AI. להמשך: <Link className="editorial-link" href="/services/seo-digital-marketing">קידום אורגני</Link> או <Link className="editorial-link" href="/blog/ecommerce-seo-checklist">אבחון חנות קיימת</Link>.</p>
+            </article>
+          ) : null}
+          {service.slug === "seo-digital-marketing" || service.slug === "ecommerce" ? (
+            <article className="space-y-4 border-t py-6 text-lg leading-8 text-zinc-300" style={{ borderColor: "var(--border)" }}>
+              {service.slug === "ecommerce" ? (
+                <>
+                  <h2 className="text-2xl font-semibold text-white">החנות כבר באוויר, מאיפה מתחילים לשפר?</h2>
+                  <p>לפני שמחליפים פלטפורמה, בודקים מסלול קנייה אחד בטלפון. נתחיל בקטגוריה, נעבור בין מידות וצבעים ונבדוק אם המחיר והמלאי נשארים נכונים גם בסל. כך אפשר להפריד בין תקלה בחנות לבין מחסור בתנועה מתאימה.</p>
+                </>
+              ) : (
+                <>
+                  <h2 className="text-2xl font-semibold text-white">קידום חנויות וירטואליות לפי חיפושים והזמנות</h2>
+                  <p>מתחילים בקטגוריה חשובה לעסק ובודקים לאן מגיעים המחפשים בפועל. אם הם נוחתים על דגם שאזל, בוחנים את הקישורים לחלופות זמינות. אם הם מגיעים לקופה ונעצרים, בודקים את עלות המשלוח ואת תהליך התשלום לפני שמשקיעים בעוד תוכן.</p>
+                </>
+              )}
+              <Link className="editorial-link" href="/blog/ecommerce-seo-checklist">למדריך ולגיליון בדיקת החנות בחינם</Link>
+            </article>
+          ) : null}
           {isAutomationService ? <AutomationEngagement /> : null}
           {isChatGptDataService ? (
             <article className="border-t py-6" style={{ borderColor: "var(--border)" }}>
@@ -524,6 +552,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </Section>
       {contact ? (
         <CTA title={contact.title} text={contact.text} whatsappHref={contactWhatsappHref} whatsappLabel={contact.whatsappLabel} secondaryHref={contactEmailHref} secondaryLabel="שלחו לנו פרטים במייל" />
+      ) : isAiSearchVisibilityService ? (
+        <CTA
+          title="מה הלקוחות שואלים לפני שהם בוחרים בכם?"
+          text="שלחו כתובת ציבורית של עמוד אחד ושאלה שלקוחות שואלים אתכם. בשיחת היכרות ללא עלות נבחן מה אפשר להבין מהעמוד ואיזה פרט חסר כדי לפנות אליכם."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לבדוק נראות במנועי AI. כתובת האתר והשאלה שמעניינת את הלקוחות שלנו: ")}`}
+          secondaryHref={`${site.emailHref}?subject=${encodeURIComponent("ייעוץ בנושא נראות בחיפוש מבוסס AI")}`}
+          secondaryLabel="שלחו שאלה במייל"
+        />
       ) : isAutomationService ? (
         <CTA
           title="איזו משימה חוזרת גוזלת לכם זמן?"
