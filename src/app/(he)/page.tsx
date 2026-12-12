@@ -1,5 +1,5 @@
 import { AccountingPromo } from "@/components/AccountingPromo";
-import { HomeExperience, OrbitControl } from "@/components/HomeExperience";
+import { HomeExperience, HeroMotionControl } from "@/components/HomeExperience";
 import Image from "next/image";
 import Link from "next/link";
 import { featuredTalkToData, publicTalkToData } from "@/data/talktodata";
@@ -80,15 +80,9 @@ export default function HomePage() {
 
       <section className="home-hero">
         <div className="home-hero-media" aria-hidden="true">
-          <Image alt="" src="/brand/earth-at-night.webp" fill priority sizes="100vw" quality={80} />
-          <div className="orbital-stage">
-            <svg className="orbit-track" viewBox="0 0 680 420" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M-60 370 Q180 350 425 132 T740 35" fill="none" stroke="currentColor" strokeDasharray="4 9" />
-              <path d="M38 75v-13h13 M593 315h13v-13" fill="none" stroke="currentColor" />
-            </svg>
-            <Image className="orbit-station" alt="" src="/brand/iss-atlantis.webp" width={819} height={595} sizes="(max-width: 767px) 65vw, 43vw" loading="eager" />
-          </div>
+          <Image alt="" src="/brand/signal-weave.webp" fill priority sizes="(max-width: 767px) 100vw, 65vw" quality={85} />
         </div>
+        <HeroMotionControl />
         <div className="home-hero-inner mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="home-hero-copy">
             <p className="home-hero-kicker"><bdi dir="ltr">NAVINES</bdi> · בית תוכנה ישראלי לעסקים וארגונים</p>
@@ -108,10 +102,6 @@ export default function HomePage() {
             <Link href="/services/ecommerce">מסחר דיגיטלי</Link>
             <Link href="/services/technical-support-cyber-networks">תמיכה טכנית ותשתיות</Link>
           </nav>
-          <div className="home-image-credit">
-            <OrbitControl />
-            <span>צילומי נאס״א: <a href="https://www.nasa.gov/image-article/space-station-view-of-earth-at-night/" target="_blank" rel="noopener noreferrer">כדור הארץ</a> · <a href="https://www.nasa.gov/image-article/international-space-station-13/" target="_blank" rel="noopener noreferrer">תחנת החלל</a></span>
-          </div>
         </div>
       </section>
 

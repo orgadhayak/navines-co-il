@@ -926,47 +926,45 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
   min-height: min(45rem, calc(100svh - 8.5rem));
   overflow: hidden;
   isolation: isolate;
-  border-bottom: 1px solid #2b2b2b;
-  background: #000000;
+  border-bottom: 1px solid #28332c;
+  background: #060908;
   color: #ffffff;
 }
 
 .home-hero-media {
   position: absolute;
-  inset: 0;
+  inset: 0 auto 0 0;
+  width: 65%;
+  overflow: hidden;
   pointer-events: none;
+  mask-image: linear-gradient(to right, #000 57%, transparent);
 }
-
-.home-hero-media > img {
-  object-fit: cover;
-  object-position: center 55%;
-  filter: saturate(.72);
-  opacity: .83;
-}
-
-.home-hero-media::after {
-  content: "";
+.home-hero-media > img { object-fit: cover; object-position: 50% 58%; }
+.hero-motion-control {
+  display: none;
   position: absolute;
-  inset: 0;
-  background: linear-gradient(270deg, #030506 12%, rgba(3,5,6,.98) 38%, rgba(3,5,6,.42) 63%, transparent 91%);
+  z-index: 3;
+  left: max(1.4rem, calc((100% - 76rem) / 2));
+  bottom: 2rem;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #52635b;
+  border-radius: 50%;
+  background: #080c0b;
+  color: #d9eee3;
 }
-
-.orbital-stage { position: absolute; inset: 2% auto 3% 0; width: 48%; display: grid; place-items: center; mix-blend-mode: screen; }
-.orbit-track { position: absolute; inset: 0; width: 100%; height: 100%; color: #a1cdb9; opacity: .63; }
-.orbit-station { width: 89%; max-height: 90%; object-fit: contain; filter: contrast(1.07); }
-.orbit-control { display: none; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; border: 1px solid #688378; background: #08100f; color: #d3ffed; }
+.hero-motion-control:hover { color: #fff; border-color: #acecc7; }
+.hero-motion-control:focus-visible { outline: 2px solid #acecc7; outline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
-  .home-hero[data-orbit] .orbit-control { display: inline-flex; }
-  .home-hero-media > img { animation: horizon-arrival 36s ease-in-out infinite alternate paused; }
-  .orbit-station { animation: station-transit 18s ease-in-out infinite alternate paused; }
-  .home-hero[data-orbit="moving"] .home-hero-media > img, .home-hero[data-orbit="moving"] .orbit-station { animation-play-state: running; }
+  .home-hero[data-motion] .hero-motion-control { display: grid; }
+  .home-hero-media > img { animation: signal-drift 16s ease-in-out infinite alternate paused; }
+  .home-hero[data-motion="moving"] .home-hero-media > img { animation-play-state: running; }
 }
-
-@keyframes horizon-arrival {
-  from { transform: scale(1.035) translateX(-.8%); }
-  to { transform: scale(1.10) translateX(1.5%); }
+@keyframes signal-drift {
+  from { transform: scale(1.09) translate(-2%, 1%) skewY(-2deg); }
+  to { transform: scale(1.15) translate(2%, -1%) skewY(2deg); }
 }
-@keyframes station-transit { from { transform: translate(-3%, 2%) rotate(-3deg); } to { transform: translate(4%, -3%) rotate(2deg); } }
 
 .home-hero-inner {
   position: relative;
@@ -979,8 +977,9 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
   padding-bottom: 2rem;
 }
 
-.home-hero-copy {
-  max-width: 42rem;
+.home-hero-copy { width: min(54%, 42rem); }
+@media (min-width: 768px) and (max-width: 1000px) {
+  .home-hero-copy { width: 58%; }
 }
 
 .home-hero-kicker {
@@ -1034,21 +1033,6 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
   font-weight: 550;
 }
 
-.home-image-credit {
-  display: flex;
-  align-items: center;
-  gap: .75rem;
-  align-self: flex-end;
-  max-width: 100%;
-  margin-top: 1.5rem;
-  padding: 0.25rem 0.5rem;
-  background: #030607;
-  color: #c5d5ce;
-  font-size: 0.7rem;
-}
-
-.home-image-credit a { text-decoration: underline; text-underline-offset: .22em; }
-.home-image-credit a:hover, .orbit-control:hover { color: #fff; }
 
 .home-chapters {
   border-bottom: 1px solid var(--border);
@@ -1871,23 +1855,18 @@ main:not(.games-page) .dashboard-row {
     padding-bottom: 1.5rem;
   }
 
-  .home-hero-copy {
-    max-width: 100%;
-  }
+  .home-hero-copy { width: 100%; }
 
   .home-hero h1 {
     font-size: 3rem;
     line-height: 1.03;
   }
 
-  .home-hero { padding-top: 8.75rem; }
-  .home-hero-media { height: 10rem; overflow: hidden; }
-  .home-hero-media > img { object-position: center 62%; }
-  .home-hero-media::after { background: linear-gradient(to bottom, transparent 55%, #000 100%); }
-  .orbital-stage { width: 90%; inset: 0 5%; }
-  .orbit-station { width: auto; height: 100%; max-height: 100%; }
+  .home-hero { padding-top: 7.75rem; }
+  .home-hero-media { width: 100%; height: 8.75rem; mask-image: linear-gradient(to bottom, #000 76%, transparent); }
+  .home-hero-media > img { object-fit: fill; }
   .home-hero-inner { padding-top: 1rem; }
-  .home-image-credit { align-self: flex-start; font-size: 0.65rem; }
+  .hero-motion-control { top: .65rem; bottom: auto; left: 1rem; }
   .home-chapters > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-chapters a { min-height: 4rem; padding: 0.75rem; gap: 0.5rem; font-size: 0.85rem; }
   .home-chapters a:nth-child(3) { border-inline-start: 1px solid var(--border); }
