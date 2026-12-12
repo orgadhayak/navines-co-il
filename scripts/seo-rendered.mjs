@@ -142,6 +142,9 @@ for (const path of extraPaths) {
 for (const path of pages.keys()) check(path === "/" || incoming.has(path), `Orphan sitemap page: ${path}`);
 
 const contextualEdges = {
+  "/services/web-development": ["/blog/web-systems-service-guide", "/blog/internal-business-system"],
+  "/blog/web-systems-service-guide": ["/services/web-development", "/blog/internal-business-system"],
+  "/blog/internal-business-system": ["/services/web-development", "/blog/web-systems-service-guide"],
   "/blog/technical-seo-hebrew": ["/services/seo-digital-marketing", "/blog/ecommerce-service-guide", "/services/autonomous-seo-agent-search-console-chatgpt"],
   "/blog/shopify-israel": ["/services/shopify", "/blog/ecommerce-service-guide", "/blog/api-save-hours"],
   "/blog/api-save-hours": ["/services/api-integrations", "/services/mobile-app-development", "/blog/business-automation-start"],
@@ -170,6 +173,12 @@ const contextualEdges = {
   "/blog/talktodata-analytics-chatgpt-plugin": ["/services/chatgpt-business-data", "/services/custom-ai-plugins-mcp-workspaces", "/blog/connect-any-software-chatgpt-custom-connector"],
 };
 const calculator = pages.get("/blog/business-automation-start")?.html.querySelector("#automation-calculator");
+const briefs = pages.get("/blog/web-systems-service-guide")?.html.querySelectorAll("#portal-briefs a[download]") || [];
+check(briefs.length === 3 && new Set(briefs.map(a => a.getAttribute("download"))).size === 3, "Three distinct portal briefs must be available in the HTML");
+for (const brief of briefs) {
+  const href = brief.getAttribute("href") || "";
+  check(href.startsWith("data:text/csv;charset=utf-8,") && decodeURIComponent(href.slice(href.indexOf(",") + 1)).startsWith("\uFEFF"), "Portal briefs must be Hebrew-compatible CSV downloads");
+}
 const recovery = pages.get("/services/account-hack-recovery")?.html;
 check(recovery?.querySelector('main a[href^="mailto:"]') && recovery.querySelector('main a[href^="https://wa.me/"]'), "Missing safe alternative contact channel for recovery");
 check(pages.get("/blog/what-to-do-when-account-is-hacked")?.html.querySelector('main a[href="https://www.instagram.com/hacked/"]'), "Missing direct Instagram recovery route");

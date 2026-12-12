@@ -463,6 +463,15 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </article>
           ) : null}
           {isMobileAppService ? <MobileAppEngagement /> : null}
+          {service.slug === "web-development" ? (
+            <article className="space-y-4 border-t py-6 text-lg leading-8 text-zinc-300" style={{ borderColor: "var(--border)" }}>
+              <h2 className="text-2xl font-semibold text-white">בניית פורטל על בסיס אתר שכבר עובד</h2>
+              <p><Link className="editorial-link" href="/blog/web-systems-service-guide#portal-briefs">דפי אפיון לפורטל לקוחות, עובדים ומידע</Link> זמינים להורדה חינם. בחרו פעולה אחת שהיום דורשת פנייה לצוות, ורשמו כיצד תבדקו שהלקוח או העובד יכולים לבצע אותה בעצמם.</p>
+              <p>אם הלקוחות מתקשרים כדי לברר סטטוס או לבקש מסמך, לא בהכרח צריך להחליף את האתר. בודקים אם אפשר להשאיר את עמודי השירות הקיימים ולהוסיף אזור אישי שמציג לכל לקוח רק את המידע שלו.</p>
+              <p><strong>מה בודקים באפיון?</strong> מאיזו מערכת מגיע הסטטוס, מי מוסמך לשנות אותו, מה מותר להציג ללקוח ומה נשאר לצוות. אם אין גישה מתאימה למערכת המקור, מציגים את המגבלה ובוחנים חלופה לפני שמתחייבים לחיבור.</p>
+              <p><strong>מה בודקים במסירה?</strong> נכנסים בשני חשבונות בדיקה נפרדים, מוודאים שכל לקוח רואה רק את הרשומות שלו ובודקים מה קורה לקריאה פתוחה כשעובד עובר תפקיד. מסכמים גם מי ינהל משתמשים, גיבויים ותחזוקה לאחר ההשקה.</p>
+            </article>
+          ) : null}
           {isAiSearchVisibilityService ? (
             <article className="space-y-4 border-t py-6 text-lg leading-8 text-zinc-300" style={{ borderColor: "var(--border)" }}>
               <h2 className="text-2xl font-semibold text-white">איך בוחרים ספק שירותי GEO ומה מבקשים לראות בדוח?</h2>

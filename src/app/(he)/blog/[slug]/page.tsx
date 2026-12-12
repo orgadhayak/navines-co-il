@@ -6,6 +6,7 @@ import { BlogCard } from "@/components/Cards";
 import { CTA } from "@/components/CTA";
 import { MobileApiPlanner } from "@/components/MobileApiPlanner";
 import { AutomationTimeCalculator } from "@/components/AutomationTimeCalculator";
+import { PortalBriefs } from "@/components/PortalBriefs";
 import { JsonLd } from "@/components/JsonLd";
 import { blogPosts, site } from "@/data/site";
 import { formatBlogDate } from "@/lib/dates";
@@ -348,7 +349,15 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
         {post.slug === "noise-google-bing-yandex-chatgpt" ? <NoiseSearchArticleBody /> : isTalkToDataAnalyticsPost ? <TalkToDataAnalyticsArticleBody /> : isOwnedWorkspacePost ? <OwnedWorkspaceArticleBody /> : isAgiConsolePost ? <AgiConsoleArticleBody /> : isNavinesNoisePost ? <NavinesNoiseArticleBody /> : isSeoLabPost ? <SeoLabArticleBody /> : isDecisionResearchPost ? <DecisionResearchArticleBody /> : isMusicDistributionPost ? <MusicDistributionArticleBody /> : isRobloxExperiencePost ? <RobloxBrandExperienceArticleBody /> : isPaymentDiscrepancyReviewPost ? <PaymentDiscrepancyReviewArticleBody /> : isAffiliateProgramPost ? <AffiliateProgramArticleBody /> : isAutonomousSeoAgentPost ? <AutonomousSeoAgentArticleBody /> : isCustomConnectorPost ? <CustomConnectorArticleBody /> : isMorningGreenInvoiceChatGptPost ? <MorningGreenInvoiceChatGptArticleBody /> : isBusinessSystemsChatGptPost ? <BusinessSystemsChatGptArticleBody /> : isNewSafetyToolsPost ? <NewSafetyToolsArticleBody /> : isSmartLocalToolsPost ? <SmartLocalToolsArticleBody /> : isHebrewToolsPost ? <HebrewToolsArticleBody /> : isToolsPortfolioPost ? <ToolsPortfolioArticleBody /> : isGlobalBrandCaseStudyPost ? <GlobalBrandCaseStudyArticleBody /> : isAmazonIQPost ? <AmazonIQArticleBody /> : isLegalOnlinePost ? <LegalOnlineArticleBody /> : isTrafficPointsPost ? <TrafficPointsArticleBody /> : isAppraisalGuidePost ? <AppraisalGuideArticleBody /> : isBrowserExtensionPost ? <BrowserExtensionArticleBody /> : isAccountantChoicePost ? <AccountantChoiceArticleBody /> : isBusinessAutomationPost ? <BusinessAutomationArticleBody /> : isInvoiceScanningPost ? <InvoiceScanningArticleBody /> : isEcommerceStorePost ? <EcommerceStoreArticleBody /> : isMobileAppPost ? <MobileAppDevelopmentArticleBody /> : isExternalAmazonTrafficPost ? <ExternalAmazonTrafficArticleBody /> : isMultilingualAmazonSeoPost ? <MultilingualAmazonSeoArticleBody /> : isSecureAccountsAfterHackPost ? <SecureAccountsAfterHackArticleBody /> : isAccountHackPost ? <AccountHackArticleBody /> : isBusinessDueDiligencePost ? <BusinessDueDiligenceArticleBody /> : isAiChatWebsitePost ? <AiChatWebsiteArticleBody /> : isTechnicalSupportPost ? <TechnicalSupportArticleBody /> : isSmartWebsiteLeadPost ? <SmartWebsiteLeadArticleBody /> : isBusinessWebsite999Post ? <BusinessWebsite999ArticleBody /> : isEmailDataPost ? <EmailToChatGptArticleBody /> : isTalkToDataPost ? <TalkToDataArticleBody /> : solutionArticle ? <SolutionArticleBody content={solutionArticle} /> : courseArticle ? <CourseArticleBody content={courseArticle} /> : <DefaultArticleBody post={post} />}
         {post.faqs?.length ? <PostFaqList faqs={post.faqs} /> : null}
       </article>
-      {post.slug === "ecommerce-seo-checklist" ? (
+      {post.slug === "internal-business-system" || post.slug === "web-systems-service-guide" ? (
+        <CTA
+          title={post.slug === "internal-business-system" ? "איזה תהליך הולך לאיבוד בין המערכות?" : "מה הלקוח או העובד צריכים לעשות בפורטל?"}
+          text="אפשר להתחיל בשיחה על פעולה אחת שהיום דורשת מייל או שיחת טלפון. נבדוק אם שינוי באתר הקיים מספיק ומה נדרש אם בוחרים בפיתוח. שיחת ההיכרות ללא עלות."
+          whatsappHref={`${site.whatsappHref}?text=${encodeURIComponent(post.slug === "internal-business-system" ? "שלום, אשמח להתייעץ על מערכת ניהול פנימית. התהליך הראשון שנרצה לשפר: " : "שלום, אשמח לשיחה על בניית פורטל. המשתמשים והפעולה הראשונה שנרצה לאפשר: ")}`}
+          secondaryHref="/services/web-development"
+          secondaryLabel="לפיתוח אתרים ומערכות לעסק"
+        />
+      ) : post.slug === "ecommerce-seo-checklist" ? (
         <CTA
           title="באיזו קטגוריה בחנות כדאי להתחיל?"
           text="שלחו קישור ציבורי לקטגוריה ומוצר אחד שחשוב לכם למכור. בשיחת היכרות ללא עלות נבחן איפה כדאי להתחיל: בחיפוש, בעמוד המוצר או בדרך לקופה. אין צורך בגישה לחנות."
@@ -3836,6 +3845,45 @@ function EcommerceSeoArticleBody() {
 }
 
 function DefaultArticleBody({ post }: { post: (typeof blogPosts)[number] }) {
+  if (post.slug === "web-systems-service-guide") return (
+    <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
+      <h2>פורטל מידע: כשהתשובה זהה לכל הקוראים</h2>
+      <p>נניח שספק ציוד מקבל שוב ושוב שאלות על תחזוקה. הוראות שימוש לפי דגם, מידות ותנאי האחריות יכולות להופיע במרכז מידע ציבורי. במקום לבקש מכל קורא לפתוח חשבון, נותנים לו למצוא את הדגם ולהגיע למסמך הנכון. כדאי להגדיר מי מעדכן את ההוראות ואיך מסירים גרסה ישנה.</p>
+      <h2>פורטל לקוחות: כשהתשובה תלויה במי ששואל</h2>
+      <p>אותו לקוח שואל כעת מתי יגיע הטכנאי שלו. לוח התורים אינו תוכן לפרסום. הלקוח נכנס לאזור אישי ורואה את הקריאה שלו, המועד המעודכן ודרך לבקש שינוי. אם המוקד הוא שמאשר את השינוי, מציגים ״בקשה נשלחה״ ולא ״המועד עודכן״ עד שמתקבל אישור.</p>
+      <p>בעת האפיון בודקים מי מחזיק במידע: האתר, תוכנת השירות או מערכת אחרת. מגדירים גם מה הלקוח רואה אם לא התקבל עדכון מהמערכת. סטטוס עם מועד עדכון ברור עדיף על הבטחה שהצוות לא יכול לקיים.</p>
+      <h2>פורטל עובדים: כשהמידע משותף, אבל הסמכות שונה</h2>
+      <p>טכנאי צריך לראות את הקריאות שהוקצו לו. מנהלת משמרת צריכה להקצות מחדש קריאה, ומנהל מכירות לא בהכרח זקוק לגישה לאף אחת מהן. התחילו בטבלה קטנה של תפקיד, מידע מותר ופעולה מותרת. קבעו מי מסיר גישה כשהעובד עוזב או עובר תפקיד.</p>
+      <h2>ארבע שאלות לפני שמבקשים הצעת פיתוח</h2>
+      <ol>
+        <li>מה אפשר להשאיר פתוח לכולם ומה חייב להישאר פרטי? עמוד תיאור השירות יכול להישאר פתוח לחיפוש גם כאשר האזור האישי סגור.</li>
+        <li>איזו פעולה אחת תצדיק כניסה לפורטל בשבוע הראשון? בקשו הצעה עבורה בנפרד מתכונות עתידיות.</li>
+        <li>איך מטפלים בבקשה שלא נקלטה במערכת המקור? הגדירו מה מוצג למשתמש ולמי בצוות היא מועברת.</li>
+        <li>מה מקבלים במסירה? בקשו תיעוד, הרשאות ניהול ודרך לייצא מידע, וסכמו בחוזה מי אחראי לקוד ולתחזוקה.</li>
+      </ol>
+      <PortalBriefs />
+      <p>אם הבעיה היא בעיקר העברת העבודה בתוך הצוות, התחילו ב<Link href="/blog/internal-business-system">מדריך לאפיון מערכת פנימית</Link>. אם כבר ידוע מי יתחבר ומה יעשה, עברו ל<Link href="/services/web-development">שירות בניית אתרים ופורטלים</Link>.</p>
+    </div>
+  );
+  if (post.slug === "internal-business-system") return (
+    <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
+      <h2>עקבו אחרי בקשת רכש אחת, לא אחרי כל העסק</h2>
+      <p>עובדת מבקשת להזמין ציוד. המנהל מאשר במייל, איש הרכש מזמין והמחסן מקבל. כששואלים ״הציוד הגיע?״, האישור האחרון בתיבה לא בהכרח עונה על השאלה. ציירו את ארבע התחנות ותנו לכל אחת אחראי ותנאי סיום.</p>
+      <ol>
+        <li><strong>קליטה:</strong> מתעדים מה צריך, כמות ומועד מבוקש. בקשה בלי כמות נשארת אצל המבקש להשלמה.</li>
+        <li><strong>אישור:</strong> המנהל רואה את הבקשה הנכונה ואת התקציב הרלוונטי. החלטה והערה נשמרות יחד, ולא רק בשיחת טלפון.</li>
+        <li><strong>ביצוע:</strong> הרכש מזין מספר הזמנה. אם הספק אינו יכול לספק את כל הכמות, הבקשה עוברת להחלטה ולא נסגרת אוטומטית.</li>
+        <li><strong>סגירה:</strong> כשמגיעים רק שלושה מתוך חמישה פריטים, המחסן מתעד קבלה חלקית. מי שפתח את הבקשה רואה מה עוד חסר.</li>
+      </ol>
+      <h2>מה לבדוק לפני שמצרפים עוד עובדים?</h2>
+      <p>נסו עם נתוני דוגמה בקשה רגילה, בקשה שחזרה לתיקון ובקשה שאושרה פעמיים בטעות. בדקו עם כל בעל תפקיד אם ברור לו מה מחכה לטיפולו. ודאו שאישור חוזר אינו יוצר הזמנה נוספת וששינוי בכמות לא מוחק את היסטוריית האישור.</p>
+      <h2>מתי לא כדאי לפתח מערכת חדשה?</h2>
+      <p>אם המידע כבר נמצא בתוכנה אחת ורק ההתראה חסרה, התחילו בהגדרה או ב<Link href="/blog/business-automation-start">אוטומציה לתהליך הקיים</Link>. אם לכל מחלקה סטטוס אחר לאותה בקשה, צריך קודם להסכים מהו המקור הקובע. תוכנה חדשה לא תפתור הגדרה עסקית לא ברורה.</p>
+      <h2>איך מחליטים אם להרחיב?</h2>
+      <p>מדדו כמה בקשות הצריכו בירור ידני, כמה זמן חיכו לאישור וכמה נסגרו בלי שהציוד התקבל. השוו תקופות דומות ובדקו את החריגים עם הצוות. אם אנשים עדיין מנהלים רשימה מקבילה, שאלו איזה מידע חסר להם לפני שמוסיפים מסך נוסף.</p>
+      <p>כשהלקוחות עצמם צריכים לראות סטטוס, ראו <Link href="/blog/web-systems-service-guide">מתי להוסיף פורטל לקוחות</Link>. לדיון בבעלות, קוד ותחזוקה קראו על <Link href="/blog/build-your-own-business-workspace">סביבת עבודה בבעלות העסק</Link>.</p>
+    </div>
+  );
   if (post.slug === "ecommerce-seo-checklist") return <EcommerceSeoArticleBody />;
   if (post.slug === "mobile-app-api-planning") return (
     <div className="prose prose-invert mt-10 max-w-none prose-headings:font-semibold prose-headings:text-white prose-p:leading-8 prose-p:text-zinc-300 prose-li:text-zinc-300">
