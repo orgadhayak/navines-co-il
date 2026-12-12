@@ -129,12 +129,12 @@ export default function HomePage() {
       <section className="border-y py-12" aria-labelledby="omnichannel-title" style={{ borderColor: "var(--border)" }}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold" style={{ color: "var(--primary)" }}>שירות לקוחות ומכירות עם AI</p>
-          <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">כל ערוצי העסק. ידע משותף. מקום אחד לניהול.</h2>
-          <p className="mt-4 max-w-3xl text-lg leading-8">מערכת שמחברת וואטסאפ, אינסטגרם, פייסבוק מסנג׳ר והאתר כדי לעזור ללקוחות לבחור, לקבל תשובות ולעבור לנציג כשצריך. כמו המערכת שבנינו לבאמפרס, בהתאמה למידע, לערוצים ולצוות שלכם.</p>
-          <p className="mt-3 max-w-3xl leading-7">במקום להישאר עם תסריט צ׳ט אחיד שמגביל אתכם, נבנה יחד סביבת שירות ומכירה שמבוססת על הידע המאושר שלכם. מגדירים מי שולט בתוכן, מי רשאי לראות נתוני לקוחות ואיך המערכת מתרחבת כשהעסק גדל.</p>
+          <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">הלקוח כותב איפה שנוח לו. הצוות עובד במקום אחד.</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8">מישהי ראתה מודעה באינסטגרם ושואלת איזה דגם מתאים לה. לקוח אחר מבקש עזרה בוואטסאפ אחרי הקנייה. אנחנו מחברים את הצ׳ט באתר, וואטסאפ, אינסטגרם ופייסבוק מסנג׳ר לפלטפורמה אחת: התשובות נשענות על הידע של העסק, והצוות רואה מה נשאל, מי מטפל ומה הצעד הבא.</p>
+          <p className="mt-3 max-w-3xl leading-7">לבאמפרס בנינו את אתר המסחר, מועדון הלקוחות וסביבת הניהול שמרכזת את ערוצי השיחה. לעסק שלכם אפשר להתחיל מערוץ אחד, ובהמשך להוסיף <Link className="editorial-link" href="/services/chatgpt-ai-agents-business">סוכני AI עם תפקידים נפרדים</Link> לשירות, למכירות ולמעקב אחר פניות מקמפיינים.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link className="btn-primary" href="/services/omnichannel-ai-customer-service">לתכנון מערכת השירות שלכם</Link>
-            <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לייעוץ ראשוני חינם על מערכת שירות ומכירות רב ערוצית. האתר והערוצים שלנו: ")}`}>ייעוץ ראשוני חינם</a>
+            <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לשיחת אפיון חינם על מערכת שירות ומכירות. הלקוחות פונים אלינו דרך __, והדבר שנרצה לשפר הוא __.")}`}>לשיחת אפיון חינם בוואטסאפ</a>
             <Link className="editorial-link self-center" href="/blog/omnichannel-ai-service-sales-guide">למדריך ולדוגמת באמפרס</Link>
           </div>
         </div>
