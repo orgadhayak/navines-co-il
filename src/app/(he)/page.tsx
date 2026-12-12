@@ -1,5 +1,6 @@
 import { AccountingPromo } from "@/components/AccountingPromo";
-import { HomeExperience, HeroMotionControl } from "@/components/HomeExperience";
+import { HomeExperience } from "@/components/HomeExperience";
+import { SignalField } from "@/components/SignalField";
 import Image from "next/image";
 import Link from "next/link";
 import { featuredTalkToData, publicTalkToData } from "@/data/talktodata";
@@ -79,10 +80,9 @@ export default function HomePage() {
       <JsonLd data={talkToDataAnalyticsSchema} />
 
       <section className="home-hero">
-        <div className="home-hero-media" aria-hidden="true">
+        <SignalField>
           <Image alt="" src="/brand/signal-weave.webp" fill priority sizes="(max-width: 767px) 100vw, 65vw" quality={85} />
-        </div>
-        <HeroMotionControl />
+        </SignalField>
         <div className="home-hero-inner mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="home-hero-copy">
             <p className="home-hero-kicker"><bdi dir="ltr">NAVINES</bdi> · בית תוכנה ישראלי לעסקים וארגונים</p>

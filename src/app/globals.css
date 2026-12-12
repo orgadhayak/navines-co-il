@@ -940,6 +940,7 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
   mask-image: linear-gradient(to right, #000 57%, transparent);
 }
 .home-hero-media > img { object-fit: cover; object-position: 50% 58%; }
+.home-hero-media canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-motion-control {
   display: none;
   position: absolute;
@@ -957,13 +958,10 @@ html.theme-light main [class*="bg-red-500"] :is(span, strong) {
 .hero-motion-control:hover { color: #fff; border-color: #acecc7; }
 .hero-motion-control:focus-visible { outline: 2px solid #acecc7; outline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
-  .home-hero[data-motion] .hero-motion-control { display: grid; }
-  .home-hero-media > img { animation: signal-drift 16s ease-in-out infinite alternate paused; }
-  .home-hero[data-motion="moving"] .home-hero-media > img { animation-play-state: running; }
+  .hero-motion-control:not([hidden]) { display: grid; }
 }
-@keyframes signal-drift {
-  from { transform: scale(1.09) translate(-2%, 1%) skewY(-2deg); }
-  to { transform: scale(1.15) translate(2%, -1%) skewY(2deg); }
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-media canvas { display: none; }
 }
 
 .home-hero-inner {
