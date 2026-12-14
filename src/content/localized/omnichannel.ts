@@ -5,9 +5,6 @@ type Page = { title: string; description: string; intro: string; sections: Secti
 export type OmnichannelCopy = {
   service: Page;
   article: Page;
-  caseTitle: string;
-  caseText: string;
-  caseLink: string;
   faqTitle: string;
   faqs: { question: string; answer: string }[];
   cta: string;
@@ -34,7 +31,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "Kundenservice und Vertrieb verbinden: ein Leitfaden für mehrere Kanäle",
-      description: "So planen Sie gemeinsame Wissensquellen, menschliche Übergaben und sichere Abläufe für WhatsApp, Instagram, Messenger und Ihre Website. Mit Bumpers als Praxisbeispiel.",
+      description: "So planen Sie den Kundenservice für WhatsApp, Instagram, Messenger und Ihre Website: Wer pflegt die Antworten und wann übernimmt ein Mitarbeiter?",
       intro: "Eine schnelle Antwort ist wenig wert, wenn auf Instagram andere Lieferbedingungen stehen als im Websitechat. Ein gemeinsames System soll deshalb nicht einfach mehr Nachrichten erzeugen, sondern verlässliche Informationen und nachvollziehbare Bearbeitung ermöglichen.",
       sections: [
         { title: "1. Mit den tatsächlichen Anfragen beginnen", text: "Sammeln Sie typische Fragen vor und nach dem Kauf, ohne vertrauliche Gespräche ungeschützt weiterzugeben. Trennen Sie Produktberatung, Lieferauskunft, Beschwerden und sensible Änderungen. Legen Sie fest, was automatisiert beantwortet werden darf und wann ein Mitarbeiter übernimmt." },
@@ -45,9 +42,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "6. Nutzen anhand einer Ausgangslage messen", text: "Beginnen Sie mit einem Kanal und wenigen Anliegen. Vergleichen Sie offene Anfragen, Wartezeit auf Mitarbeiter und korrigierte Antworten mit dem bisherigen Ablauf. Verkäufe lassen sich nur bei geeigneter, erlaubter Messung zuordnen; nicht jeder Kauf ist ein Erfolg des Bots. Erweitern Sie erst nach Prüfung der Ergebnisse." },
       ],
     },
-    caseTitle: "Bumpers: ein Projekt von Navines",
-    caseText: "Für Bumpers haben wir WhatsApp, Instagram, Facebook Messenger und die Website mit einem gemeinsamen Wissenssystem und zentraler Verwaltung verbunden. Die Darstellung erfolgt mit Zustimmung des Kunden. Marke und Website gehören Bumpers. Der öffentliche Link gewährt keinen Zugang zur internen Verwaltung; Kundengespräche und Geschäftsergebnisse bleiben privat.",
-    caseLink: "Öffentliche Website von Bumpers", faqTitle: "Häufige Fragen",
+    faqTitle: "Häufige Fragen",
     faqs: [
       { question: "Muss unsere bestehende Website ersetzt werden?", answer: "Nicht grundsätzlich. Wir prüfen vorhandene Systeme und genehmigte Anbindungsmöglichkeiten. Ein Austausch wird nur bei begründetem Bedarf vereinbart." },
       { question: "Lernt das System automatisch aus jeder Nachricht?", answer: "Nein. Neue Fragen können Wissenslücken sichtbar machen. Verbindliche Antworten und Richtlinien benötigen eine geprüfte Quelle und Freigabe." },
@@ -69,7 +64,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "Service client et vente : organiser une conversation cohérente sur plusieurs canaux",
-      description: "Un guide pour relier les canaux à des sources fiables, organiser le relais humain et mesurer le service rendu. Avec le projet Bumpers réalisé par Navines.",
+      description: "Comment organiser le suivi des demandes sur plusieurs canaux, choisir les sources de référence et passer le relais à un conseiller au bon moment.",
       intro: "Répondre vite ne suffit pas si les conditions de livraison changent entre Instagram et le site. Un dispositif multicanal utile repose sur des connaissances cohérentes, des responsabilités identifiées et la possibilité de passer facilement à un conseiller.",
       sections: [
         { title: "1. Partir des demandes des clients", text: "Recensez les questions fréquentes avant et après l’achat, sans partager de conversations confidentielles sans précaution. Distinguez conseil produit, livraison, réclamation et modification sensible. Chaque catégorie doit avoir une règle de réponse et un point de transfert à l’équipe." },
@@ -80,9 +75,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "6. Mesurer avant d’étendre", text: "Commencez avec un canal et quelques types de demandes. Comparez les demandes non résolues, l’attente d’un conseiller et les réponses corrigées avec la situation initiale. Le suivi commercial exige une mesure autorisée et pertinente ; toute commande ne peut pas être attribuée au robot. Étendez le périmètre selon les constats." },
       ],
     },
-    caseTitle: "Bumpers : un exemple de réalisation",
-    caseText: "Pour Bumpers, nous avons relié WhatsApp, Instagram, Facebook Messenger et le site à un moteur de connaissances et une gestion centralisés. Ce projet est présenté avec l’accord du client. La marque et le site appartiennent à Bumpers. Le lien public ne donne pas accès à l’administration ; nous ne publions ni conversations privées ni résultats commerciaux.",
-    caseLink: "Voir le site public de Bumpers", faqTitle: "Questions fréquentes",
+    faqTitle: "Questions fréquentes",
     faqs: [
       { question: "Faut-il remplacer notre site actuel ?", answer: "Pas nécessairement. Nous évaluons les systèmes existants et les connexions autorisées. Un remplacement ne se décide que si un besoin réel est établi et accepté." },
       { question: "L’IA apprend-elle de chaque message ?", answer: "Non. Les questions peuvent révéler des lacunes, mais les connaissances et procédures de référence nécessitent une source vérifiée et une validation." },
@@ -93,7 +86,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
   ar: {
     service: {
       title: "نظام ذكاء اصطناعي لخدمة العملاء والمبيعات عبر قنواتكم",
-      description: "نربط واتساب وإنستغرام وماسنجر وموقعكم بمعرفة موحدة وإدارة مركزية للمحادثات. تعرّفوا إلى مشروع بامبرز واحجزوا استشارة أولية مجانية.",
+      description: "نطوّر نظام محادثات مخصّصاً لأعمالكم يربط واتساب وإنستغرام وماسنجر وموقعكم، ويتيح لفريقكم متابعة كل طلب حتى إغلاقه. الاستشارة الأولية مجانية.",
       intro: "يتواصل العميل من القناة التي تناسبه، ويحتاج فريقكم إلى معلومات متسقة ومسار واضح لمتابعة الطلب. نطوّر نظاماً يساعد في اختيار المنتجات والإجابة عن الأسئلة، مع إحالة المحادثة إلى موظف عندما تستدعي الحالة ذلك.",
       sections: [
         { title: "ربط القنوات المناسبة لعملكم", text: "للإتجار الإلكتروني والعلامات التجارية ومقدمي الخدمات الذين يستقبلون طلبات عبر واتساب وإنستغرام وفيسبوك ماسنجر والموقع. نتحقق من الحسابات والصلاحيات وواجهات الربط المتاحة. تختلف الإمكانات بين المنصات، ونحدد النطاق وفق الاتصالات التي ثبتت إمكانية تنفيذها." },
@@ -104,7 +97,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "كيف توحّدون خدمة العملاء والمبيعات عبر واتساب والموقع والشبكات الاجتماعية؟",
-      description: "دليل عملي لتنظيم المعرفة وتسليم المحادثات للموظفين وضبط الصلاحيات وقياس الخدمة عبر القنوات، مع مثال من مشروع بامبرز.",
+      description: "دليل لتنظيم خدمة العملاء عبر قنوات متعددة، من تحديد مصادر المعلومات وصلاحيات الفريق إلى تحويل المحادثة لموظف وقياس جودة المتابعة.",
       intro: "سرعة الرد وحدها لا تكفي إذا تلقى العميل سياسة شحن مختلفة في إنستغرام وفي الموقع. القيمة الحقيقية للنظام متعدد القنوات هي وضوح المعلومات والمسؤوليات وإمكانية الوصول إلى إنسان عند الحاجة.",
       sections: [
         { title: "١. ابدؤوا بالأسئلة الفعلية", text: "اجمعوا أنواع الأسئلة المتكررة قبل الشراء وبعده، دون مشاركة محادثات سرية بشكل غير آمن. افصلوا الاستفسار عن منتج عن شكوى أو تعديل حساس في طلب. حددوا ما يمكن للنظام الإجابة عنه، وما يجب تحويله إلى الفريق." },
@@ -115,9 +108,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "٦. قيسوا الفائدة قبل التوسع", text: "ابدؤوا بقناة واحدة وعدد محدود من أنواع الطلبات. قارنوا الطلبات غير المحلولة ومدة انتظار الموظف والإجابات المصححة بالوضع السابق. قياس الأثر على البيع يحتاج إلى بيانات مصرح بها، ولا يجوز نسب كل عملية شراء إلى النظام. وسّعوا العمل بناءً على النتائج الفعلية." },
       ],
     },
-    caseTitle: "بامبرز: مثال من أعمال نافينس إسرائيل",
-    caseText: "طوّرنا لبامبرز Bumpers نظاماً يربط واتساب وإنستغرام وفيسبوك ماسنجر والموقع بمعرفة وإدارة مركزيتين. نعرض المشروع بموافقة العميل. العلامة والموقع ملك لبامبرز، والرابط يعرض الموقع العام وليس لوحة الإدارة الداخلية. لا ننشر محادثات العملاء أو نتائج تجارية خاصة.",
-    caseLink: "زيارة موقع بامبرز العام", faqTitle: "أسئلة شائعة",
+    faqTitle: "أسئلة شائعة",
     faqs: [
       { question: "هل يجب استبدال موقعنا الحالي؟", answer: "ليس بالضرورة. نراجع الأنظمة القائمة وإمكانات الربط المصرح بها، ولا يُتفق على الاستبدال إلا عند وجود حاجة حقيقية." },
       { question: "هل يتعلم النظام تلقائياً من كل رسالة؟", answer: "لا. قد تساعد الأسئلة في اكتشاف نقص في المعرفة، لكن تحديث الإجابات والسياسات يحتاج إلى مصدر موثوق واعتماد من جهة مسؤولة في العمل." },
@@ -128,7 +119,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
   jp: {
     service: {
       title: "顧客対応と販売支援をつなぐマルチチャネルAIシステム",
-      description: "WhatsApp、Instagram、Messenger、Webサイトを共通の業務知識と対応管理につなぎます。NavinesによるBumpersの事例と無料の初回相談をご案内します。",
+      description: "Navinesは、WhatsApp、Instagram、Messenger、Webサイトからの問い合わせを一元管理できるシステムを、業務に合わせて開発します。初回のご相談は無料です。",
       intro: "お問い合わせの窓口が違っても、お客様に伝える情報は一貫しているべきです。商品選びの相談から購入後の質問、担当者への引き継ぎまで、業務に合わせた仕組みを構築します。",
       sections: [
         { title: "必要な窓口を、既存の業務につなぐ", text: "ECサイト、ブランド、サービス事業者向けに、WhatsApp、Instagram、Facebook Messenger、Webサイトの連携を設計します。事業用アカウント、権限、利用できるAPIを事前に確認します。各プラットフォームでできることは異なるため、実現可能性を確認した範囲を合意します。" },
@@ -139,7 +130,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "複数の窓口で一貫した顧客対応を実現するには",
-      description: "WhatsAppやSNS、Webサイトの対応を共通の知識で支えるための設計ガイド。有人対応、権限、評価方法をBumpersの事例とともに紹介します。",
+      description: "複数の窓口で回答が食い違わないようにするには？参照する情報の選び方から、担当者への引き継ぎ、権限設定、対応品質の確認まで解説します。",
       intro: "返事が速くても、InstagramとWebサイトで配送条件が違えば信頼は損なわれます。窓口をつなぐ際は、回答の一貫性、対応責任、担当者への引き継ぎを中心に設計することが大切です。",
       sections: [
         { title: "1. 実際の問い合わせを分類する", text: "購入前と購入後によくある質問を整理します。機密の会話を安全でない方法で共有する必要はありません。商品相談、配送確認、苦情、重要な注文変更を分け、自動で答えてよい範囲と人が判断する範囲を決めます。" },
@@ -150,9 +141,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "6. 導入前と比べて評価する", text: "最初は一つの窓口と少数の問い合わせ分類で始めます。未解決件数、有人対応までの待ち時間、修正された回答を従来の運用と比較します。売上への寄与には適切で許可された計測が必要で、すべての購入をAIの成果とはみなしません。確認した結果をもとに拡張します。" },
       ],
     },
-    caseTitle: "Bumpers向けの開発事例",
-    caseText: "NavinesはBumpers向けに、WhatsApp、Instagram、Facebook Messenger、Webサイトを共通の知識基盤と管理環境につなぐシステムを構築しました。お客様の許可を得て紹介しています。ブランドとサイトはBumpersに帰属します。公開サイトのリンクから内部管理画面にはアクセスできず、私的な会話や業績データは公開していません。",
-    caseLink: "Bumpersの公開サイト", faqTitle: "よくある質問",
+    faqTitle: "よくある質問",
     faqs: [
       { question: "既存のサイトを作り直す必要がありますか？", answer: "必ずしも必要ではありません。既存システムと許可された連携方法を調べ、必要性が確認され合意された場合にのみ置き換えを検討します。" },
       { question: "届いたメッセージをすべて自動で学習しますか？", answer: "いいえ。質問から知識の不足を見つけることはできますが、正式な回答や方針を更新するには情報源の確認と業務上の承認が必要です。" },
@@ -174,7 +163,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "कई माध्यमों पर ग्राहक सेवा और बिक्री को एक साथ कैसे व्यवस्थित करें",
-      description: "साझा जानकारी, कर्मचारी को बातचीत सौंपने, अनुमतियों और परिणामों की समीक्षा की व्यावहारिक मार्गदर्शिका। साथ में Navines का Bumpers प्रोजेक्ट।",
+      description: "अलग-अलग माध्यमों पर ग्राहकों को एक जैसी जानकारी कैसे दें, बातचीत कब किसी कर्मचारी को सौंपें और कैसे जाँचें कि हर अनुरोध पर कार्रवाई हुई है।",
       intro: "तेज़ जवाब देना पर्याप्त नहीं है, अगर Instagram और वेबसाइट पर डिलीवरी की शर्तें अलग बताई जाएँ। कई माध्यमों को जोड़ने का उद्देश्य भरोसेमंद जानकारी, स्पष्ट ज़िम्मेदारी और ज़रूरत पर इंसान तक आसान पहुँच होना चाहिए।",
       sections: [
         { title: "1. वास्तविक सवालों से शुरुआत करें", text: "खरीद से पहले और बाद के आम सवालों की सूची बनाएँ। गोपनीय बातचीत असुरक्षित तरीके से साझा न करें। उत्पाद सलाह, डिलीवरी, शिकायत और संवेदनशील बदलावों को अलग रखें। तय करें कि प्रणाली कहाँ जवाब दे सकती है और कहाँ कर्मचारी की ज़रूरत है।" },
@@ -185,9 +174,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "6. विस्तार से पहले उपयोगिता मापें", text: "एक माध्यम और कुछ प्रकार की पूछताछ से शुरुआत करें। अनसुलझे मामलों, कर्मचारी तक पहुँचने के समय और सुधारे गए जवाबों की तुलना पुराने कामकाज से करें। बिक्री का प्रभाव मापने के लिए उपयुक्त और अधिकृत डेटा चाहिए; हर खरीद को बॉट की उपलब्धि न मानें। वास्तविक निष्कर्षों के आधार पर दायरा बढ़ाएँ।" },
       ],
     },
-    caseTitle: "Bumpers के लिए बनाया गया समाधान",
-    caseText: "Navines ने Bumpers के लिए WhatsApp, Instagram, Facebook Messenger और वेबसाइट को साझा जानकारी तथा केंद्रीय प्रबंधन से जोड़ने वाली प्रणाली बनाई। यह उदाहरण ग्राहक की अनुमति से प्रकाशित है। ब्रांड और वेबसाइट Bumpers के हैं। सार्वजनिक लिंक से आंतरिक प्रबंधन प्रणाली नहीं खुलती; निजी बातचीत या व्यावसायिक परिणाम प्रकाशित नहीं किए गए हैं।",
-    caseLink: "Bumpers की सार्वजनिक वेबसाइट", faqTitle: "आम सवाल",
+    faqTitle: "आम सवाल",
     faqs: [
       { question: "क्या मौजूदा वेबसाइट बदलनी होगी?", answer: "ज़रूरी नहीं। हम मौजूदा प्रणालियों और अधिकृत कनेक्शन की जाँच करते हैं। वास्तविक आवश्यकता और सहमति होने पर ही बदलाव तय किया जाता है।" },
       { question: "क्या हर संदेश से अपने आप सीख होती है?", answer: "नहीं। सवाल जानकारी की कमी दिखा सकते हैं, लेकिन आधिकारिक जवाब और नियम बदलने के लिए सत्यापित स्रोत तथा ज़िम्मेदार व्यक्ति की मंज़ूरी चाहिए।" },
@@ -198,7 +185,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
   zh: {
     service: {
       title: "连接各个渠道的 AI 客服与销售支持系统",
-      description: "将 WhatsApp、Instagram、Messenger 和网站连接到共享业务知识与统一会话管理。了解 Navines 的 Bumpers 项目，预约免费初步咨询。",
+      description: "Navines 根据您的业务流程定制客服系统，集中管理来自 WhatsApp、Instagram、Messenger 和网站的咨询，明确每条消息由谁跟进。首次咨询免费。",
       intro: "客户从不同渠道联系您，团队却需要一致的信息和清晰的处理流程。我们按业务需求构建系统，帮助客户了解产品、获得解答，并在需要时顺畅转交人工处理。",
       sections: [
         { title: "连接真正需要的业务渠道", text: "适用于通过 WhatsApp、Instagram、Facebook Messenger 和网站接收咨询的网店、品牌及服务企业。我们先核实企业账号、访问权限和可用接口。各平台的能力不同，项目范围以确认可实现的连接为准，并非默认包含所有功能。" },
@@ -209,7 +196,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
     },
     article: {
       title: "如何让多个渠道的客服与销售保持一致",
-      description: "从共享知识到人工接管：梳理多渠道客服的权限、异常处理和效果评估，并了解 Navines 为 Bumpers 构建的系统。",
+      description: "如何让不同渠道的客服给出一致的答复？本指南介绍如何维护业务信息、设置访问权限、转交人工客服并评估处理效果。",
       intro: "如果 Instagram 和网站上的配送政策不一致，回复再快也难以赢得信任。整合渠道的重点，不只是多回复消息，而是提供可靠的信息、明确责任，并让客户能够在需要时联系到工作人员。",
       sections: [
         { title: "1. 从真实问题出发", text: "整理购买前后常见的问题类型，不必以不安全的方式共享私密对话。区分产品咨询、配送查询、投诉及敏感订单变更。逐类明确自动回复的边界，以及何时必须交给人工判断。" },
@@ -220,9 +207,7 @@ export const omnichannelCopy: Record<PublicLocale, OmnichannelCopy> = {
         { title: "6. 与原有流程比较后再扩展", text: "先选择一个渠道和少量问题类型。比较未解决咨询、人工等待时间和被纠正的回答。评估销售贡献需要合适且获授权的数据，不能把所有订单都归功于机器人。根据实际观察到的结果，逐步增加渠道和场景。" },
       ],
     },
-    caseTitle: "Bumpers 项目实例",
-    caseText: "Navines 为 Bumpers 构建了将 WhatsApp、Instagram、Facebook Messenger 和网站连接到共享知识与集中管理环境的系统。本项目经客户许可展示。品牌及网站属于 Bumpers。公开链接不是内部管理系统的入口，我们不公开客户私密对话或商业业绩数据。",
-    caseLink: "访问 Bumpers 公开网站", faqTitle: "常见问题",
+    faqTitle: "常见问题",
     faqs: [
       { question: "必须更换现有网站吗？", answer: "不一定。我们先评估现有系统及获授权的连接方式。只有在确认实际需要并达成一致后，才考虑替换。" },
       { question: "系统会自动学习每条消息吗？", answer: "不会。问题可以帮助识别知识缺口，但正式答案和业务政策的更新，需要经过信息核实及负责人批准。" },

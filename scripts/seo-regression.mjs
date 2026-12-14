@@ -359,6 +359,11 @@ includes(homePage, "/services/omnichannel-ai-customer-service", "Homepage servic
 includes(await read("src/components/Header.tsx"), "/services/omnichannel-ai-customer-service", "Desktop service navigation");
 includes(await read("src/components/Footer.tsx"), "/services/omnichannel-ai-customer-service", "Footer service discovery");
 const omnichannelTranslations = await read("src/content/localized/omnichannel.ts");
+const chatGuide = blogPage.match(/if \(post\.slug === "omnichannel-ai-service-sales-guide"\) return \([\s\S]*?\n  \);/u)?.[0];
+assert.ok(chatGuide, "Missing Hebrew chat guide body");
+for (const copy of [chatGuide, segment(siteData, "omnichannel-ai-service-sales-guide"), omnichannelTranslations, await read("src/components/LocalizedOmnichannel.tsx")]) {
+  assert.doesNotMatch(copy, /באמפרס|bumpers|بامبرز|بامبرس|バンパーズ|बम्पर्स/iu, "No client attribution in chat guides or translated service pages");
+}
 for (const locale of ["de", "jp", "ar", "hi", "fr", "zh"]) {
   includes(omnichannelTranslations, `  ${locale}: {`, `Omnichannel translation ${locale}`);
 }

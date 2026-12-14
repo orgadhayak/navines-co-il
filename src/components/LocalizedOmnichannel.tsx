@@ -28,7 +28,7 @@ export function LocalizedOmnichannel({ locale, article = false }: { locale: Publ
   const organization = { "@id": `${site.url}/#organization`, name: "Navines Israel Ltd" };
   const pageSchema = article ? {
     "@type": "Article", headline: content.title, description: content.description, url,
-    datePublished: "2026-12-04", dateModified: "2026-12-04", inLanguage: siteLocales[locale].lang,
+    datePublished: "2026-12-04", dateModified: "2026-12-14", inLanguage: siteLocales[locale].lang,
     author: { "@type": "Organization", ...organization }, publisher: { "@type": "Organization", ...organization },
     mainEntityOfPage: url, image: `${site.url}/og-navines-israel.jpg`,
   } : {
@@ -61,11 +61,6 @@ export function LocalizedOmnichannel({ locale, article = false }: { locale: Publ
             <p className="mt-4 max-w-3xl text-lg leading-8" style={{ color: "var(--text-muted)" }}>{section.text}</p>
           </section>
         ))}
-        <section className="border-y py-10" style={{ borderColor: "var(--border)" }}>
-          <h2 className="text-2xl font-semibold">{copy.caseTitle}</h2>
-          <p className="mt-4 max-w-3xl text-lg leading-8" style={{ color: "var(--text-muted)" }}>{copy.caseText}</p>
-          <a className="editorial-link mt-5 inline-block" href="https://www.bumpersisrael.com" target="_blank" rel="noopener noreferrer">{copy.caseLink}</a>
-        </section>
         {!article && <section className="py-10">
           <h2 className="text-2xl font-semibold">{copy.faqTitle}</h2>
           {copy.faqs.map((faq) => <details className="max-w-3xl border-b py-5" style={{ borderColor: "var(--border)" }} key={faq.question}>
