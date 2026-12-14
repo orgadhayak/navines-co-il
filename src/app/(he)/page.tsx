@@ -129,13 +129,13 @@ export default function HomePage() {
       <section className="border-y py-12" aria-labelledby="omnichannel-title" style={{ borderColor: "var(--border)" }}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold" style={{ color: "var(--primary)" }}>שירות לקוחות ומכירות עם AI</p>
-          <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">הלקוח כותב איפה שנוח לו. הצוות עובד במקום אחד.</h2>
-          <p className="mt-4 max-w-3xl text-lg leading-8">מישהי ראתה מודעה באינסטגרם ושואלת איזה דגם מתאים לה. לקוח אחר מבקש עזרה בוואטסאפ אחרי הקנייה. אנחנו מחברים את הצ׳ט באתר, וואטסאפ, אינסטגרם ופייסבוק מסנג׳ר לפלטפורמה אחת: התשובות נשענות על הידע של העסק, והצוות רואה מה נשאל, מי מטפל ומה הצעד הבא.</p>
-          <p className="mt-3 max-w-3xl leading-7">לבאמפרס בנינו את אתר המסחר, מועדון הלקוחות וסביבת הניהול שמרכזת את ערוצי השיחה. לעסק שלכם אפשר להתחיל מערוץ אחד, ובהמשך להוסיף <Link className="editorial-link" href="/services/chatgpt-ai-agents-business">סוכני AI עם תפקידים נפרדים</Link> לשירות, למכירות ולמעקב אחר פניות מקמפיינים.</p>
+          <h2 id="omnichannel-title" className="mt-3 text-3xl font-semibold">מערכת אחת, מוח אחד. פיתוח בהתאמה אישית לעסק שלכם.</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8">בנביא נס ישראל אנחנו מפתחים מערכות צ׳ט עצמאיות לשירות לקוחות, למכירות ולשיווק. אנחנו מחברים את הצ׳ט באתר, וואטסאפ, אינסטגרם ומסנג׳ר לסביבת ניהול משלכם. אתם קובעים מאיפה מגיע המידע, מי רשאי לעדכן אותו ומתי נציג נכנס לשיחה.</p>
+          <p className="mt-3 max-w-3xl leading-7">לקוח ביקש הצעת מחיר בכמות גדולה? אפשר להגדיר ש<Link className="editorial-link" href="/services/chatgpt-ai-agents-business">סוכני AI</Link> יבררו מה הכמות ומתי נדרשת האספקה. איש המכירות יקבל את הפרטים לבדיקת המחיר, והצוות יוכל לראות מי אחראי לחזור ללקוח ומתי.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link className="btn-primary" href="/services/omnichannel-ai-customer-service">לתכנון מערכת השירות שלכם</Link>
             <a className="btn-secondary" href={`${site.whatsappHref}?text=${encodeURIComponent("שלום, אשמח לשיחת אפיון חינם על מערכת שירות ומכירות. הלקוחות פונים אלינו דרך __, והדבר שנרצה לשפר הוא __.")}`}>לשיחת אפיון חינם בוואטסאפ</a>
-            <Link className="editorial-link self-center" href="/blog/omnichannel-ai-service-sales-guide">למדריך ולדוגמת באמפרס</Link>
+            <Link className="editorial-link self-center" href="/services/ai-chat-for-websites">פיתוח צ׳ט לאתר קיים</Link>
           </div>
         </div>
       </section>

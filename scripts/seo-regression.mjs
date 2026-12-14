@@ -347,7 +347,13 @@ for (const text of ["קידום חנויות וירטואליות מתחיל מ�
 }
 console.log("Focused SEO regression checks passed.");
 const omnichannel = segment(siteData, "omnichannel-ai-customer-service");
-for (const field of ["metaTitle:", "metaDescription:", "contact:", "faqs:", "באמפרס", "הרשאות"]) includes(omnichannel, field, "Omnichannel service content");
+for (const field of ["metaTitle:", "metaDescription:", "contact:", "faqs:", "הרשאות"]) includes(omnichannel, field, "Omnichannel service content");
+const homeChat = homePage.match(/<section[^>]*aria-labelledby="omnichannel-title"[^>]*>[\s\S]*?<\/section>/)?.[0];
+assert.ok(homeChat, "Homepage chat service section missing");
+for (const copy of [homeChat, omnichannel]) {
+  includes(copy, "בהתאמה אישית", "Custom chat development");
+  assert.doesNotMatch(copy, /באמפרס|bumpers|אסיינק|אסינק|\basync\b/iu, "Keep chat service copy independent of third-party brands");
+}
 includes(blogPage, 'post.slug === "omnichannel-ai-service-sales-guide"', "Dedicated omnichannel article");
 includes(homePage, "/services/omnichannel-ai-customer-service", "Homepage service discovery");
 includes(await read("src/components/Header.tsx"), "/services/omnichannel-ai-customer-service", "Desktop service navigation");
